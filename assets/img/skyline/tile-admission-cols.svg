@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A single tile for a main page (T-035), in the page's colours,: its own stretch of the pattern skyline, drawn from the vector that Noora
+     Al-Sumail attached on 2026-11-18 (SRC-0016, the design of SRC-0014), by tools/make_skyline_svg.py.
+     Do not edit by hand; run the tool again. Shapes keep the source's coordinates and order; the viewBox is the frame. -->
+<svg xmlns="http://www.w3.org/2000/svg" class="skyline skyline--tile" viewBox="3671.1 -643.6 183.4 181.7" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="tile-admission-cols-src-clippath"><rect x="3299.84" y="-643.55" width="554.6" height="312.06"/></clipPath>
+  </defs>
+  <g class="tile tile--base">
+    <path class="k-teal" fill="#115F66" d="M3903.64-319.47v-683.3h-644.9c-.52-.52-.98-.8-1.4-.88l.36,684.18H3903.64Z"/>
+  </g>
+  <g class="tile" style="--n:0">
+    <g clip-path="url(#tile-admission-cols-src-clippath)">
+      <rect class="k-teal" fill="#115F66" x="3671.19" y="-643.55" width="183.26" height="188.19"/>
+      <polygon class="k-gold" fill="#ECC77C" points="3830.07 -462.26 3819.25 -462.26 3819.25 -571.28 3808.87 -581.65 3824.66 -597.44 3840.45 -581.65 3830.07 -571.28 3830.07 -462.26"/>
+      <rect class="k-green" fill="#009767" x="3818.77" y="-587.7" width="11.78" height="11.78" transform="translate(6117.7002 -3697.6568) rotate(135)"/>
+      <polygon class="k-gold" fill="#ECC77C" points="3789.05 -462.26 3778.23 -462.26 3778.23 -571.28 3767.85 -581.65 3783.64 -597.44 3799.42 -581.65 3789.05 -571.28 3789.05 -462.26"/>
+      <rect class="k-green" fill="#009767" x="3777.75" y="-587.7" width="11.78" height="11.78" transform="translate(6047.6734 -3668.6508) rotate(135)"/>
+      <polygon class="k-gold" fill="#ECC77C" points="3748.03 -462.26 3737.21 -462.26 3737.21 -571.28 3726.83 -581.65 3742.62 -597.44 3758.4 -581.65 3748.03 -571.28 3748.03 -462.26"/>
+      <rect class="k-green" fill="#009767" x="3736.73" y="-587.7" width="11.78" height="11.78" transform="translate(5977.6466 -3639.6447) rotate(135)"/>
+      <polygon class="k-gold" fill="#ECC77C" points="3707.01 -462.26 3696.19 -462.26 3696.19 -571.28 3685.81 -581.65 3701.6 -597.44 3717.38 -581.65 3707.01 -571.28 3707.01 -462.26"/>
+      <rect class="k-green" fill="#009767" x="3695.71" y="-587.7" width="11.78" height="11.78" transform="translate(5907.6198 -3610.6387) rotate(135)"/>
+    </g>
+  </g>
+</svg>

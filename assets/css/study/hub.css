@@ -1,0 +1,2 @@
+
+@media (min-width: 64rem) { .college-cards--six { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

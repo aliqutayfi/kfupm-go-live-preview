@@ -1,0 +1,151 @@
+
+@font-face { font-family: "Open Sans"; font-style: normal; font-weight: 300 800; font-stretch: 75% 100%; font-display: swap;
+  src: url("../fonts/open-sans-latin-var.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Open Sans"; font-style: normal; font-weight: 300 800; font-stretch: 75% 100%; font-display: swap;
+  src: url("../fonts/open-sans-latin-ext-var.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 400; font-display: swap;
+  src: url("../fonts/ibm-plex-sans-arabic-arabic-400.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 700; font-display: swap;
+  src: url("../fonts/ibm-plex-sans-arabic-arabic-700.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: "KFUPM Display"; font-weight: 400; src: local("KFUPM Regular"), local("KFUPM-Regular"); }
+@font-face { font-family: "KFUPM Display"; font-weight: 700; src: local("KFUPM Bold"), local("KFUPM-Bold"); }
+@font-face { font-family: "KFUPM Display"; font-weight: 900; src: local("KFUPM Black"), local("KFUPM-Black"); }
+@font-face { font-family: "KFUPM Display Fallback"; font-style: normal; font-weight: 300 800; font-stretch: 75% 100%; font-display: swap;
+  src: url("../fonts/open-sans-latin-var.woff2") format("woff2"); size-adjust: 94%;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root {
+  
+  --kfupm-turquoise: #115F66;
+  --kfupm-green: #009767;
+  --kfupm-beige: #ECE0C7;
+  --kfupm-sand: #AA8C6D;
+  --kfupm-yellow: #F0BA4F;
+  --kfupm-blue: #71B8D4;
+  --kfupm-gray: #ADACAD;
+  --white: #FFFFFF;
+  --black: #000000;
+  --kfupm-turquoise-light-1: #699599; --kfupm-turquoise-light-2: #8FAFB2; --kfupm-turquoise-light-3: #B5CACC;
+  --kfupm-turquoise-dark-1: #0B3F44;  --kfupm-turquoise-dark-2: #093032;  --kfupm-turquoise-dark-3: #062022;
+  --kfupm-green-light-1: #70BA9A;     --kfupm-green-light-2: #95CBB3;     --kfupm-green-light-3: #B9DDCD;
+  --kfupm-green-dark-1: #016445;      --kfupm-green-dark-2: #014C34;      --kfupm-green-dark-3: #003222;
+  --kfupm-beige-light-1: #F3EADA;     --kfupm-beige-light-2: #F6EFE3;     --kfupm-beige-light-3: #F9F5EC;
+  --kfupm-beige-dark-1: #C2B8A3;      --kfupm-beige-dark-2: #9B9283;      --kfupm-beige-dark-3: #767064;
+  --kfupm-sand-light-1: #C6B29E;      --kfupm-sand-light-2: #D5C6B6;      --kfupm-sand-light-3: #E3D9CF;
+  --kfupm-sand-dark-1: #715D49;       --kfupm-sand-dark-2: #554637;       --kfupm-sand-dark-3: #392F24;
+  --kfupm-yellow-light-1: #F5D18E;    --kfupm-yellow-light-2: #F8DDAB;    --kfupm-yellow-light-3: #FAE8C7;
+  --kfupm-yellow-dark-1: #9D7C35;     --kfupm-yellow-dark-2: #785D28;     --kfupm-yellow-dark-3: #503E1A;
+  --kfupm-blue-light-1: #A2D0E3;      --kfupm-blue-light-2: #BADCEA;      --kfupm-blue-light-3: #D1E8F1;
+  --kfupm-blue-dark-1: #4B7B8A;       --kfupm-blue-dark-2: #395C6A;       --kfupm-blue-dark-3: #263C47;
+  --kfupm-gray-light-1: #C8C8C8;      --kfupm-gray-light-2: #D6D5D6;      --kfupm-gray-light-3: #E4E3E4;
+  --kfupm-gray-dark-1: #737373;       --kfupm-gray-dark-2: #575657;       --kfupm-gray-dark-3: #3A393A;
+  --kfupm-green-deep: #00845A;
+  --success: #2AA880; --success-light: #70BA9A; --success-dark: #009767;
+  --error: #DE5E5E;   --error-light: #DE7473;   --error-dark: #D54040;
+  --warning: #F2C56C; --warning-light: #F5D18E; --warning-dark: #F0BA4F;
+  --info: #89C4DB;    --info-light: #A2D0E3;    --info-dark: #71B8D4;
+  --success-text: #016445; --error-text: #B83C3C; --warning-text: #785D28; --info-text: #395C6A;
+  --college-general-studies: #3D3C7F;
+  --college-business: #004A81;
+  --college-chemicals-materials: #F0BA4F;
+  --college-design-built-environment: #8D5035;
+  --college-petroleum-geosciences: #A31F34;
+  --college-computing-mathematics: #6BBDBE;
+  --college-engineering-physics: #F58220;
+  --kfupm-extra-1: #7577B8; --kfupm-extra-2: #B9DB9F; --kfupm-extra-3: #F06861;
+  --utopia-navy: #0B2142;          
+  --utopia-indigo: #3A3796;        
+  --utopia-indigo-dark: #2B2873;   
+  --utopia-gold: #ECC77C;          
+  --utopia-ink: #121A3A;           
+  --utopia-sky: #EEF1F7;           
+  --utopia-ribbon-1: #8A8DEA; --utopia-ribbon-2: #5FB5E4; --utopia-ribbon-3: #57CDBE;   
+  --neutral-text: #1A1A1A;         
+  --neutral-placeholder: #3E3E3E;  
+  --neutral-field: #F1F1F1;        
+  --neutral-rule: #DDE2EA;         
+  --neutral-tint: #F3F5FA;         
+  
+  --surface: var(--white);
+  --surface-2: var(--neutral-tint);
+  --text: var(--neutral-text);
+  --text-muted: var(--kfupm-gray-dark-2);          
+  --heading: var(--kfupm-turquoise-dark-1);        
+  --nav-text: var(--kfupm-turquoise-dark-1);      
+  --link: var(--kfupm-turquoise);                  
+  --link-hover: var(--kfupm-turquoise-dark-1);
+  --action: var(--kfupm-turquoise);
+  --action-hover: var(--kfupm-turquoise-dark-1);
+  --action-text: var(--white);
+  --admission: var(--kfupm-green-deep);
+  --admission-hover: var(--kfupm-green-dark-1);
+  --figure: var(--utopia-indigo);
+  --rule: var(--neutral-rule);
+  --field: var(--neutral-field);
+  --focus: var(--kfupm-turquoise-dark-3);
+  --block: var(--utopia-indigo);                   
+  --block-text: var(--white);                      
+  --block-action: var(--utopia-gold);              
+  --block-action-text: var(--utopia-ink);          
+  --footer: var(--utopia-navy);
+  --footer-text: var(--white);
+  --navy: var(--utopia-navy);                      
+  --beige: var(--kfupm-beige);                     
+  --gold: var(--kfupm-yellow);                     
+  --gold-text: var(--utopia-navy);                 
+  --gold-figure: var(--utopia-indigo-dark);        
+  --card-1: var(--kfupm-turquoise);                
+  --card-2: var(--utopia-indigo);
+  --card-3: var(--kfupm-turquoise-dark-1);
+  --ribbon-1: var(--utopia-ribbon-1); --ribbon-2: var(--utopia-ribbon-2); --ribbon-3: var(--utopia-ribbon-3);
+  
+  --font: "Open Sans", "Segoe UI", system-ui, -apple-system, "IBM Plex Sans Arabic", sans-serif;
+  --font-display: "KFUPM Display", "KFUPM Display Fallback", "Open Sans", "Segoe UI", system-ui, -apple-system, "IBM Plex Sans Arabic", sans-serif;
+  --size-display: clamp(2.5rem, .2rem + 5.05vw, 4.75rem);         
+  --size-section-title: clamp(1.75rem, 1.4rem + 1.5vw, 2.75rem);  
+  --size-tile-title: clamp(1.5rem, 1.3rem + .7vw, 1.875rem);      
+  --size-card-title: clamp(1.25rem, 1.19rem + .25vw, 1.375rem);   
+  --size-small-title: 1.125rem;                                   
+  --size-figure: clamp(2.75rem, 2rem + 1.9vw, 4rem);              
+  --size-lead: clamp(1.125rem, 1.07rem + .22vw, 1.25rem);         
+  --size-body: 1rem;                                              
+  --size-card-text: .9375rem;                                     
+  --size-small: .875rem;                                          
+  --size-h1: 2rem;          
+  --size-h2: 1.5rem;        
+  --size-h3: 1.125rem;      
+  --measure: 60ch;
+  
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.5rem;
+  --space-6: 2rem; --space-7: 2.5rem; --space-8: 3rem; --space-9: 4rem;
+  --layout-max: 90rem;                                         
+  --layout-edge: 1rem;                                         
+  --tile-padding: clamp(1.25rem, .85rem + 1.1vw, 2rem);        
+  --tile-padding-block: clamp(2rem, 1.25rem + 2.4vw, 3.5rem);  
+  --section-space: clamp(2rem, 1.1rem + 2.6vw, 3.75rem);       
+  --card-gap: clamp(1rem, .7rem + .9vw, 1.5rem);               
+  --section: clamp(2.75rem, 1.6rem + 3.6vw, 4.5rem);
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --page-max: 84rem;
+  --header-h: 92px;
+  
+  --radius: 4px;
+  --shadow: 0 1px 2px rgba(14, 26, 38, .05), 0 6px 18px -8px rgba(14, 26, 38, .16);
+  --shadow-hover: 0 2px 4px rgba(14, 26, 38, .06), 0 14px 32px -12px rgba(14, 26, 38, .24);
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --duration-fast: .2s;   
+  --duration-slow: .6s;   
+}
+@media (max-width: 22.49rem) {
+  :root { --size-display: 2rem; }                                   
+}
+@media (min-width: 48rem) {
+  :root { --size-display: clamp(2.75rem, .2rem + 5.05vw, 4.75rem); }  
+}
+@media (min-width: 64rem) {
+  :root { --layout-edge: 1.5rem; }
+}
+@media (min-width: 64rem) {
+  :root { --size-lead: 1.125rem; --size-body: 1.125rem; --size-card-text: 1.125rem; --size-small: 1.125rem; }
+}

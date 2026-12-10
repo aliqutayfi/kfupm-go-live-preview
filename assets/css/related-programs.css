@@ -1,0 +1,26 @@
+
+.related-programs__list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--card-gap); margin: 0; padding: 0; list-style: none; }
+.related-programs__list > li { --rel: var(--kfupm-turquoise); }
+.related-programs__list > li[data-degree="MSc"] { --rel: var(--utopia-indigo); }
+.related-programs__list > li[data-degree="PhD"] { --rel: var(--kfupm-green-dark-1); }
+.related-programs__card { display: flex; flex-direction: column; gap: var(--space-2); block-size: 100%; padding: var(--space-5); border: 1px solid transparent; border-radius: var(--radius);
+  background: color-mix(in srgb, var(--rel) 12%, #FFFFFF); color: var(--text); text-decoration: none; transition: box-shadow var(--duration-fast), border-color var(--duration-fast); }
+.related-programs__card:hover { border-color: transparent; color: var(--text); box-shadow: var(--shadow-hover); }
+.related-programs__card:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.related-programs__degree { align-self: flex-start; padding: .125rem .5rem; border-radius: 2px; background: var(--rel); color: #FFFFFF; font-size: var(--size-body); font-weight: 700; }
+:root .related-programs__name { color: var(--heading); font-family: var(--font-display); font-size: var(--size-card-title); font-weight: 700; line-height: 1.25; text-wrap: balance; }
+.related-programs__length { color: var(--text-muted); font-size: var(--size-body); }
+.related-programs__card .card-cue { margin-block-start: auto; color: var(--heading); }
+@media (max-width: 71.99rem) {
+  .related-programs__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 47.99rem) {
+  .related-programs__list { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .related-programs__card { transition: none; }
+}
+@media (forced-colors: active) {
+  .related-programs__card { border: 1px solid CanvasText; }
+  .related-programs__degree { border: 1px solid CanvasText; }
+}

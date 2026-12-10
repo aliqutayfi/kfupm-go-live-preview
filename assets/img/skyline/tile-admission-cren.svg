@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A single tile for a main page (T-035), in the page's colours,: its own stretch of the pattern skyline, drawn from the vector that Noora
+     Al-Sumail attached on 2026-11-18 (SRC-0016, the design of SRC-0014), by tools/make_skyline_svg.py.
+     Do not edit by hand; run the tool again. Shapes keep the source's coordinates and order; the viewBox is the frame. -->
+<svg xmlns="http://www.w3.org/2000/svg" class="skyline skyline--tile" viewBox="3484.4 -461.4 186.8 130" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="tile-admission-cren-src-clippath"><rect x="3299.84" y="-643.55" width="554.6" height="312.06"/></clipPath>
+  </defs>
+  <g class="tile tile--base">
+    <path class="k-teal" fill="#115F66" d="M3903.64-319.47v-683.3h-644.9c-.52-.52-.98-.8-1.4-.88l.36,684.18H3903.64Z"/>
+  </g>
+  <g class="tile" style="--n:0">
+    <g clip-path="url(#tile-admission-cren-src-clippath)">
+      <rect class="k-teal" fill="#115F66" x="3484.44" y="-461.27" width="186.77" height="181.63" transform="translate(7155.6559 -740.9112) rotate(-180)"/>
+      <polygon class="k-gold" fill="#ECC77C" points="3533.27 -359.4 3533.27 -385.6 3556.67 -385.6 3556.67 -406.44 3598.98 -406.44 3598.98 -385.6 3622.39 -385.6 3622.39 -359.4 3671.21 -359.4 3671.21 -279.57 3484.44 -279.57 3484.44 -359.4 3533.27 -359.4"/>
+      <polygon class="k-teal" fill="#115F66" points="3533.27 -339.83 3533.27 -366.03 3556.67 -366.03 3556.67 -386.87 3598.98 -386.87 3598.98 -366.03 3622.39 -366.03 3622.39 -339.83 3638.93 -339.83 3638.93 -280.12 3516.72 -280.12 3516.72 -339.83 3533.27 -339.83"/>
+      <polygon class="k-gold" fill="#ECC77C" points="3621 -425.57 3671.21 -425.57 3671.21 -461.27 3582.53 -461.27 3621 -425.57"/>
+      <polygon class="k-gold" fill="#ECC77C" points="3534.66 -425.57 3484.44 -425.57 3484.44 -461.27 3577.83 -461.27 3534.66 -425.57"/>
+    </g>
+  </g>
+</svg>
