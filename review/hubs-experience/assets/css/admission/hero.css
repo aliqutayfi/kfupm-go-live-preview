@@ -1,0 +1,76 @@
+
+:root {
+  --size-main-title: clamp(3.4rem, 1.5rem + 7.6vw, 8.5rem);
+}
+.main-hero {
+  --hero-deep: var(--kfupm-turquoise); --hero-lead: var(--kfupm-green); --hero-gold: var(--utopia-gold); --hero-name: var(--heading);
+  --art-h: clamp(9rem, 4rem + 12vw, 15.5rem);
+  --rule-h: calc(var(--art-h) * 19.5 / 346.5);           
+  container-type: inline-size;
+}
+:root main > section.main-hero, .main-hero { overflow: visible; padding: 0; }
+.main-hero__inner {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "head art" "lead art" "rule rule";
+  align-items: end; column-gap: clamp(1.5rem, 4vw, 4rem); padding-block-start: var(--space-6);
+}
+.main-hero__head { grid-area: head; display: grid; justify-items: start; min-inline-size: 0; container-type: inline-size; inline-size: 100%; }
+.main-hero__art { grid-area: art; position: relative; z-index: 1; display: flex; align-items: flex-end; justify-self: end; block-size: var(--art-h);
+  margin-block-end: calc(-1 * var(--rule-h)); }  
+.main-hero__inner::after { content: ""; grid-area: rule; block-size: var(--rule-h); background: var(--hero-deep); }
+.main-hero__crumbs { margin-block-end: var(--space-4); }
+.main-hero__crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: .125rem .5rem; margin: 0; padding: 0; list-style: none; color: var(--text-muted); font-size: var(--size-small); font-weight: 600; line-height: 1.5; }
+.main-hero__crumbs li { display: inline-flex; align-items: center; gap: .5rem; }
+.main-hero__crumbs li + li::before { content: ""; inline-size: .375rem; block-size: .375rem; border-block-start: 1.5px solid currentColor; border-inline-end: 1.5px solid currentColor; transform: rotate(45deg); }
+.main-hero__crumbs a { display: inline-block; padding-block: .1875rem; color: var(--link); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: .25em; }
+.main-hero__crumbs a:hover { color: var(--link-hover); text-decoration-color: currentColor; }
+.main-hero__crumbs [aria-current] { color: var(--text); }
+[dir="rtl"] .main-hero__crumbs li + li::before { transform: rotate(-135deg); }
+:root main .main-hero__title { color: var(--hero-name); font-size: min(var(--size-main-title), 21cqi); line-height: .92; letter-spacing: -0.035em; overflow-wrap: anywhere; }
+.main-hero__lead { grid-area: lead; align-self: start; max-inline-size: 52ch; padding-block: var(--space-4) var(--space-6); color: var(--text-muted); font-size: var(--size-lead); line-height: 1.5; }
+.main-hero__photo { flex: none; inline-size: calc(var(--art-h) * .52); block-size: calc(var(--art-h) * .92); margin-block-end: var(--rule-h); overflow: hidden;
+  border-radius: 999px 999px 0 0; background: var(--neutral-tint); }
+.main-hero__photo picture { display: block; block-size: 100%; }
+.main-hero__photo img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; object-position: var(--photo-at, 50% 50%);
+  transform: scale(var(--photo-zoom, 1)); transform-origin: var(--photo-at, 50% 50%); }
+.main-hero__art .skyline { display: block; block-size: 100%; inline-size: auto; }
+.main-hero .skyline .k-teal { fill: var(--hero-deep); }
+.main-hero .skyline .k-green { fill: var(--hero-lead); }
+.main-hero .skyline .k-gold { fill: var(--hero-gold); }
+.main-hero .skyline .k-white { fill: #FFFFFF; }
+.main-hero--admission { --art-ratio: 2.585; --photo-at: 50% 78%; --photo-zoom: 1.45; }
+.main-hero--admission .skyline .tile--gate .k-teal { fill: var(--utopia-indigo); }
+.main-hero--study { --hero-deep: var(--college-business); --hero-lead: var(--kfupm-blue); --hero-gold: var(--kfupm-yellow); --hero-name: var(--college-business);
+  --art-ratio: 2.192; --photo-at: 62% 50%; }
+.main-hero--research { --hero-deep: var(--utopia-indigo-dark); --hero-lead: var(--kfupm-extra-1); --hero-gold: var(--utopia-gold); --hero-name: var(--utopia-indigo);
+  --art-ratio: 1.852; --photo-at: 55% 40%; }
+.main-hero--create { --hero-deep: var(--kfupm-turquoise); --hero-lead: var(--college-engineering-physics); --hero-gold: var(--kfupm-yellow); --hero-name: var(--kfupm-turquoise);
+  --art-ratio: 1.967; --photo-at: 50% 55%; }
+.main-hero--live { --hero-deep: var(--kfupm-green-dark-1); --hero-lead: var(--kfupm-extra-3); --hero-gold: var(--kfupm-yellow-light-1); --hero-name: var(--kfupm-green-dark-1);
+  --art-ratio: 2.099; --photo-at: 50% 45%; }
+.main-hero--discover { --hero-deep: var(--kfupm-turquoise-dark-1); --hero-lead: var(--kfupm-sand); --hero-gold: var(--kfupm-yellow); --hero-name: var(--kfupm-turquoise-dark-1);
+  --art-ratio: 2.418; --photo-at: 46% 50%; }
+.main-hero--admission .tile--door { --n: 0; }
+.main-hero--admission :is(.tile--dome-gold, .tile--landmark) { --n: 1; }
+.main-hero--admission :is(.tile--gate, .tile--meander) { --n: 2; }
+.main-hero--admission :is(.tile--quarter, .tile--cren) { --n: 3; }
+.main-hero--admission .tile--slab { --n: 4; }
+@media (prefers-reduced-motion: no-preference) {
+  .main-hero__photo { animation: main-hero-photo .7s var(--ease) backwards; }
+  .main-hero .skyline .tile:not(.tile--base) { transform-box: fill-box; transform-origin: 50% 100%; animation: main-hero-rise .6s var(--ease) backwards;
+    animation-delay: calc(.2s + var(--n, 0) * .1s); }
+}
+@keyframes main-hero-photo { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes main-hero-rise { from { opacity: 0; transform: translateY(18%); } }
+@media (max-width: 79.99rem) {
+  .main-hero__inner { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "head head" "lead art" "rule rule"; }
+  .main-hero__lead { align-self: end; padding-block: var(--space-4) var(--space-5); }
+}
+@media (max-width: 39.99rem) {
+  .main-hero { --art-h: min(9rem, calc(100cqi / var(--art-ratio))); }
+  .main-hero__inner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "lead" "art" "rule"; }
+  .main-hero__lead { padding-block: var(--space-4) var(--space-5); }
+  .main-hero__art { justify-self: end; }
+}
+@media (forced-colors: active) {
+  .main-hero__inner::after { background: CanvasText; }
+}
