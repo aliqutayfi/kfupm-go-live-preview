@@ -3,7 +3,7 @@
 :root main > section.page-hero.sky-hero { padding-block: var(--space-5) var(--sky-end); }
 .sky-hero .page-hero__text { z-index: 1; display: flex; flex-direction: column; max-inline-size: min(46rem, 62%); }
 .sky-hero__crumbs { margin-block-end: auto; padding-block-end: clamp(2.5rem, 1.5rem + 2.6vw, 3.75rem); }
-:root .sky-hero h1 { margin-block-end: .75rem; font-size: var(--size-section-title); line-height: 1.1; letter-spacing: -0.015em; }
+:root .sky-hero h1 { margin-block-end: .75rem; font-size: var(--size-page-title); line-height: 1.05; letter-spacing: -0.02em; }   
 :root .sky-hero h1:last-child { margin-block-end: 0; }
 :root .sky-hero .page-hero__lead { max-inline-size: 62ch; margin-block-end: 0; font-size: 1.125rem; }
 .sky-hero__actions { position: absolute; z-index: 1; inset-block-end: var(--sky-end); inset-inline-end: var(--tile-padding);
@@ -13,7 +13,7 @@
 .sky-hero__sky :is(picture, img) { display: block; inline-size: 100%; block-size: 100%; }
 .sky-hero__sky img { object-fit: cover; object-position: 100% 0; }
 .sky-hero__sky::after { content: ""; position: absolute; inset: 0;
-  background: linear-gradient(90deg, rgba(11, 33, 66, .9) 0%, rgba(11, 33, 66, .82) 46%, rgba(11, 33, 66, .5) 62%, rgba(11, 33, 66, 0) 80%); }
+  background: linear-gradient(90deg, rgba(var(--navy-rgb), .9) 0%, rgba(var(--navy-rgb), .82) 46%, rgba(var(--navy-rgb), .5) 62%, rgba(var(--navy-rgb), 0) 80%); }
 .sky-hero .crumbs ol { display: flex; flex-wrap: wrap; gap: .25rem .5rem; margin: 0; padding: 0; list-style: none; font-size: 1rem; font-weight: 600; }
 .sky-hero .crumbs li { display: flex; align-items: center; gap: .5rem; color: #FFFFFF; }
 .sky-hero .crumbs li + li::before { content: ""; inline-size: .4rem; block-size: .4rem; border-block-start: 1.5px solid currentColor;
@@ -27,7 +27,7 @@
   .sky-hero .page-hero__text { max-inline-size: none; padding: 0; background: none; }
   .sky-hero__crumbs { padding-block-end: 2rem; }
   .sky-hero__actions { position: static; justify-content: flex-start; margin-block-start: var(--space-5); }
-  .sky-hero__sky::after { background: rgba(11, 33, 66, .8); }
+  .sky-hero__sky::after { background: rgba(var(--navy-rgb), .8); }
 }
 @media (min-width: 64rem) {
   .sky-hero .crumbs ol { font-size: 1.125rem; }

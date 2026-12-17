@@ -33,7 +33,7 @@
     function usd(n) { return "$" + fmt0.format(round(n / RATE)); }
     function cite(key) { if (key) used[key] = true; }
     function office(key) { return DATA.offices[key] || null; }
-    function mail(o) { return '<a href="mailto:' + esc(o.email) + '">' + esc(o.email) + "</a>"; }
+    function mail(o) { return '<a href="' + esc(o.contact) + '">Contact Us<span class="visually-hidden">: ' + esc(o.name) + "</span></a>"; }
 
     function value(m, withPer) {
       if (!m) return "";
@@ -141,7 +141,7 @@
       if (c.help) {
         cite(c.help.source);
         var o = office(c.help.office);
-        r.blocks.push({ title: "Help With Tuition", html: para("<strong>" + esc(c.help.name) + ".</strong> " + esc(c.help.text)) + (o ? para("Ask the " + esc(o.name) + ": " + mail(o) + ".") : "") });
+        r.blocks.push({ title: "Help With Tuition", html: para("<strong>" + esc(c.help.name) + ".</strong> " + esc(c.help.text)) + (o ? para("Ask the " + esc(o.name) + " through " + mail(o) + ".") : "") });
       }
       if (c.route) { cite(c.route_source); r.blocks.push({ title: "How You Apply", html: para(esc(c.route) + ".") }); }
       cite(level.not_included_source);

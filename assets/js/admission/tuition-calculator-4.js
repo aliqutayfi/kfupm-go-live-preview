@@ -30,7 +30,7 @@
 
   var TITLES = { nationality: "Nationality", kfupm: "Student Type", funding: "Sponsorship / Funding", distance: "Distance From Campus" };
   var SHORT = {   // the vendor's short answers (KFUPM's own words show under them once one is chosen)
-    "nationality.saudi": "Saudi", "nationality.saudi-mother": "Child of a Saudi Mother", "nationality.resident": "Resident",
+    "nationality.saudi": "Saudi", "nationality.resident": "Resident",
     "nationality.international": "International", "nationality.non-saudi": "Non-Saudi",
     "kfupm.continuing": "Continuing", "kfupm.returning": "Returning", "kfupm.none": "Non-KFUPM",
     "funding.self": "No, I Pay Myself", "funding.employer": "Yes, Company-Sponsored",
@@ -38,7 +38,7 @@
     "distance.far": "More Than 75 km", "distance.near": "75 km or Less"
   };
   var HELP = {   // under a question until its answer has words of its own (the vendor's captions, in KFUPM's terms)
-    "ms-project.nationality": "Saudi includes the children of Saudi mothers. Resident = non-Saudi living in the Kingdom.",
+    "ms-project.nationality": "Resident = non-Saudi living in the Kingdom.",
     "bs.nationality": "Resident = non-Saudi living in the Kingdom. International = non-Saudi living outside it.",
     "ms-project.kfupm": "Continuing and Returning are for KFUPM bachelor’s graduates.",
     track: "This program runs in one year or two. The track sets when you pay, not the fee."
@@ -402,12 +402,12 @@
     return { "ms-thesis": "Thesis", phd: "Ph.D.", bs: "Bachelor’s" }[r.level.id] || "";
   }
   var YEARS = { 4: "four", 5: "five" };
-  function bsTotal(r) {
-    var len = r.level && r.level.length, tot = r.lines.filter(function (l) { return l.total; })[0];
-    if (!len || r.level.id !== "bs" || !tot || !len.years_with_skipprep) return null;
-    var n = Number(String(tot.value).replace(/[^\d.]/g, "")), year = n / len.years;
-    return { value: tot.value, words: "You pay over " + YEARS[len.years] + " years",
-      skip: E.sar(year * len.years_with_skipprep) + " over " + YEARS[len.years_with_skipprep] + " years if you skip the preparatory year with SkipPrep." };
+  function bsFee(r) {
+    var len = r.level && r.level.length, tot = r.lines.filter(function (l) { return l.total; })[0], f = r.figures[0];
+    if (!len || r.level.id !== "bs" || !tot || !len.years_with_skipprep || !f) return null;
+    return { label: "", value: f.value, words: "You pay " + (f.unit || "a year"),
+      sub: "For " + YEARS[len.years] + " years, the preparatory year included, or " + YEARS[len.years_with_skipprep] +
+        " if you skip it with SkipPrep." };
   }
   function payWords(r, f) {
     if (f.words) return f.words;
@@ -416,8 +416,8 @@
   }
 
   function resultHTML(r, moreOpen, breakOpen) {
-    var f = r.figures[0], bt = bsTotal(r);
-    if (bt) f = { label: "", value: bt.value, words: bt.words, sub: bt.skip };   // the five-year total; the yearly fee in the breakdown
+    var f = r.figures[0], fee = bsFee(r);
+    if (fee) f = fee;   // the resident's fee, with its years under it
     var numeric = /^SAR \d[\d,]*(\.\d+)?$/.test(f.value);
     var rate = Math.round(E.VAT * 100), vat = "", sub = [];
     String(f.sub || "").split(" · ").forEach(function (s) {
@@ -486,8 +486,7 @@
   }
   function barHTML(r) {
     if (r.status === "incomplete") return "";
-    var f = r.figures[0], bt = bsTotal(r);
-    if (bt) f = { label: f.label, value: bt.value, unit: "" };   // the same total as the card's head
+    var f = r.figures[0];   // the resident's fee with its unit, as in the card's head
     var numeric = /^SAR /.test(f.value);
     return '<span class="calc4-bar__sum"><span class="calc4-bar__label">' + esc(r.status === "na" ? f.label : "You pay") + "</span> " +
       '<span class="calc4-bar__amount">' + esc(numeric ? money(f.value) : f.value) + (f.unit ? " <small>" + esc(f.unit) + "</small>" : "") + "</span></span>" +

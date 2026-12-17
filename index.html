@@ -66,16 +66,16 @@
       <nav class="primary-nav" aria-label="Primary">
         <ul>
           <li><a href="study/index.html">Study</a></li>
-          <li><a href="https://www.kfupm.edu.sa/research">Research</a></li>
-          <li><a href="https://www.kfupm.edu.sa/research/research-and-business-collab/entrepreneurship-ecosystem">Create</a></li>
-          <li><a href="https://www.kfupm.edu.sa/about-us/our-story/facts-you-may-not-know-about-kfupm">Disrupt</a></li>
-          <li><a href="https://www.kfupm.edu.sa/about-us/campus-life">Live</a></li>
-          <li><a href="https://www.kfupm.edu.sa/about-us">Discover</a></li>
+          <li><a href="research/index.html">Research</a></li>
+          <li><a href="create/index.html">Create</a></li>
+          <li><a href="disrupt/index.html">Disrupt</a></li>
+          <li><a href="live/index.html">Live</a></li>
+          <li><a href="discover/index.html">Discover</a></li>
         </ul>
       </nav>
 
       <div class="header__tools">
-        <form class="header-search" role="search" aria-label="Site search" action="https://www.kfupm.edu.sa/search-results" method="get">
+        <form class="header-search" role="search" aria-label="Site search" action="search.html" method="get">
           <label class="visually-hidden" for="header-search">Search KFUPM</label>
           <input id="header-search" name="q" type="search" placeholder="Search KFUPM" autocomplete="off">
           <button class="header-search__button" type="submit" aria-label="Search">
@@ -87,19 +87,6 @@
           <span class="visually-hidden">Search</span>
         </button>
         <a class="button button--admission" href="admission/index.html">Admission</a>
-        <div class="tool-menu tool-menu--signin">
-          <button class="tool" type="button" aria-expanded="false" aria-controls="panel-signin" data-menu>Sign In
-            <svg class="tool__chevron" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="dropdown" id="panel-signin" hidden>
-            <ul>
-              <li><a href="https://www.kfupm.edu.sa/e-services/portal">Portal</a></li>
-<li><a href="https://www.kfupm.edu.sa/e-services/blackboard">Blackboard</a></li>
-<li><a href="https://outlook.office.com/mail/">Webmail</a></li>
-<li><a href="https://www.kfupm.edu.sa/e-services/registrar">Registrar Services</a></li>
-            </ul>
-          </div>
-        </div>
         <button class="tool menu-button" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-button>
           <span class="menu-button__label">Menu</span>
           <svg class="menu-button__icon menu-button__icon--open" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
@@ -109,7 +96,7 @@
     </div>
 
     <div class="search-panel" id="search-panel" hidden>
-      <form class="wrap search-panel__form" role="search" aria-label="Site search" action="https://www.kfupm.edu.sa/search-results" method="get">
+      <form class="wrap search-panel__form" role="search" aria-label="Site search" action="search.html" method="get">
         <label class="visually-hidden" for="search-field">Search KFUPM</label>
         <input id="search-field" name="q" type="search" placeholder="Search KFUPM" autocomplete="off">
         <button class="button" type="submit">Search</button>
@@ -123,11 +110,11 @@
             <summary class="menu-group__title">Explore<svg class="menu-group__chevron" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
             <ul>
               <li><a href="study/index.html">Study</a></li>
-              <li><a href="https://www.kfupm.edu.sa/research">Research</a></li>
-              <li><a href="https://www.kfupm.edu.sa/research/research-and-business-collab/entrepreneurship-ecosystem">Create</a></li>
-              <li><a href="https://www.kfupm.edu.sa/about-us/our-story/facts-you-may-not-know-about-kfupm">Disrupt</a></li>
-              <li><a href="https://www.kfupm.edu.sa/about-us/campus-life">Live</a></li>
-              <li><a href="https://www.kfupm.edu.sa/about-us">Discover</a></li>
+              <li><a href="research/index.html">Research</a></li>
+              <li><a href="create/index.html">Create</a></li>
+              <li><a href="disrupt/index.html">Disrupt</a></li>
+              <li><a href="live/index.html">Live</a></li>
+              <li><a href="discover/index.html">Discover</a></li>
               <li><a href="admission/index.html">Admission</a></li>
             </ul>
           </details>
@@ -136,7 +123,7 @@
             <ul>
               <li><a href="https://www.kfupm.edu.sa/e-services/portal">Portal</a></li>
               <li><a href="https://www.kfupm.edu.sa/e-services/blackboard">Blackboard</a></li>
-              <li><a href="https://www.kfupm.edu.sa/about-us/connect/careers">Careers</a></li>
+              <li><a href="discover/careers.html">Careers</a></li>
               <li><a href="https://www.kfupm.edu.sa/e-services/library">Library Services</a></li>
               <li><a href="https://www.kfupm.edu.sa/e-services/kfupm-it">IT Services</a></li>
               <li><a href="https://www.kfupm.edu.sa/e-services/dad">Academic Development</a></li>
@@ -148,36 +135,24 @@
           <details class="menu-group" name="site-menu-groups">
             <summary class="menu-group__title">More<svg class="menu-group__chevron" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
             <ul>
-              <li><a href="https://www.kfupm.edu.sa/about-us">About KFUPM</a></li>
+              <li><a href="discover/index.html">About KFUPM</a></li>
               <li><a href="https://alum.kfupm.edu.sa/">Alumni</a></li>
-              <li><a href="https://www.kfupm.edu.sa/about-us/discover/visit-kfupm">Campus Map</a></li>
-              <li><a href="https://www.kfupm.edu.sa/about-us/discover/visit-kfupm">Virtual Tour</a></li>
-              <li><a href="https://www.kfupm.edu.sa/research/research-and-business-collab/give">Giving</a></li>
-              <li><a href="https://www.kfupm.edu.sa/e-services/registrar">Academic Calendar</a></li>
+              <li><a href="discover/visit-kfupm.html">Campus Map</a></li>
+              <li><a href="discover/visit-kfupm.html">Virtual Tour</a></li>
+              <li><a href="create/give.html">Giving</a></li>
+              <li><a href="academic-calendar.html">Academic Calendar</a></li>
+              <li><a href="faqs.html">Frequently Asked Questions</a></li>
             </ul>
           </details>
         </div>
         <div class="menu-panel__tools">
-          <form class="menu-search" role="search" aria-label="Site search" action="https://www.kfupm.edu.sa/search-results" method="get">
+          <form class="menu-search" role="search" aria-label="Site search" action="search.html" method="get">
             <label class="visually-hidden" for="menu-search">Search KFUPM</label>
             <input id="menu-search" name="q" type="search" placeholder="Search KFUPM" autocomplete="off" enterkeyhint="search">
             <button class="menu-search__button" type="submit" aria-label="Search">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
             </button>
           </form>
-          <div class="tool-menu tool-menu--panel">
-            <button class="tool" type="button" aria-expanded="false" aria-controls="menu-signin" data-menu>Sign In
-              <svg class="tool__chevron" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <div class="dropdown" id="menu-signin" hidden>
-              <ul>
-                <li><a href="https://www.kfupm.edu.sa/e-services/portal">Portal</a></li>
-<li><a href="https://www.kfupm.edu.sa/e-services/blackboard">Blackboard</a></li>
-<li><a href="https://outlook.office.com/mail/">Webmail</a></li>
-<li><a href="https://www.kfupm.edu.sa/e-services/registrar">Registrar Services</a></li>
-              </ul>
-            </div>
-          </div>
         </div>
       </div>
     </nav>
@@ -188,14 +163,14 @@
     <div class="page-top">
       <section class="page-hero" aria-labelledby="hero-title">
         <div class="page-hero__art" aria-hidden="true">
-          <picture class="page-hero__picture"><source media="(max-width: 47.99rem)" type="image/avif" srcset="assets/img/ultimate/hero-phone-noora-mixed-992.avif 992w, assets/img/ultimate/hero-phone-noora-mixed-1488.avif 1488w" sizes="496px"><source media="(max-width: 47.99rem)" type="image/webp" srcset="assets/img/ultimate/hero-phone-noora-mixed-992.webp 992w, assets/img/ultimate/hero-phone-noora-mixed-1488.webp 1488w" sizes="496px"><source type="image/avif" srcset="assets/img/ultimate/hero-noora-mixed-1200.avif 1200w, assets/img/ultimate/hero-noora-mixed-1600.avif 1600w, assets/img/ultimate/hero-noora-mixed-2400.avif 2400w" sizes="(max-width: 71.99rem) 130vw, (min-width: 90rem) 1408px, 98vw"><img src="assets/img/ultimate/hero-noora-mixed-1200.webp" srcset="assets/img/ultimate/hero-noora-mixed-1200.webp 1200w, assets/img/ultimate/hero-noora-mixed-1600.webp 1600w, assets/img/ultimate/hero-noora-mixed-2400.webp 2400w" sizes="(max-width: 71.99rem) 130vw, (min-width: 90rem) 1408px, 98vw" width="1200" height="509" alt="" loading="eager" fetchpriority="high" decoding="async"></picture>
+          <picture class="page-hero__picture"><source media="(max-width: 47.99rem)" type="image/avif" srcset="assets/img/ultimate/hero-phone-noora-utopia-992.avif 992w, assets/img/ultimate/hero-phone-noora-utopia-1488.avif 1488w" sizes="496px"><source media="(max-width: 47.99rem)" type="image/webp" srcset="assets/img/ultimate/hero-phone-noora-utopia-992.webp 992w, assets/img/ultimate/hero-phone-noora-utopia-1488.webp 1488w" sizes="496px"><source type="image/avif" srcset="assets/img/ultimate/hero-noora-utopia-1200.avif 1200w, assets/img/ultimate/hero-noora-utopia-1600.avif 1600w, assets/img/ultimate/hero-noora-utopia-2400.avif 2400w" sizes="(max-width: 71.99rem) 130vw, (min-width: 90rem) 1408px, 98vw"><img src="assets/img/ultimate/hero-noora-utopia-1200.webp" srcset="assets/img/ultimate/hero-noora-utopia-1200.webp 1200w, assets/img/ultimate/hero-noora-utopia-1600.webp 1600w, assets/img/ultimate/hero-noora-utopia-2400.webp 2400w" sizes="(max-width: 71.99rem) 130vw, (min-width: 90rem) 1408px, 98vw" width="1200" height="509" alt="" loading="eager" fetchpriority="high" decoding="async"></picture>
         </div>
         <div class="page-hero__text">
           <p class="page-hero__kicker">King Fahd University of Petroleum &amp; Minerals</p>
           <h1 id="hero-title">Dream Big <span>and Accomplish</span></h1>
           <p class="page-hero__lead">Discover a world of limitless possibilities.</p>
           <div class="page-hero__actions">
-            <a class="button button--light" href="https://www.kfupm.edu.sa/about-us/our-story/our-accomplishments">Know More<span class="visually-hidden"> about our accomplishments</span></a>
+            <a class="button button--light" href="discover/our-story/index.html#accomplishments">Know More<span class="visually-hidden"> about our accomplishments</span></a>
             <a class="page-hero__link" href="study/programs.html">Find a Program</a>
           </div>
         </div>
@@ -204,7 +179,7 @@
       <section class="figures" aria-labelledby="facts-title">
         <div class="figures__head">
           <h2 id="facts-title">Facts &amp; Figures</h2>
-          <a class="section-link" href="https://www.kfupm.edu.sa/about-us/our-story/facts-and-rankings">Learn More<span class="visually-hidden"> about KFUPM's facts and rankings</span></a>
+          <a class="section-link" href="discover/our-story/facts-and-rankings.html">Learn More<span class="visually-hidden"> about KFUPM's facts and rankings</span></a>
         </div>
         <ul class="figures__list">
           <li class="figures__item">
@@ -234,12 +209,12 @@
             <h2 id="story-title">Our Story</h2>
             <p class="feature__statement">Students from <strong>87 countries</strong> learn and research together in Dhahran, across <strong>over 20 research centers</strong> and <strong>more than 50 strategic collaborations</strong> with prominent global enterprises.</p>
             <ul class="feature__links">
-              <li><a href="https://www.kfupm.edu.sa/about-us/our-story/mission-and-vision">Mission and Vision</a></li>
-              <li><a href="https://www.kfupm.edu.sa/about-us/our-story/history">History</a></li>
-              <li><a href="https://www.kfupm.edu.sa/about-us/our-story/facts-you-may-not-know-about-kfupm">Facts You May Not Know</a></li>
-              <li><a href="https://www.kfupm.edu.sa/about-us/our-story/our-museum">Our Museum</a></li>
+              <li><a href="discover/our-story/index.html#vision-and-mission">Mission and Vision</a></li>
+              <li><a href="discover/our-story/index.html#history">History</a></li>
+              <li><a href="discover/our-story/index.html#snapshot">Facts You May Not Know</a></li>
+              <li><a href="discover/our-story/the-lines-museum.html">Our Museum</a></li>
             </ul>
-            <a class="button feature__button" href="https://www.kfupm.edu.sa/about-us/our-story">Our Story</a>
+            <a class="button feature__button" href="discover/our-story/index.html">Our Story</a>
           </div>
           <div class="feature__art">
             <figure class="feature__picture feature__picture--painted">
@@ -269,43 +244,45 @@
               </div>
               <div class="tabs__panel" role="tabpanel" id="tabpanel-ug" aria-labelledby="tab-ug" tabindex="0">
                 <ul class="list-cards">
-                  <li><a class="list-card" href="https://www.kfupm.edu.sa/study/bachelor-of-science/">
+                  <li><a class="list-card" href="study/bachelor-of-science/index.html">
                     <span class="list-card__media"><picture><source type="image/avif" srcset="assets/img/photos/lab-student-wide-432.avif 432w" sizes="10rem"><img src="assets/img/photos/lab-student-wide-432.webp" srcset="assets/img/photos/lab-student-wide-432.webp 432w" sizes="10rem" width="432" height="270" alt="" loading="lazy" decoding="async"></picture></span>
                     <span class="list-card__body"><strong>Bachelor of Science (B.Sc.)</strong><span>Undergraduate degree</span></span>
                   </a></li>
-                  <li><a class="list-card" href="https://www.kfupm.edu.sa/study/undergraduate-concentrations-(cx)">
+                  <li><a class="list-card" href="study/concentrations/index.html">
                     <span class="list-card__media"><picture><source type="image/avif" srcset="assets/img/photos/program-cx-wide-352.avif 352w" sizes="10rem"><img src="assets/img/photos/program-cx-wide-352.webp" srcset="assets/img/photos/program-cx-wide-352.webp 352w" sizes="10rem" width="352" height="220" alt="" loading="lazy" decoding="async"></picture></span>
-                    <span class="list-card__body"><strong>Undergraduate Concentrations (CX)</strong><span>Undergraduate concentrations</span></span>
+                    <span class="list-card__body"><strong>Undergraduate Concentrations (CX)</strong><span>A specialization added to your major</span></span>
                   </a></li>
                 </ul>
               </div>
               <div class="tabs__panel" role="tabpanel" id="tabpanel-grad" aria-labelledby="tab-grad" tabindex="0" hidden>
                 <ul class="list-cards">
-                  <li><a class="list-card" href="https://www.kfupm.edu.sa/study/master-of-science-thesis-based-phd">
+                  <li><a class="list-card" href="study/master-of-science/index.html">
                     <span class="list-card__media"><picture><source type="image/avif" srcset="assets/img/photos/program-graduate-wide-432.avif 432w" sizes="10rem"><img src="assets/img/photos/program-graduate-wide-432.webp" srcset="assets/img/photos/program-graduate-wide-432.webp 432w" sizes="10rem" width="432" height="270" alt="" loading="lazy" decoding="async"></picture></span>
-                    <span class="list-card__body"><strong>Master of Science (Thesis-Based) and Ph.D.</strong><span>Graduate degrees</span></span>
+                    <span class="list-card__body"><strong>Master of Science (M.Sc.)</strong><span>By thesis or by project</span></span>
                   </a></li>
-                  <li><a class="list-card" href="https://www.kfupm.edu.sa/study/graduate-programs-ms">
-                    <span class="list-card__media"><picture><source type="image/avif" srcset="assets/img/photos/program-mx-wide-432.avif 432w" sizes="10rem"><img src="assets/img/photos/program-mx-wide-432.webp" srcset="assets/img/photos/program-mx-wide-432.webp 432w" sizes="10rem" width="432" height="270" alt="" loading="lazy" decoding="async"></picture></span>
-                    <span class="list-card__body"><strong>Master of Science (Project-Based)</strong><span>Graduate degree</span></span>
+                  <li><a class="list-card" href="study/phd-programs/index.html">
+                    <span class="list-card__media"><picture><source type="image/avif" srcset="assets/img/photos/study-phd-wide-480.avif 480w" sizes="10rem"><img src="assets/img/photos/study-phd-wide-480.webp" srcset="assets/img/photos/study-phd-wide-480.webp 480w" sizes="10rem" width="480" height="300" alt="" loading="lazy" decoding="async"></picture></span>
+                    <span class="list-card__body"><strong>Doctor of Philosophy (Ph.D.)</strong><span>Doctoral degree</span></span>
                   </a></li>
                 </ul>
               </div>
               <div class="tabs__panel" role="tabpanel" id="tabpanel-colleges" aria-labelledby="tab-colleges" tabindex="0" hidden>
                 <ul class="list-cards">
-                  <li><a class="list-card" href="https://www.kfupm.edu.sa/study/colleges">
+                  <li><a class="list-card" href="study/colleges.html">
                     <span class="list-card__media"><picture><source type="image/avif" srcset="assets/img/photos/program-colleges-wide-352.avif 352w" sizes="10rem"><img src="assets/img/photos/program-colleges-wide-352.webp" srcset="assets/img/photos/program-colleges-wide-352.webp 352w" sizes="10rem" width="352" height="220" alt="" loading="lazy" decoding="async"></picture></span>
                     <span class="list-card__body"><strong>Colleges &amp; Departments</strong><span>All colleges and their departments</span></span>
                   </a></li>
                 </ul>
               </div>
-              <form class="search-form" role="search" aria-labelledby="finder-title" action="https://www.kfupm.edu.sa/search-results" method="get">
+              <form class="search-form" role="search" aria-labelledby="finder-title" action="study/programs.html#programs" method="get">
                 <p class="search-form__title" id="finder-title">Search for a Program</p>
                 <label class="visually-hidden" for="finder-type">Program type</label>
-                <select id="finder-type" name="type">
+                <select id="finder-type" name="level">
                   <option value="">Select Program Type</option>
-                  <option value="undergraduate">Undergraduate</option>
-                  <option value="graduate">Graduate</option>
+                  <option value="bachelor">Bachelor's Degrees</option>
+                  <option value="cx">Undergraduate Concentrations</option>
+                  <option value="master">Master's Degrees</option>
+                  <option value="phd">Ph.D. Degrees</option>
                 </select>
                 <label class="visually-hidden" for="finder-q">Keywords</label>
                 <input id="finder-q" name="q" type="search" placeholder="Enter Keywords">
@@ -315,12 +292,10 @@
             <div class="info-card">
               <span class="info-card__media"><picture><source type="image/avif" srcset="assets/img/photos/intl-admission-wide-456.avif 456w" sizes="12rem"><img src="assets/img/photos/intl-admission-wide-456.webp" srcset="assets/img/photos/intl-admission-wide-456.webp 456w" sizes="12rem" width="456" height="304" alt="International students posing in a yellow frame in front of the KFUPM water tower" loading="lazy" decoding="async"></picture></span>
               <div class="info-card__body">
-                <h3><a href="https://www.kfupm.edu.sa/study/international-students">International Students</a></h3>
+                <h3>International Students</h3>
                 <p>Applying from outside Saudi Arabia: admission, tuition and scholarships, and visas.</p>
                 <ul class="info-card__links">
-                  <li><a href="https://www.kfupm.edu.sa/study/international-students/apply-as-an-international-student">Apply as an International Student</a></li>
-                  <li><a href="https://www.kfupm.edu.sa/study/international-students/fees-and-scholarships">Tuition Costs and Scholarships</a></li>
-                  <li><a href="https://www.kfupm.edu.sa/study/international-students/visa-requirements">Visa Requirements</a></li>
+                  <li><a href="admission/international.html">Explore the International Hub</a></li>
                 </ul>
               </div>
             </div>
@@ -344,18 +319,18 @@
         <div class="intro-cards__text">
           <h2 id="research-title">Research &amp; Innovation</h2>
           <p>The strategy driving research for humanity, and the centers and ecosystem that carry it out.</p>
-          <a class="section-link" href="https://www.kfupm.edu.sa/research/our-research">Research at KFUPM</a>
+          <a class="section-link" href="research/our-research.html">Research at KFUPM</a>
         </div>
         <ul class="tile-cards">
-          <li><a class="tile-card" href="https://www.kfupm.edu.sa/research/our-research">
+          <li><a class="tile-card" href="research/our-research.html">
             <span class="tile-card__media"><picture><source type="image/avif" srcset="assets/img/photos/research-pillars-wide-432.avif 432w" sizes="(min-width: 48rem) 21vw, 36vw"><img src="assets/img/photos/research-pillars-wide-432.webp" srcset="assets/img/photos/research-pillars-wide-432.webp 432w" sizes="(min-width: 48rem) 21vw, 36vw" width="432" height="288" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="tile-card__body"><strong class="tile-card__title">Research Pillars</strong><span>Learn more about the strategy driving research for humanity</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
-          <li><a class="tile-card" href="https://www.kfupm.edu.sa/research/our-research/our-research-centers">
+          <li><a class="tile-card" href="research/research-centers.html">
             <span class="tile-card__media"><picture><source type="image/avif" srcset="assets/img/photos/hydrogen-lab-wide-480.avif 480w, assets/img/photos/hydrogen-lab-wide-720.avif 720w" sizes="(min-width: 48rem) 21vw, 36vw"><img src="assets/img/photos/hydrogen-lab-wide-480.webp" srcset="assets/img/photos/hydrogen-lab-wide-480.webp 480w, assets/img/photos/hydrogen-lab-wide-720.webp 720w" sizes="(min-width: 48rem) 21vw, 36vw" width="480" height="360" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="tile-card__body"><strong class="tile-card__title">Research Centers</strong><span>Step into the dynamic hubs that drive scientific innovation at KFUPM</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
-          <li><a class="tile-card" href="https://www.kfupm.edu.sa/research/research-and-business-collab/entrepreneurship-ecosystem">
+          <li><a class="tile-card" href="create/index.html">
             <span class="tile-card__media"><picture><source type="image/avif" srcset="assets/img/photos/solar-car-portrait-458.avif 458w" sizes="(min-width: 48rem) 21vw, 36vw"><img src="assets/img/photos/solar-car-portrait-458.webp" srcset="assets/img/photos/solar-car-portrait-458.webp 458w" sizes="(min-width: 48rem) 21vw, 36vw" width="458" height="572" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="tile-card__body"><strong class="tile-card__title">Entrepreneurship Ecosystem</strong><span>Our ecosystem connects you with mentors, funding opportunities, and a community of innovators</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
@@ -369,17 +344,17 @@
           <h2 id="discover-title">Discover</h2>
         </div>
         <ul class="cards cards--three cards--landscape cards--colored-foot">
-          <li><a class="card" href="https://www.kfupm.edu.sa/about-us/discover/kfupm-attributes">
+          <li><a class="card" href="discover/kfupm-attributes-and-traits.html">
             <span class="card__media"><picture><source type="image/avif" srcset="assets/img/photos/attributes-wide-960.avif 960w" sizes="(min-width: 48rem) 28vw, 92vw"><img src="assets/img/photos/attributes-wide-960.webp" srcset="assets/img/photos/attributes-wide-960.webp 960w" sizes="(min-width: 48rem) 28vw, 92vw" width="960" height="540" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="card__body"><strong class="card__title">KFUPM's Attributes</strong><span>The foundation of knowledge creation, collaborative innovation, and transformative education</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
-          <li><a class="card" href="https://www.kfupm.edu.sa/about-us/discover/7-habits-kfupm-students">
+          <li><a class="card" href="discover/kfupm-attributes-and-traits.html#habits">
             <span class="card__media"><picture><source type="image/avif" srcset="assets/img/photos/students-drone-wide-960.avif 960w" sizes="(min-width: 48rem) 28vw, 92vw"><img src="assets/img/photos/students-drone-wide-960.webp" srcset="assets/img/photos/students-drone-wide-960.webp 960w" sizes="(min-width: 48rem) 28vw, 92vw" width="960" height="640" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="card__body"><strong class="card__title">The 7 Habits of KFUPM Students</strong><span>Curious minds, bold thinkers, and determined doers. Discover the habits that define all KFUPM students</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
-          <li><a class="card" href="https://www.kfupm.edu.sa/about-us/discover/ai-x">
+          <li><a class="card" href="disrupt/ai-x.html">
             <span class="card__media"><picture><source type="image/avif" srcset="assets/img/photos/aix-wide-960.avif 960w" sizes="(min-width: 48rem) 28vw, 92vw"><img src="assets/img/photos/aix-wide-960.webp" srcset="assets/img/photos/aix-wide-960.webp 960w" sizes="(min-width: 48rem) 28vw, 92vw" width="960" height="540" alt="" loading="lazy" decoding="async"></picture></span>
-            <span class="card__body"><strong class="card__title">AI+X&trade; Foundation</strong><span>AI is integrated across all disciplines, preparing students for an AI-driven global economy</span><span class="card-cue" aria-hidden="true">Explore</span></span>
+            <span class="card__body"><strong class="card__title">AI+X<sup class="reg">®</sup> Foundation</strong><span>AI is integrated across all disciplines, preparing students for an AI-driven global economy</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
         </ul>
       </div>
@@ -398,12 +373,12 @@
           <p>Explore opportunities to study in Saudi Arabia and join our thriving international student community. The path to your future starts here.</p>
         </div>
         <ul class="dark-tile__cards">
-          <li><a class="tile-card tile-card--light" href="https://www.kfupm.edu.sa/study/international-students/study-in-saudi-arabia">
+          <li><a class="tile-card tile-card--light" href="live/study-in-saudi-arabia.html">
             <span class="tile-card__media"><picture><source type="image/avif" srcset="assets/img/photos/saudi-wide-360.avif 360w" sizes="(min-width: 48rem) 20vw, 36vw"><img src="assets/img/photos/saudi-wide-360.webp" srcset="assets/img/photos/saudi-wide-360.webp 360w" sizes="(min-width: 48rem) 20vw, 36vw" width="360" height="240" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="tile-card__body"><strong class="tile-card__title">Study in Saudi Arabia</strong><span>Discover the Saudi hospitality, traditions, and opportunities for academic and personal growth</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
-          <li><a class="tile-card tile-card--light" href="https://www.kfupm.edu.sa/study/international-students">
-            <span class="tile-card__media"><picture><source type="image/avif" srcset="assets/img/photos/letters-wide-960.avif 960w" sizes="(min-width: 48rem) 20vw, 36vw"><img src="assets/img/photos/letters-wide-960.webp" srcset="assets/img/photos/letters-wide-960.webp 960w" sizes="(min-width: 48rem) 20vw, 36vw" width="960" height="540" alt="" loading="lazy" decoding="async"></picture></span>
+          <li><a class="tile-card tile-card--light" href="admission/international.html">
+            <span class="tile-card__media"><picture><source type="image/avif" srcset="assets/img/photos/letters-card-960.avif 960w" sizes="(min-width: 48rem) 20vw, 36vw"><img src="assets/img/photos/letters-card-960.webp" srcset="assets/img/photos/letters-card-960.webp 960w" sizes="(min-width: 48rem) 20vw, 36vw" width="960" height="600" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="tile-card__body"><strong class="tile-card__title">International Students</strong><span>Learn about our application process, and the comprehensive benefits KFUPM offers</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
         </ul>
@@ -416,7 +391,7 @@
           <h2 id="connect-title">Connect</h2>
         </div>
         <ul class="side-cards">
-          <li><a class="side-card" href="https://www.kfupm.edu.sa/about-us/our-story/leadership">
+          <li><a class="side-card" href="discover/our-story/leadership.html">
             <span class="side-card__media"><picture><source type="image/avif" srcset="assets/img/photos/campus-tower-portrait-640.avif 640w" sizes="(min-width: 72rem) 13rem, (min-width: 48rem) 30vw, 36vw"><img src="assets/img/photos/campus-tower-portrait-640.webp" srcset="assets/img/photos/campus-tower-portrait-640.webp 640w" sizes="(min-width: 72rem) 13rem, (min-width: 48rem) 30vw, 36vw" width="640" height="800" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="side-card__body"><strong class="card__title">Meet our Leadership</strong><span>Get to know KFUPM's leadership team and their vision for the future</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
@@ -424,7 +399,7 @@
             <span class="side-card__media"><picture><source type="image/avif" srcset="assets/img/photos/alumni-wide-720.avif 720w" sizes="(min-width: 72rem) 13rem, (min-width: 48rem) 30vw, 36vw"><img src="assets/img/photos/alumni-wide-720.webp" srcset="assets/img/photos/alumni-wide-720.webp 720w" sizes="(min-width: 72rem) 13rem, (min-width: 48rem) 30vw, 36vw" width="720" height="480" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="side-card__body"><strong class="card__title">Alumni</strong><span>Stay connected through alumni networking events, and discover ways to contribute to KFUPM's legacy</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
-          <li><a class="side-card" href="https://www.kfupm.edu.sa/about-us/connect/careers">
+          <li><a class="side-card" href="discover/careers.html">
             <span class="side-card__media"><picture><source type="image/avif" srcset="assets/img/photos/careers-wide-720.avif 720w" sizes="(min-width: 72rem) 13rem, (min-width: 48rem) 30vw, 36vw"><img src="assets/img/photos/careers-wide-720.webp" srcset="assets/img/photos/careers-wide-720.webp 720w" sizes="(min-width: 72rem) 13rem, (min-width: 48rem) 30vw, 36vw" width="720" height="480" alt="" loading="lazy" decoding="async"></picture></span>
             <span class="side-card__body"><strong class="card__title">Careers</strong><span>Advance your career at KFUPM with rewarding opportunities and competitive benefits</span><span class="card-cue" aria-hidden="true">Explore</span></span>
           </a></li>
@@ -487,15 +462,33 @@
         </div>
         <div class="news__grid">
           <article class="news-feature">
-            <a href="https://news.kfupm.edu.sa/news/karate-and-taekwondo-a-showcase-of-skill-and-discipline/384/">
-              <span class="news-feature__media"><picture><img src="assets/img/news/GTS_4646_copy.max-1900x1900.jpg" width="1852" height="1158" alt="" loading="lazy" decoding="async"></picture></span>
+            <a href="https://news.kfupm.edu.sa/news/first-postdoc-rally-connects-a-growing-research-community/386/">
+              <span class="news-feature__media"><picture><img src="assets/img/news/7.max-1900x1900.jpg" width="1280" height="800" alt="" loading="lazy" decoding="async"></picture></span>
               <span class="news-feature__body">
-                <span class="card__meta"><span class="tag">Events</span><time datetime="2026-12-10">10 December 2026</time></span>
-                <strong class="news-feature__title">Karate and Taekwondo: A Showcase of Skill and Discipline</strong>
+                <span class="card__meta"><span class="tag">Events</span><time datetime="2026-12-17">17 December 2026</time></span>
+                <strong class="news-feature__title">First Postdoc Rally Connects A Growing Research Community</strong>
               </span>
             </a>
           </article>
           <ul class="news-list">
+            <li><article class="news-item">
+              <a href="https://news.kfupm.edu.sa/news/when-engineering-comes-to-life-at-the-cie-expo/385/">
+                <span class="news-item__body">
+                  <span class="card__meta"><span class="tag">Events</span><time datetime="2026-12-13">13 December 2026</time></span>
+                  <strong class="card__title">When Engineering Comes to Life at the CIE Expo</strong>
+                </span>
+                <span class="news-item__media"><picture><img src="assets/img/news/SAE_0654_copy.max-420x420.jpg" width="420" height="262" alt="" loading="lazy" decoding="async"></picture></span>
+              </a>
+            </article></li>
+            <li><article class="news-item">
+              <a href="https://news.kfupm.edu.sa/news/karate-and-taekwondo-a-showcase-of-skill-and-discipline/384/">
+                <span class="news-item__body">
+                  <span class="card__meta"><span class="tag">Events</span><time datetime="2026-12-10">10 December 2026</time></span>
+                  <strong class="card__title">Karate and Taekwondo: A Showcase of Skill and Discipline</strong>
+                </span>
+                <span class="news-item__media"><picture><img src="assets/img/news/GTS_4646_copy.max-420x420.jpg" width="420" height="262" alt="" loading="lazy" decoding="async"></picture></span>
+              </a>
+            </article></li>
             <li><article class="news-item">
               <a href="https://news.kfupm.edu.sa/news/chemathon-2026-showcases-emerging-research-talent/383/">
                 <span class="news-item__body">
@@ -503,24 +496,6 @@
                   <strong class="card__title">CHEMATHON 2026 Showcases Emerging Research Talent</strong>
                 </span>
                 <span class="news-item__media"><picture><img src="assets/img/news/GTS_0390_copy.max-420x420.jpg" width="420" height="262" alt="" loading="lazy" decoding="async"></picture></span>
-              </a>
-            </article></li>
-            <li><article class="news-item">
-              <a href="https://news.kfupm.edu.sa/news/50-innovative-projects-on-display-at-the-design-expo/382/">
-                <span class="news-item__body">
-                  <span class="card__meta"><span class="tag">Events</span><time datetime="2026-12-07">7 December 2026</time></span>
-                  <strong class="card__title">50 Innovative Projects on Display at the Design Expo</strong>
-                </span>
-                <span class="news-item__media"><picture><img src="assets/img/news/ADA_7768_copy.max-420x420.jpg" width="420" height="262" alt="" loading="lazy" decoding="async"></picture></span>
-              </a>
-            </article></li>
-            <li><article class="news-item">
-              <a href="https://news.kfupm.edu.sa/news/turning-digital-business-research-into-real-tools/381/">
-                <span class="news-item__body">
-                  <span class="card__meta"><span class="tag">Research</span><time datetime="2026-12-06">6 December 2026</time></span>
-                  <strong class="card__title">Turning Digital Business Research into Real Tools</strong>
-                </span>
-                <span class="news-item__media"><picture><img src="assets/img/news/SAE_9281_copy.max-420x420.jpg" width="420" height="262" alt="" loading="lazy" decoding="async"></picture></span>
               </a>
             </article></li>
           </ul>
@@ -536,9 +511,8 @@
           <h2 id="footer-find">Find Us</h2>
           <address>Dhahran, 31261, KSA</address>
           <ul>
-            <li><a href="tel:+966138600000" dir="ltr">+966 (13) 860-0000</a></li>
-            <li><a href="mailto:info@kfupm.edu.sa">info@kfupm.edu.sa</a></li>
-            <li><a href="https://www.kfupm.edu.sa/about-us/connect/contact-us">Contact Us</a></li>
+            <li><a href="discover/contact-us.html">Contact Us</a></li>
+            <li><a href="faqs.html">Frequently Asked Questions</a></li>
           </ul>
           <ul class="social" aria-label="KFUPM on social media">
             <li><a href="https://www.kfupm.edu.sa/follow-us/instagram"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.25" fill="currentColor"/></svg><span class="visually-hidden">Instagram</span></a></li>
@@ -551,25 +525,25 @@
           <h2 id="footer-discover">Discover KFUPM</h2>
           <ul>
             <li><a href="https://news.kfupm.edu.sa/">News</a></li>
-            <li><a href="https://www.kfupm.edu.sa/about-us/discover/visit-kfupm">Visit KFUPM</a></li>
-            <li><a href="https://www.kfupm.edu.sa/about-us/our-story/leadership">KFUPM Leadership</a></li>
+            <li><a href="discover/visit-kfupm.html">Visit KFUPM</a></li>
+            <li><a href="discover/our-story/leadership.html">KFUPM Leadership</a></li>
           </ul>
         </section>
         <nav class="footer__col" aria-labelledby="footer-for">
           <h2 id="footer-for">Information For</h2>
           <ul>
             <li><a href="study/index.html">Future Students</a></li>
-            <li><a href="https://www.kfupm.edu.sa/study/international-students">International Students</a></li>
+            <li><a href="admission/international.html">International Students</a></li>
             <li><a href="https://www.kfupm.edu.sa/e-services/portal">Current Students</a></li>
-            <li><a href="https://www.kfupm.edu.sa/research">Faculty and Researchers</a></li>
-            <li><a href="https://www.kfupm.edu.sa/research/research-and-business-collab">Industry Partners</a></li>
+            <li><a href="research/index.html">Faculty and Researchers</a></li>
+            <li><a href="create/industry/index.html">Industry Partners</a></li>
             <li><a href="https://alum.kfupm.edu.sa/">Alumni</a></li>
           </ul>
         </nav>
         <section class="footer__col footer__col--promo" aria-labelledby="footer-dream">
           <h2 id="footer-dream">How We Dream and Accomplish</h2>
           <p>Our achievements shape the future. Discover our journey.</p>
-          <a class="button button--on-dark" href="https://www.kfupm.edu.sa/about-us/our-story/our-accomplishments">Know More<span class="visually-hidden"> about our accomplishments</span></a>
+          <a class="button button--on-dark" href="discover/our-story/index.html#accomplishments">Know More<span class="visually-hidden"> about our accomplishments</span></a>
         </section>
       </div>
       <div class="footer__base">
@@ -579,8 +553,10 @@
 </svg></a>
         <p>&copy; 2026. All rights reserved</p>
         <ul>
-          <li><a href="https://www.kfupm.edu.sa/privacy-policy">Privacy Notice</a></li>
-          <li><a href="https://www.kfupm.edu.sa/terms-of-use">Terms of Service</a></li>
+          <li><a href="privacy-policy.html">Privacy Notice</a></li>
+          <li><a href="terms-of-use.html">Terms of Use</a></li>
+          <li><a href="accessibility-statement.html">Accessibility Statement</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
         </ul>
       </div>
     </div>

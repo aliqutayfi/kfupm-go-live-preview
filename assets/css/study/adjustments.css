@@ -54,7 +54,7 @@ main[data-fx-facts="cards"] .fx-facts--about .fx-facts__list > div { padding: va
 @media (min-width: 64rem) {
   :root :is(.primary-nav a, .tool, .button, .section-link, .crumbs ol, .footer__base, .footer__col address, .footer__col p, .skip-link) { font-size: 1.125rem; }
   :root :is(.o5-field label, .o5-sort, .o5-table th a, .o5-table td, .o5-pager button, .o5-pager__gap, .o5-count, .o5-way__tag, .o5-way__text,
-    .o5-compare__tag, .o5-compare__lead, .o5-compare__rows dt, .o5-compare__rows dd, .o5-compare__note p, .o5-status, .o5-window-bar p) { font-size: 1.125rem; }
+    .o5-compare__lead, .o5-compare__rows dt, .o5-compare__rows dd, .o5-compare__note p, .o5-status, .o5-window-bar p) { font-size: 1.125rem; }
   :root :is(.path-step__when, .path-step__level, .path-step p, .tile-card__body > span, .card-cue, .college p,
     .rankings__label, .reason p, .quote-card__quote, .quote-card__person, .quote-card__person b, .card__body > span, .hub-search__label,
     .hub-search__all, .hub-search__button-text, .figures__label) { font-size: 1.125rem; }

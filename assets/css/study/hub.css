@@ -1,2 +1,13 @@
 
 @media (min-width: 64rem) { .college-cards--six { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 48rem) {
+  .hub-hero h1 { margin-block-end: clamp(.625rem, calc(.625rem + 3svh - 21px), 1rem); }
+  .hub-hero .page-hero__lead { margin-block-end: clamp(1.125rem, calc(1.125rem + 7svh - 49px), 2rem); }
+  .hub-hero .hub-search__label { margin-block-end: clamp(.375rem, calc(.375rem + 3svh - 21px), .75rem); }
+}
+:root .beyond .tile-card__body { gap: var(--space-3); padding: var(--space-6); }
+:root .beyond .tile-card__body > span:not([class]) { max-inline-size: 34ch; }
+@media (max-width: 47.99rem) {
+  :root .beyond .tile-card__body { padding: var(--space-5); }
+}
+:root .beyond .beyond__keep { white-space: nowrap; }   

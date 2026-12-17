@@ -117,3 +117,30 @@ for (const tabs of document.querySelectorAll("[data-tabs]")) {
     select(list[(moves[event.key] + list.length) % list.length], true);
   });
 }
+
+{
+  const day = (iso) => new Date(`${iso}T00:00:00+03:00`);
+  const longDate = (iso) => {
+    const d = day(iso);
+    const month = d.toLocaleDateString("en-US", { month: "long", timeZone: "Asia/Riyadh" });
+    const n = d.toLocaleDateString("en-US", { day: "numeric", timeZone: "Asia/Riyadh" });
+    const y = d.toLocaleDateString("en-US", { year: "numeric", timeZone: "Asia/Riyadh" });
+    return `${n} ${month} ${y}`;
+  };
+  for (const node of document.querySelectorAll("[data-window]")) {
+    const status = node.querySelector("[data-window-status]");
+    if (!status || !node.dataset.opens || !node.dataset.closes) continue;
+    const now = new Date();
+    const opens = day(node.dataset.opens);
+    const closes = new Date(day(node.dataset.closes).getTime() + 86399000);
+    const short = "windowShort" in node.dataset;
+    let text;
+    let state;
+    if (now < opens) { text = short ? "Not Open Yet" : `Opens ${longDate(node.dataset.opens)}`; state = "soon"; }
+    else if (now <= closes) { text = short ? "Open Now" : `Open Now, Until ${longDate(node.dataset.closes)}`; state = "open"; }
+    else { text = short ? "Closed" : "Closed for This Year"; state = "closed"; }
+    status.textContent = text;
+    status.dataset.status = state;
+    node.dataset.state = state;
+  }
+}
