@@ -66,3 +66,21 @@
   .cal-files, .cal-mark[data-mark="now"], .cal-mark[data-mark="next"] { display: none; }
   .cal-table { overflow: visible; }
 }
+.cal-breaks { grid-template-columns: minmax(0, 1fr); gap: 0 var(--card-gap); }
+.cal-breaks li { padding-block: var(--space-4); }
+@media (min-width: 40rem) and (max-width: 63.99rem) {
+  .cal-breaks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cal-breaks li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (min-width: 64rem) {
+  .cal-breaks { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cal-breaks li { grid-column: span 2; }
+  .cal-breaks[data-rest="2"] li:nth-last-child(-n+2) { grid-column: span 3; }
+  .cal-breaks[data-rest="1"] li:last-child { grid-column: 1 / -1; }
+}
+.cal-more__list { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.cal-more__list li { gap: var(--space-2); }
+.cal-more__list p { color: var(--text); }
+.cal-terms { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 48rem) { .cal-terms { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); } }
+.cal-glance .section-head p, .cal-more .section-head p, .cal-page .section-head p { max-inline-size: none; }

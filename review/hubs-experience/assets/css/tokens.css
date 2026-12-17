@@ -61,6 +61,7 @@
   --utopia-ink: #121A3A;           
   --utopia-sky: #EEF1F7;           
   --utopia-ribbon-1: #8A8DEA; --utopia-ribbon-2: #5FB5E4; --utopia-ribbon-3: #57CDBE;   
+  --stair-cyan: #45B0DF; --stair-violet: #5F5CC3; --stair-periwinkle: #A5A9EC;
   --neutral-text: #1A1A1A;         
   --neutral-placeholder: #3E3E3E;  
   --neutral-field: #F1F1F1;        
@@ -83,13 +84,15 @@
   --admission-hover: var(--kfupm-green-dark-1);
   --figure: var(--utopia-indigo);
   --rule: var(--neutral-rule);
-  --block-line: rgba(11, 33, 66, .14);          
+  --navy-rgb: 11, 33, 66;                          
+  --block-line: rgba(var(--navy-rgb), .14);        
   --block-line-on-dark: rgba(255, 255, 255, .18);  
   --field: var(--neutral-field);
   --focus: var(--kfupm-turquoise-dark-3);
   --block: var(--utopia-indigo);                   
   --block-text: var(--white);                      
   --block-action: var(--utopia-gold);              
+  --gold-words: var(--utopia-gold);                
   --block-action-text: var(--utopia-ink);          
   --footer: var(--utopia-navy);
   --footer-text: var(--white);
@@ -102,6 +105,8 @@
   --card-2: var(--utopia-indigo);
   --card-3: var(--kfupm-turquoise-dark-1);
   --ribbon-1: var(--utopia-ribbon-1); --ribbon-2: var(--utopia-ribbon-2); --ribbon-3: var(--utopia-ribbon-3);
+  --corner-a: #D9DDF6; --corner-b: #EEF6F5;        
+  --sky-filter: none;                              
   
   --font: "Open Sans", "Segoe UI", system-ui, -apple-system, "IBM Plex Sans Arabic", sans-serif;
   --font-display: "KFUPM Display", "KFUPM Display Fallback", "Open Sans", "Segoe UI", system-ui, -apple-system, "IBM Plex Sans Arabic", sans-serif;
@@ -154,3 +159,46 @@
 @media (min-width: 64rem) {
   :root { --size-lead: 1.125rem; --size-body: 1.125rem; --size-card-text: 1.125rem; --size-small: 1.125rem; }
 }
+:root[data-theme="kfupm"] {
+  --utopia-navy: #062B2E;                              
+  --navy-rgb: 6, 43, 46;
+  --utopia-indigo: var(--kfupm-green-dark-1);          
+  --utopia-indigo-dark: var(--kfupm-green-dark-2);     
+  --utopia-gold: var(--kfupm-yellow);                  
+  --gold-words: var(--kfupm-yellow-light-1);           
+  --utopia-ink: var(--kfupm-turquoise-dark-3);         
+  --utopia-sky: #EEF5F4;                               
+  --utopia-ribbon-1: var(--kfupm-green-light-1); --utopia-ribbon-2: var(--kfupm-blue); --utopia-ribbon-3: var(--kfupm-turquoise-light-2);
+  --stair-cyan: var(--kfupm-blue); --stair-violet: var(--kfupm-turquoise); --stair-periwinkle: var(--kfupm-turquoise-light-2);
+  --neutral-rule: #DCE3E4;                             
+  --neutral-tint: #F2F6F6;
+  --corner-a: #CDEAE5; --corner-b: #EEF7F5;
+  --sky-filter: hue-rotate(-36deg);                    
+}
+:root[data-theme="utopia"] {
+  --utopia-navy: #171D46;                              
+  --navy-rgb: 23, 29, 70;
+  --kfupm-turquoise: #1F4FA0;                          
+  --kfupm-turquoise-dark-1: var(--utopia-indigo-dark); 
+  --kfupm-turquoise-dark-2: #1F1C5A;
+  --kfupm-turquoise-dark-3: var(--utopia-ink);         
+  --kfupm-turquoise-light-1: #7C87C8; --kfupm-turquoise-light-2: #A5A9EC; --kfupm-turquoise-light-3: #CDD0F3;
+  --kfupm-green: #6A4FD0;                              
+  --kfupm-green-deep: #5B3FB8;                         
+  --kfupm-green-dark-1: #47309A; --kfupm-green-dark-2: #37257A; --kfupm-green-dark-3: #261A57;
+  --kfupm-green-light-1: #9C8BE0; --kfupm-green-light-2: #BDB1EA; --kfupm-green-light-3: #DDD7F5;
+  --kfupm-yellow: var(--utopia-gold);                  
+  --kfupm-yellow-light-1: #F2D9A3; --kfupm-yellow-light-2: #F6E5C0; --kfupm-yellow-light-3: #FAF0DC;
+  --neutral-text: var(--utopia-ink);                   
+  --text-muted: #4A5370;                               
+  --card-3: #5B3FB8;                                   
+  --corner-a: #DCD6F7; --corner-b: #EEF0FC;
+  --sky-filter: hue-rotate(18deg);                     
+}
+:root[data-theme] :is(.p6-hero__sky, .sky-hero__sky, .o5-sky__sky, .dark-tile__sky) picture,
+:root[data-theme] :is(.site-footer, .rankings)::before,
+:root[data-theme="utopia"] :is(.page-hero__art, .dark-tile__plane, .feature__picture, .next-step__art, .cta-card__media:not(.cta-card__media--cutout)) picture { filter: var(--sky-filter); }
+:root[data-theme="kfupm"] :is(.next-step__art, .cta-card__media:not(.cta-card__media--cutout)) picture { position: relative; }
+:root[data-theme="kfupm"] :is(.page-hero__art, .dark-tile__plane, .feature__picture, .next-step__art, .cta-card__media:not(.cta-card__media--cutout)) picture { isolation: isolate; }
+:root[data-theme="kfupm"] :is(.page-hero__art, .dark-tile__plane, .feature__picture, .next-step__art, .cta-card__media:not(.cta-card__media--cutout)) picture::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; background: var(--kfupm-turquoise); mix-blend-mode: color; opacity: .8; }

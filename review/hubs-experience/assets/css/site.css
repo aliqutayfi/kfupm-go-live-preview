@@ -68,7 +68,7 @@ button, input, select { font: inherit; color: inherit; }
   inline-size: 100%; block-size: 44px; padding: 0 2.75rem 0 .75rem; border: 1px solid transparent; border-radius: var(--radius);
   background: var(--field); color: var(--text); font-size: 1rem;
 }
-.header-search input::placeholder, .menu-search input::placeholder { color: #3E3E3E; opacity: 1; }
+.header-search input::placeholder, .menu-search input::placeholder { color: var(--neutral-placeholder); opacity: 1; }
 .header-search input:focus, .menu-search input:focus { border-color: var(--admission); background: #FFFFFF; }
 .header-search input:focus-visible, .menu-search input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .header-search__button, .menu-search__button { position: absolute; inset-inline-end: 4px; inset-block-start: 4px; display: grid; place-items: center; inline-size: 36px; block-size: 36px; padding: 0; border: 0; border-radius: var(--radius); background: transparent; color: var(--admission); cursor: pointer; }
@@ -191,9 +191,6 @@ button, input, select { font: inherit; color: inherit; }
 .fact__figure { margin-block-end: var(--space-2); color: var(--figure); font-size: var(--size-figure); line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; }
 .fact__figure span { position: relative; inset-block-start: -.95em; margin-inline-start: 2px; font-size: 1.25rem; letter-spacing: 0; }
 .fact__label { max-inline-size: 15rem; font-size: 1rem; line-height: 1.5; color: var(--text); }
-[data-theme="kfupm"] { --corner-a: #CDEAE5; --corner-b: #EEF7F5; }
-[data-theme="utopia"] { --corner-a: #DCD6F7; --corner-b: #EEF0FC; }
-[data-theme="mixed"] { --corner-a: #D9DDF6; --corner-b: #EEF6F5; }
 .story__grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
 .story__media { position: relative; isolation: isolate; padding-block: 1.25rem 2.5rem; padding-inline-start: 2rem; }
 .story__swirl { position: absolute; z-index: -1; inset-inline-start: -1.5rem; inset-block-start: -1rem; inline-size: 13rem; }

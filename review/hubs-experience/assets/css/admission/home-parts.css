@@ -21,9 +21,9 @@ main.option-2 { --o2-1: var(--kfupm-turquoise); --o2-2: var(--kfupm-green); --o2
   grid-template-columns: repeat(6, var(--s)); grid-template-rows: repeat(3, var(--s)); }
 .o2-stairs__cell { grid-column: var(--c); grid-row: var(--r); }
 .o2-stairs__cell--tile { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
-.o2-stairs__cell--indigo { background: #3A3796; }
-.o2-stairs__cell--cyan { background: #45B0DF; }
-.o2-stairs__cell--periwinkle { background: #A5A9EC; }
+.o2-stairs__cell--indigo { background: var(--utopia-indigo); }
+.o2-stairs__cell--cyan { background: var(--stair-cyan); }
+.o2-stairs__cell--periwinkle { background: var(--stair-periwinkle); }
 .o2-stairs__cell--gold { background: var(--utopia-gold); }
 :is(.o2-hero, .o2-alt-hero) .o2-switch { position: absolute; inset-inline-end: var(--space-4); inset-block-start: var(--space-4); z-index: 2; display: inline-flex; align-items: center; gap: .5rem; min-block-size: 2.25rem;
   padding: .25rem .75rem; border: 1px dashed rgba(255, 255, 255, .55); border-radius: var(--radius); background: var(--navy); color: #FFFFFF; font: inherit; font-size: var(--size-small); cursor: pointer; }
@@ -114,9 +114,9 @@ main.option-2 .o2-visit .invite__photo { box-shadow: var(--shadow); }
 }
 main.option-2:not(.sub-page) > section.reach {
   --reach-bg: var(--utopia-indigo-dark);
-  --sk-teal: #3A3796; --sk-green: #45B0DF; --sk-gold: #ECC77C; --sk-accent: #3A3796; }
+  --sk-teal: var(--utopia-indigo); --sk-green: var(--stair-cyan); --sk-gold: var(--utopia-gold); --sk-accent: var(--utopia-indigo); }
 main.option-2:not(.sub-page) > section.reach .skyline--stairs > .tile:is(:nth-of-type(1), :nth-of-type(3), :nth-of-type(5), :nth-of-type(8)) {
-  --sk-teal: #5F5CC3; --sk-green: #A5A9EC; --sk-accent: #5F5CC3; }
+  --sk-teal: var(--stair-violet); --sk-green: var(--stair-periwinkle); --sk-accent: var(--stair-violet); }
 @media (max-width: 47.99rem) {
   :root main.option-2 .o2-reach .reach__actions { align-items: stretch; }
   main.option-2 .o2-why .icon-facts { margin-block-start: var(--space-7); padding: var(--space-4) var(--space-4); }

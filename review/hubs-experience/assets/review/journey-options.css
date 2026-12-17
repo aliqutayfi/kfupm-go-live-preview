@@ -74,7 +74,7 @@
 @media (max-width: 71.99rem) {
   :root .journey[data-journey-look="d"] .next-step:first-child { padding-block-start: var(--space-3); }
 }
-:root .journey[data-journey-look="e"] .journey__cta { display: flex; flex-direction: column; background-color: var(--navy); background-image: linear-gradient(90deg, rgba(11, 33, 66, .9) 0%, rgba(11, 33, 66, .82) 46%, rgba(11, 33, 66, .5) 70%, rgba(11, 33, 66, .2) 100%), image-set(url("../img/program-sky/sky-1600.avif") type("image/avif"), url("../img/program-sky/sky-1600.webp") type("image/webp")); background-size: cover; background-position: 70% 50%; }
+:root .journey[data-journey-look="e"] .journey__cta { display: flex; flex-direction: column; background-color: var(--navy); background-image: linear-gradient(90deg, rgba(var(--navy-rgb), .9) 0%, rgba(var(--navy-rgb), .82) 46%, rgba(var(--navy-rgb), .5) 70%, rgba(var(--navy-rgb), .2) 100%), image-set(url("../img/program-sky/sky-1600.avif") type("image/avif"), url("../img/program-sky/sky-1600.webp") type("image/webp")); background-size: cover; background-position: 70% 50%; }
 :root .journey[data-journey-look="e"] .journey__art { display: none; }
 :root .journey[data-journey-look="e"] .journey__cta .cta-card__body { flex: 1 1 auto; justify-content: space-between; gap: var(--space-5); padding: var(--space-7) var(--space-6); }
 :root .journey[data-journey-look="e"] .journey__cta h2 { font-size: var(--size-section-title); line-height: 1.1; letter-spacing: -0.015em; }
@@ -87,7 +87,7 @@
 :root .journey[data-journey-look="e"] .next-step__body { padding: 0; }
 :root .journey[data-journey-look="e"] .next-step__action { margin: 0; }
 @media (max-width: 71.99rem) {
-  :root .journey[data-journey-look="e"] .journey__cta { background-image: linear-gradient(90deg, rgba(11, 33, 66, .9) 0%, rgba(11, 33, 66, .82) 50%, rgba(11, 33, 66, .74) 100%), image-set(url("../img/program-sky/sky-1600.avif") type("image/avif"), url("../img/program-sky/sky-1600.webp") type("image/webp")); }
+  :root .journey[data-journey-look="e"] .journey__cta { background-image: linear-gradient(90deg, rgba(var(--navy-rgb), .9) 0%, rgba(var(--navy-rgb), .82) 50%, rgba(var(--navy-rgb), .74) 100%), image-set(url("../img/program-sky/sky-1600.avif") type("image/avif"), url("../img/program-sky/sky-1600.webp") type("image/webp")); }
 }
 @media (max-width: 47.99rem) {
   :root .journey:is([data-journey-look="b"], [data-journey-look="c"]) .next-step { grid-template-columns: 4.5rem minmax(0, 1fr); grid-template-rows: auto;

@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="../../assets/js/theme.js"></script>
   <meta name="robots" content="noindex, nofollow">
   <title>Health and Safety | Campus Life at KFUPM</title>
   <meta name="description" content="Health and safety at KFUPM: the emergency numbers, the Medical Center on campus (free for KFUPM students), counseling and learning support, and campus security around the clock.">
@@ -147,29 +148,16 @@
 </section>
 </div>
 
-<nav class="hp-onpage" aria-label="On This Page" data-onpage>
-<ul>
-<li><a href="#emergency">Emergency</a></li>
-<li><a href="#medical">Medical Services</a></li>
-<li><a href="#support">Support</a></li>
-<li><a href="#security">Security</a></li>
-<li><a href="#more">Where to Go Next</a></li>
-<li class="tool-menu hp-onpage__more" hidden><button class="hp-onpage__toggle" type="button" aria-expanded="false" aria-controls="onpage-more" data-menu><span class="hp-onpage__label">More<span class="visually-hidden"> sections</span></span><span class="hp-onpage__label" hidden>On This Page</span><svg class="tool__chevron" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dropdown hp-onpage__drop" id="onpage-more" hidden><ul></ul></div></li>
-</ul>
-</nav>
-
-<section class="tile tile--navy hp-on-dark" id="emergency" aria-labelledby="emergency-title">
+<section class="tile tile--beige hp-emergency" id="emergency" aria-labelledby="emergency-title">
 <div class="wrap">
-<div class="hp-alert">
-<div class="hp-alert__text">
+<div class="hp-head">
 <h2 id="emergency-title">Report an Emergency</h2>
 <p>For urgent situations, call the university's centralized emergency response system.</p>
 </div>
-<ul class="hp-alert__numbers">
-<li><span>From a campus telephone</span><a href="tel:4444" dir="ltr">4444</a></li>
-<li><span>From a mobile</span><a href="tel:+966138604444" dir="ltr">+966 13 860 4444</a></li>
+<ul class="hp-calls">
+<li><a class="hp-call" href="tel:4444"><span class="hp-call__label">From a campus telephone</span><span class="hp-call__number" dir="ltr">4444</span></a></li>
+<li><a class="hp-call" href="tel:+966138604444"><span class="hp-call__label">From a mobile</span><span class="hp-call__number" dir="ltr">+966 13 860 4444</span></a></li>
 </ul>
-</div>
 </div>
 </section>
 
@@ -189,29 +177,29 @@
 </div>
 </section>
 
-<section class="section section--tint tile hp-prose" id="support" aria-labelledby="support-title">
+<section class="section section--tint tile" id="support" aria-labelledby="support-title">
 <div class="wrap">
 <div class="hp-head">
 <h2 id="support-title">Health Education and Support</h2>
 <p>Beyond medical care, we promote awareness and a healthy lifestyle through health education and physical activities across campus, so that everyone can make informed choices about their well-being, physical and mental.</p>
 </div>
-<div class="hp-prose__grid hp-prose__grid--three">
-<div class="hp-prose__text hp-rich">
+<ul class="hp-items hp-rich">
+<li class="hp-item">
 <h3 id="learning-support-unit-lsu">Learning Support Unit (LSU)</h3>
-<p>For students who need help with their course load or their studies, the Learning Support Unit helps them achieve academic excellence and develop the strategies and skills that academic success needs.</p>
-<ul class="hp-list"><li>Building 68, Room 132</li><li><a href="../discover/contact-us.html?topic=student-success#message">Contact Us<span class="visually-hidden">: the Learning Support Unit</span></a></li></ul>
-</div>
-<div class="hp-prose__text hp-rich">
+<div class="hp-item__text"><p>For students who need help with their course load or their studies, the Learning Support Unit helps them achieve academic excellence and develop the strategies and skills that academic success needs.</p>
+<ul class="hp-list"><li>Building 68, Room 132</li><li><a href="../discover/contact-us.html?topic=student-success#message">Contact Us<span class="visually-hidden">: the Learning Support Unit</span></a></li></ul></div>
+</li>
+<li class="hp-item">
 <h3 id="counseling-and-advising-unit-caac">Counseling and Advising Unit (CAAC)</h3>
-<p>The unit offers confidential counseling in social, psychological and educational matters, through a student's whole academic journey. The service is optional, and what a student tells a counselor stays between them.</p>
-<ul class="hp-list"><li>Building 68</li><li><a href="http://irshad.kfupm.edu.sa">Book a session on Irshad</a></li><li><a href="../discover/contact-us.html?topic=counseling#message">Contact Us<span class="visually-hidden">: the Counseling and Advising Unit</span></a></li></ul>
-</div>
-<div class="hp-prose__text hp-rich">
+<div class="hp-item__text"><p>The unit offers confidential counseling in social, psychological and educational matters, through a student's whole academic journey. The service is optional, and what a student tells a counselor stays between them.</p>
+<ul class="hp-list"><li>Building 68</li><li><a href="http://irshad.kfupm.edu.sa">Book a session on Irshad</a></li><li><a href="../discover/contact-us.html?topic=counseling#message">Contact Us<span class="visually-hidden">: the Counseling and Advising Unit</span></a></li></ul></div>
+</li>
+<li class="hp-item">
 <h3 id="office-of-disability-affairs">Office of Disability Affairs</h3>
-<p>The office coordinates the services that students and staff with disabilities need, from the ease of using facilities and moving within the university to their rights to education and accommodation.</p>
-<ul class="hp-list"><li>Building 10, next to the Post Office</li></ul>
-</div>
-</div>
+<div class="hp-item__text"><p>The office coordinates the services that students and staff with disabilities need, from the ease of using facilities and moving within the university to their rights to education and accommodation.</p>
+<ul class="hp-list"><li>Building 10, next to the Post Office</li></ul></div>
+</li>
+</ul>
 </div>
 </section>
 
@@ -235,10 +223,19 @@
 <div class="hp-head">
 <h2 id="more-title">Where to Go Next</h2>
 </div>
-<ul class="hp-sites">
-<li><a class="hp-site" href="https://medicalcenter.kfupm.edu.sa/"><strong>Medical Center</strong><span>Its departments and clinics, health education, and appointments.</span><span class="hp-site__host hp-out">medicalcenter.kfupm.edu.sa</span></a></li>
-<li><a class="hp-site" href="https://ses.kfupm.edu.sa/"><strong>Student Excellence and Success</strong><span>The Learning Support Unit, the Counseling and Advising Unit, and the Student Handbook.</span><span class="hp-site__host hp-out">ses.kfupm.edu.sa</span></a></li>
-<li><a class="hp-site" href="http://irshad.kfupm.edu.sa"><strong>Irshad</strong><span>Requests for advising and counseling sessions.</span><span class="hp-site__host hp-out">irshad.kfupm.edu.sa</span></a></li>
+<ul class="tile-cards hp-cards--plain">
+<li><a class="tile-card" href="https://medicalcenter.kfupm.edu.sa/">
+
+<span class="tile-card__body"><strong class="tile-card__title">Medical Center</strong><span>Its departments and clinics, health education, and appointments.</span><span class="hp-card-site hp-out">medicalcenter.kfupm.edu.sa</span><span class="card-cue" aria-hidden="true">Visit</span></span>
+</a></li>
+<li><a class="tile-card" href="https://ses.kfupm.edu.sa/">
+
+<span class="tile-card__body"><strong class="tile-card__title">Student Excellence and Success</strong><span>The Learning Support Unit, the Counseling and Advising Unit, and the Student Handbook.</span><span class="hp-card-site hp-out">ses.kfupm.edu.sa</span><span class="card-cue" aria-hidden="true">Visit</span></span>
+</a></li>
+<li><a class="tile-card" href="http://irshad.kfupm.edu.sa">
+
+<span class="tile-card__body"><strong class="tile-card__title">Irshad</strong><span>Requests for advising and counseling sessions.</span><span class="hp-card-site hp-out">irshad.kfupm.edu.sa</span><span class="card-cue" aria-hidden="true">Visit</span></span>
+</a></li>
 </ul>
 </div>
 </section>

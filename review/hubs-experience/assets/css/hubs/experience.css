@@ -281,7 +281,7 @@
   .hp-prose__grid--strip > .hp-prose__text { grid-area: text; }
   .hp-prose__grid--strip > .hp-prose__photo { grid-area: photo; }
   .hp-prose__grid--strip > .hp-strip { grid-area: strip; }
-  .hp-prose__grid--strip > .hp-prose__more { grid-area: more; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+  .hp-prose__grid--strip > .hp-prose__more { grid-area: more; }
   .hp-prose__grid--strip > .hp-actions { grid-area: actions; margin-block-start: 0; }
 }
 .hp-sites { grid-template-columns: minmax(0, 1fr); gap: 0; border-block: 1px solid var(--rule); }
