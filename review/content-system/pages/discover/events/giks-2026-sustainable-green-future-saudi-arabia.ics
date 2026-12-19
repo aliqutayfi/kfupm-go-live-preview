@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-giks-2026-sustainable-green-future-saudi-arabia@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260130
+SUMMARY:The Sustainable Green Future in the Kingdom of Saudi Arabia 3
+DESCRIPTION:Starts 8:00 AM\, ends 6:00 PM (KSA time\, UTC+3)\n\nHosted by t
+ he Applied Research Center for Environment and Marine Studies (ARCEMS)\, K
+ FUPM\, GiKS 2026 invites you to a transformative experience where science 
+ meets innovation for a greener tomorrow.\n\nhttps://www.kfupm.edu.sa/disco
+ ver/events/giks-2026-sustainable-green-future-saudi-arabia
+URL:https://www.kfupm.edu.sa/discover/events/giks-2026-sustainable-green-fu
+ ture-saudi-arabia
+CATEGORIES:Conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

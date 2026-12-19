@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-seminar-microbiologically-influenced-corrosion@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Asia/Riyadh:20261216T140000
+DTEND;TZID=Asia/Riyadh:20261216T150000
+SUMMARY:Seminar: Microbiologically Influenced Corrosion
+DESCRIPTION:Explore the hidden threats posed by microbial corrosion to the 
+ safety and integrity of nuclear energy infrastructure.\n\nhttps://www.kfup
+ m.edu.sa/discover/events/seminar-microbiologically-influenced-corrosion
+LOCATION:Building 63\, Room 327
+URL:https://www.kfupm.edu.sa/discover/events/seminar-microbiologically-infl
+ uenced-corrosion
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

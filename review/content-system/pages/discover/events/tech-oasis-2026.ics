@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-tech-oasis-2026@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261106
+SUMMARY:Tech Oasis
+DESCRIPTION:Organized by the Electrical Engineering Club alongside five par
+ tner student clubs and labs\, Tech Oasis took place on November 4–5 at K
+ FUPM\, attracting over 2\,500 attendees to celebrate technology\, innovati
+ on\, and entrepreneurship.\n\nhttps://www.kfupm.edu.sa/discover/events/tec
+ h-oasis-2026
+URL:https://www.kfupm.edu.sa/discover/events/tech-oasis-2026
+CATEGORIES:Exhibition
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-edges-of-attention@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Edges of Attention
+DESCRIPTION:KFUPM President Dr. Muhammad Al-Saggaf inaugurated "Edges of At
+ tention\," a photography exhibition by Dr. Afaque Shams featuring campus a
+ rchitecture and wildlife captured during his morning walks to encourage ap
+ preciating everyday beauty.\n\nhttps://www.kfupm.edu.sa/discover/events/ed
+ ges-of-attention
+LOCATION:Faculty Lounge in Building 9
+URL:https://www.kfupm.edu.sa/discover/events/edges-of-attention
+CATEGORIES:Exhibition
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

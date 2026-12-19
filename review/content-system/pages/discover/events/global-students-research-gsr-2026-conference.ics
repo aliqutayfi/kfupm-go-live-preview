@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-global-students-research-gsr-2026-conference@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261006
+SUMMARY:Global Students Research (GSR 2026) Conference
+DESCRIPTION:GSR 2026 at KFUPM (Oct 3–5) gathered 2\,500 attendees and fea
+ tured 76 research presentations\, 10 workshops\, and an interactive exhibi
+ tion across tech\, energy\, and healthcare.\n\nhttps://www.kfupm.edu.sa/di
+ scover/events/global-students-research-gsr-2026-conference
+URL:https://www.kfupm.edu.sa/discover/events/global-students-research-gsr-2
+ 026-conference
+CATEGORIES:Conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-kfupm-expo-2026@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:KFUPM Expo
+DESCRIPTION:200 students showcased 50 multidisciplinary\, industry-focused 
+ graduation projects at the 15th annual KFUPM Expo\, highlighting student e
+ ntrepreneurship and awarding standout prototypes like an AI calorie scale\
+ , a solar water distiller\, and an autonomous mapping vehicle.\n\nhttps://
+ www.kfupm.edu.sa/discover/events/kfupm-expo-2026
+URL:https://www.kfupm.edu.sa/discover/events/kfupm-expo-2026
+CATEGORIES:Exhibition
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

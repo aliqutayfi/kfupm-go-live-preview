@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-women-in-data-science-wids-conference-2026@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:Women in Data Science (WiDS) Conference
+DESCRIPTION:KFUPM hosted the 7th Women in Data Science (WiDS) conference on
+  April 30\, 2026\, focused on the "AI-Security Nexus." Organized by female
+  students\, the event drew 250+ participants and featured speakers from Sa
+ udi Aramco\, Mastercard\, and HUMAIN.\n\nhttps://www.kfupm.edu.sa/discover
+ /events/women-in-data-science-wids-conference-2026
+URL:https://www.kfupm.edu.sa/discover/events/women-in-data-science-wids-con
+ ference-2026
+CATEGORIES:Conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

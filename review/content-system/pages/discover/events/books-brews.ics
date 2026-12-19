@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-books-brews@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261225
+SUMMARY:Books & Brews
+DESCRIPTION:Find your favorite study spot and enjoy a warm drink as you pre
+ pare for exams\, with welcoming spaces dedicated to female students.\n\nht
+ tps://www.kfupm.edu.sa/discover/events/books-brews
+LOCATION:Community Center
+URL:https://www.kfupm.edu.sa/discover/events/books-brews
+CATEGORIES:Community Event
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

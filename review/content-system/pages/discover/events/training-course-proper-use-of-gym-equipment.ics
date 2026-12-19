@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-training-course-proper-use-of-gym-equipment@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261223
+SUMMARY:Training Course: Proper Use of Gym Equipment
+DESCRIPTION:Starts 4:00 PM\, ends 8:00 PM (KSA time\, UTC+3)\n\nLearn how t
+ o adjust gym equipment\, select exercises for different muscle groups\, an
+ d perform them with proper form under expert supervision.\n\nhttps://www.k
+ fupm.edu.sa/discover/events/training-course-proper-use-of-gym-equipment
+LOCATION:Community Center
+URL:https://www.kfupm.edu.sa/discover/events/training-course-proper-use-of-
+ gym-equipment
+CATEGORIES:Workshop
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

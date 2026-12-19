@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-seminar-building-quantum-safe-systems-with-agentic-ai@kfupm.edu.s
+ a
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Asia/Riyadh:20261214T140000
+SUMMARY:Seminar: Building Quantum-Safe Systems with Agentic AI
+DESCRIPTION:Explore the challenges of adopting post-quantum cryptography an
+ d the role of agentic AI in developing secure\, cyber-resilient software s
+ ystems.\n\nhttps://www.kfupm.edu.sa/discover/events/seminar-building-quant
+ um-safe-systems-with-agentic-ai
+LOCATION:Building 24\, Room 120
+URL:https://www.kfupm.edu.sa/discover/events/seminar-building-quantum-safe-
+ systems-with-agentic-ai
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

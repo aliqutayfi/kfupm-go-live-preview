@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-smile-2026-smart-mobility-logistics-ecosystems@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260212
+SUMMARY:Second International Conference on Smart Mobility and Logistics Eco
+ systems (SMiLE)
+DESCRIPTION:Starts 8:00 AM\, ends 4:00 PM (KSA time\, UTC+3)\n\nBuilding on
+  the success of the inaugural 1st International Conference on Smart Mobili
+ ty and Logistics Ecosystems (SMiLE) conference\, the IRC Smart Mobility an
+ d Logistics at KFUPM proudly invites researchers\, industry leaders\, and 
+ policymakers to the SMiLE 2026.\n\nhttps://www.kfupm.edu.sa/discover/event
+ s/smile-2026-smart-mobility-logistics-ecosystems
+LOCATION:King Fahd University of Petroleum and Minerals\, Schools Rd\, Buil
+ ding 60
+URL:https://www.kfupm.edu.sa/discover/events/smile-2026-smart-mobility-logi
+ stics-ecosystems
+CATEGORIES:Conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

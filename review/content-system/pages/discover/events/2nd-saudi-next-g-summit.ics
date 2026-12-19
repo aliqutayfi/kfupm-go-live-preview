@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-2nd-saudi-next-g-summit@kfupm.edu.sa
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260206
+SUMMARY:2nd Saudi Next-G Summit
+DESCRIPTION:Starts 8:00 AM\, ends 5:00 PM (KSA time\, UTC+3)\n\nBuilding on
+  the success of the inaugural event\, this two-day summit will bring toget
+ her global visionaries\, researchers\, innovators\, and policymakers from 
+ industry\, academia\, and government.\n\nhttps://www.kfupm.edu.sa/discover
+ /events/2nd-saudi-next-g-summit
+URL:https://www.kfupm.edu.sa/discover/events/2nd-saudi-next-g-summit
+CATEGORIES:Conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

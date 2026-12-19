@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-control-and-instrumentation-engineering-cie-expo-2026@kfupm.edu.s
+ a
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Control and Instrumentation Engineering (CIE) Expo
+DESCRIPTION:32 students competed across six robotics and control challenges
+  at the fourth CIE Expo\, highlighting innovations in autonomous racing\, 
+ touchless robotics\, AI battery forecasting\, and smart water management.\
+ n\nhttps://www.kfupm.edu.sa/discover/events/control-and-instrumentation-en
+ gineering-cie-expo-2026
+URL:https://www.kfupm.edu.sa/discover/events/control-and-instrumentation-en
+ gineering-cie-expo-2026
+CATEGORIES:Competition
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
