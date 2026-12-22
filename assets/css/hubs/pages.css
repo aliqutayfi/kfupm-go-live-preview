@@ -669,6 +669,10 @@
 .hp-item__icon svg { inline-size: 2.5rem; block-size: 2.5rem; }
 .hp-rows > .hp-items { grid-column: 1 / -1; }
 .hp-items + .hp-after { margin-block-start: var(--space-5); padding-block-start: var(--space-5); border-block-start: 1px solid var(--rule); }
+@media (min-width: 48rem) {
+  .hp-items--two { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--card-gap); }
+  .hp-items--two > .hp-item:nth-last-child(2):nth-child(odd) { padding-block-end: 0; }
+}
 .hp-glance__grid { display: grid; gap: var(--card-gap); }
 .hp-glance__intro { display: grid; gap: var(--space-3); align-content: center; justify-items: start; min-inline-size: 0; padding-block-end: var(--space-2); }
 :root .hp-glance__intro h2 { margin: 0; }
@@ -721,6 +725,7 @@
   .hp-faces--5 > .hp-face { flex-basis: calc((100% - 4 * var(--card-gap)) / 5); }
   .hp-faces--3 > .hp-face { flex-basis: calc((100% - 2 * var(--card-gap)) / 3); }
 }
+:root .hp-whole img { object-fit: contain; object-position: 50% 50%; background-color: var(--ground, transparent); }
 .hp-calls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--card-gap); margin: 0; padding: 0; list-style: none; }
 :root .hp-call { display: grid; gap: var(--space-1); justify-items: start; padding: var(--space-5) var(--space-6); border: 1px solid var(--block-line); border-radius: var(--radius); background: var(--surface); color: var(--heading); text-decoration: none; }
 .hp-call__label { color: var(--text-muted); font-weight: 600; }
