@@ -5,8 +5,62 @@
   <link rel="self" type="application/atom+xml" href="https://www.kfupm.edu.sa/discover/news/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news"/>
   <id>https://www.kfupm.edu.sa/discover/news</id>
-  <updated>2026-12-17T00:00:00+03:00</updated>
+  <updated>2026-12-29T00:00:00+03:00</updated>
   <author><name>King Fahd University of Petroleum &amp; Minerals</name></author>
+  <entry>
+    <title>KFUPM: 2026 Community Highlights</title>
+    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/kfupm-2026-community-highlights"/>
+    <id>https://www.kfupm.edu.sa/discover/news/kfupm-2026-community-highlights</id>
+    <published>2026-12-29T00:00:00+03:00</published>
+    <updated>2026-12-29T00:00:00+03:00</updated>
+    <category term="campus-life" label="Campus Life"/>
+    <summary type="text">In 2026, KFUPM enriched campus life through alumni reunions, staff honors, career fairs, cultural and holiday celebrations, and expanded sports—including major 5K events, new martial arts classes, and women’s cycling and tournament divisions.</summary>
+  </entry>
+  <entry>
+    <title>KFUPM: 2026 Research Highlights</title>
+    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/kfupm-2026-research-highlights"/>
+    <id>https://www.kfupm.edu.sa/discover/news/kfupm-2026-research-highlights</id>
+    <published>2026-12-28T00:00:00+03:00</published>
+    <updated>2026-12-28T00:00:00+03:00</updated>
+    <category term="research" label="Research"/>
+    <summary type="text">Research and innovation gained momentum at KFUPM in 2026.</summary>
+  </entry>
+  <entry>
+    <title>KFUPM: 2026 Year in Review</title>
+    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/kfupm-2026-year-in-review"/>
+    <id>https://www.kfupm.edu.sa/discover/news/kfupm-2026-year-in-review</id>
+    <published>2026-12-27T00:00:00+03:00</published>
+    <updated>2026-12-27T00:00:00+03:00</updated>
+    <category term="campus-life" label="Campus Life"/>
+    <summary type="text">This year was an exceptional one for KFUPM, with achievements that portray the university’s advancement on all fronts.</summary>
+  </entry>
+  <entry>
+    <title>Researchers Win Second Place in Global IEEE Challenge</title>
+    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/researchers-win-second-place-in-global-ieee-challenge"/>
+    <id>https://www.kfupm.edu.sa/discover/news/researchers-win-second-place-in-global-ieee-challenge</id>
+    <published>2026-12-24T00:00:00+03:00</published>
+    <updated>2026-12-24T00:00:00+03:00</updated>
+    <category term="research" label="Research"/>
+    <summary type="text">KFUPM researchers won second place in the 2026 IEEE Connecting the Unconnected Challenge for a solar-powered aerial network concept that could connect standard 4G phones in remote areas at 75% lower cost.</summary>
+  </entry>
+  <entry>
+    <title>Building a Greener Future Beyond Conventional Cement</title>
+    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/building-a-greener-future-beyond-conventional-cement"/>
+    <id>https://www.kfupm.edu.sa/discover/news/building-a-greener-future-beyond-conventional-cement</id>
+    <published>2026-12-23T00:00:00+03:00</published>
+    <updated>2026-12-23T00:00:00+03:00</updated>
+    <category term="research" label="Research"/>
+    <summary type="text">KFUPM researchers developed cement-free geopolymer blocks from local industrial waste that cut labor by 60%, waste by 50%, and CO₂ by 35%. Their startup, CemNex, is now prototyping the blocks with ROSHN and exploring petroleum applications.</summary>
+  </entry>
+  <entry>
+    <title>When Intelligence Takes the Wheel</title>
+    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/when-intelligence-takes-the-wheel"/>
+    <id>https://www.kfupm.edu.sa/discover/news/when-intelligence-takes-the-wheel</id>
+    <published>2026-12-21T00:00:00+03:00</published>
+    <updated>2026-12-21T00:00:00+03:00</updated>
+    <category term="academics" label="Academics"/>
+    <summary type="text">How fast can a car navigate a racing track on its own?</summary>
+  </entry>
   <entry>
     <title>First Postdoc Rally Connects A Growing Research Community</title>
     <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/first-postdoc-rally-connects-a-growing-research-community"/>
@@ -150,59 +204,5 @@
     <updated>2026-11-09T00:00:00+03:00</updated>
     <category term="campus-life" label="Campus Life"/>
     <summary type="text">Organized by the Electrical Engineering Club alongside five partner student clubs and labs, Tech Oasis took place on November 4–5 at KFUPM, attracting over 2,500 attendees to celebrate technology, innovation, and entrepreneurship.</summary>
-  </entry>
-  <entry>
-    <title>Student Represents KFUPM at Global Youth Festival in Paris</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/student-represents-kfupm-at-global-youth-festival-in-paris"/>
-    <id>https://www.kfupm.edu.sa/discover/news/student-represents-kfupm-at-global-youth-festival-in-paris</id>
-    <published>2026-11-03T00:00:00+03:00</published>
-    <updated>2026-11-03T00:00:00+03:00</updated>
-    <category term="campus-life" label="Campus Life"/>
-    <summary type="text">Electrical Engineering student Hadi Fathi Algheryafi represented KFUPM at the Global Youth Festival 2026, held in Paris, France, from October 15 to 18, 2026, after being selected from thousands of applicants through a competitive process.</summary>
-  </entry>
-  <entry>
-    <title>Physics Professor Turns Teaching Experience into Textbook</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/physics-professor-turns-teaching-experience-into-textbook"/>
-    <id>https://www.kfupm.edu.sa/discover/news/physics-professor-turns-teaching-experience-into-textbook</id>
-    <published>2026-11-02T00:00:00+03:00</published>
-    <updated>2026-11-02T00:00:00+03:00</updated>
-    <category term="academics" label="Academics"/>
-    <summary type="text">Dr. Michael Rudolf Vogl, Assistant Professor of Physics at KFUPM, has published a new textbook with Springer Nature, bringing years of teaching experience and academic research at KFUPM to an international audience.</summary>
-  </entry>
-  <entry>
-    <title>Campus Tradition Brings 5Km Walkers to the Finish Line Again</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/campus-tradition-brings-5km-walkers-to-the-finish-line-again"/>
-    <id>https://www.kfupm.edu.sa/discover/news/campus-tradition-brings-5km-walkers-to-the-finish-line-again</id>
-    <published>2026-11-01T00:00:00+03:00</published>
-    <updated>2026-11-01T00:00:00+03:00</updated>
-    <category term="campus-life" label="Campus Life"/>
-    <summary type="text">On Saturday, October 31st, 2026, students walked side by side with faculty and university leaders on the same 5Km path inside the KFUPM campus.</summary>
-  </entry>
-  <entry>
-    <title>A Two-in-One Solution to Blue Hydrogen Production</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/a-two-in-one-solution-to-blue-hydrogen-production"/>
-    <id>https://www.kfupm.edu.sa/discover/news/a-two-in-one-solution-to-blue-hydrogen-production</id>
-    <published>2026-10-29T00:00:00+03:00</published>
-    <updated>2026-10-29T00:00:00+03:00</updated>
-    <category term="research" label="Research"/>
-    <summary type="text">The route to producing hydrogen from natural gas comes with a challenge along the way.</summary>
-  </entry>
-  <entry>
-    <title>KFUPM Leads the Arab Region for a Fourth Consecutive Year</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/kfupm-leads-the-arab-region-for-a-fourth-consecutive-year"/>
-    <id>https://www.kfupm.edu.sa/discover/news/kfupm-leads-the-arab-region-for-a-fourth-consecutive-year</id>
-    <published>2026-10-28T00:00:00+03:00</published>
-    <updated>2026-10-28T00:00:00+03:00</updated>
-    <category term="academics" label="Academics"/>
-    <summary type="text">Each new edition of QS’s university rankings offers a look at how institutions around the world are progressing, both in their overall performance and within specific academic fields.</summary>
-  </entry>
-  <entry>
-    <title>Professor Elected to Optica’s 2027 Fellow Class</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/professor-elected-to-optica-s-2027-fellow-class"/>
-    <id>https://www.kfupm.edu.sa/discover/news/professor-elected-to-optica-s-2027-fellow-class</id>
-    <published>2026-10-27T00:00:00+03:00</published>
-    <updated>2026-10-27T00:00:00+03:00</updated>
-    <category term="research" label="Research"/>
-    <summary type="text">Professor Ibraheem Al-Naib, a faculty member in the Bioengineering Department at KFUPM’s College of Chemicals and Materials, has been elected a Fellow of Optica, the global society for optics and photonics, as part of its 2027 Fellow Class.</summary>
   </entry>
 </feed>

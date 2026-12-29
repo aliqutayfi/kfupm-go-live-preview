@@ -99,3 +99,8 @@
   .rs-chip::after { forced-color-adjust: none; background: ButtonText; }
 }
 @media print { .rs-chosen { display: none; } }
+.rs-results .center-entry .center-entry__in { grid-row: 4; margin-block-start: var(--space-1); font-style: italic; }
+@media (min-width: 48rem) { .rs-results .center-entry .center-entry__in { grid-column: 1; } }
+.rs-wait { margin: 0 0 var(--space-5); color: var(--text); }
+.rs-results .center-entries[aria-busy="true"] { opacity: .55; }
+:where([data-ro-clear], [data-ro-empty], [data-ro-wait], [data-ro])[hidden] { display: none !important; }
