@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-graduation-ceremony-class-57@kfupm.edu.sa
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Asia/Riyadh:20270610T190000
+DTEND;TZID=Asia/Riyadh:20270610T220000
+SUMMARY:Graduation Ceremony for Class 57
+DESCRIPTION:KFUPM celebrates Class 57 with the graduates’ families\, its 
+ faculty and its guests.\n\nhttps://www.kfupm.edu.sa/discover/events/gradua
+ tion-ceremony-class-57
+LOCATION:KFUPM Stadium
+URL:https://www.kfupm.edu.sa/discover/events/graduation-ceremony-class-57
+CATEGORIES:Ceremony
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

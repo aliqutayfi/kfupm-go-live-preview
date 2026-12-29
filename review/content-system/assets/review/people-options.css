@@ -1,0 +1,26 @@
+
+.po-bar { border-block-end: 1px solid var(--rule); background: var(--surface-2); color: var(--heading); font-size: var(--size-small); }
+.po-bar__in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem var(--space-5); max-inline-size: 90rem; margin-inline: auto; padding: .25rem var(--tile-padding); }
+.po-bar__title { margin: 0; font-weight: 700; }
+.po-bar__list { display: flex; gap: .25rem; margin: 0; padding: 0; list-style: none; }
+.po-bar__list a { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-inline-size: 2.75rem; min-block-size: 2.5rem; padding: 0 .75rem; border-radius: var(--radius); color: var(--link); font-weight: 600; text-decoration: none; }
+.po-bar__list a:hover { background: var(--surface); text-decoration: underline; text-underline-offset: .2em; }
+.po-bar__list a[aria-current="page"], .po-bar__list a[aria-current="page"]:hover { background: var(--link); color: var(--white); text-decoration: none; }
+.po-bar__list a:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+@media (max-width: 47.99rem) { .po-bar__more { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+@media print { .po-bar { display: none; } }
+:root .pp-directory .pp-grid { --across: 1; gap: var(--space-3); }
+.pp-directory .pp-card { align-items: center; padding: var(--space-4) var(--space-5); }
+.pp-directory .pp-card .pp-face { inline-size: 5.5rem; block-size: 5.5rem; }
+.pp-directory .pp-card__words { align-self: center; gap: .125rem; }
+.pp-directory .pp-card__cue { margin-block-start: var(--space-1) !important; padding-block-start: 0; }
+@media (min-width: 48rem) {              
+  .pp-directory .pp-card { gap: var(--space-6); padding-inline: var(--space-5) var(--space-6); }
+  .pp-directory .pp-card__words { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .125rem var(--space-6); align-items: center; }
+  .pp-directory .pp-card__words > * { grid-column: 1; }
+  .pp-directory .pp-card__words > .pp-card__cue { grid-column: 2; grid-row: 1 / span 3; margin: 0 !important; white-space: nowrap; }
+}
+@media (max-width: 47.99rem) {
+  .pp-directory .pp-card { padding: var(--space-4); }
+  .pp-directory .pp-card .pp-face { inline-size: 4.5rem; block-size: 4.5rem; }
+}

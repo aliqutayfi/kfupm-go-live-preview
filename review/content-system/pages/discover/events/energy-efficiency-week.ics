@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-energy-efficiency-week@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210409
+SUMMARY:Energy Efficiency Week
+DESCRIPTION:Starts Apr 4\, 19:30 AST\n\nSpeakers from KFUPM\, the Saudi Ene
+ rgy Efficiency Center and industry talk about energy efficiency over five 
+ evenings online.\n\nhttps://www.kfupm.edu.sa/discover/events/energy-effici
+ ency-week
+URL:https://www.kfupm.edu.sa/discover/events/energy-efficiency-week
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-presentation-on-optimal-design-and-analysis-of-grid-connected-sol
+ ar-photovoltaic-systems@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20210505T130000
+SUMMARY:Optimal Design and Analysis of Grid-Connected Solar Photovoltaic Sy
+ stems
+DESCRIPTION:Dr. Hassan Zuhair Al Garni of Jubail Industrial College speaks 
+ about designing solar power systems that feed the grid.\n\nhttps://www.kfu
+ pm.edu.sa/discover/events/presentation-on-optimal-design-and-analysis-of-g
+ rid-connected-solar-photovoltaic-systems
+URL:https://www.kfupm.edu.sa/discover/events/presentation-on-optimal-design
+ -and-analysis-of-grid-connected-solar-photovoltaic-systems
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

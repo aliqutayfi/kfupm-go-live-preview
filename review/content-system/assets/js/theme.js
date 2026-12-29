@@ -8,11 +8,7 @@
     "hub-headers/study-avenue-open/hero", "admission-header/letters-tower-sand/hero", "program-sky/sky",
     "hub-headers/research-window/hero-phone", "hub-headers/create-dtv/hero-phone", "hub-headers/disrupt-hill/hero-phone",
     "hub-headers/live-pitch/hero-phone", "hub-headers/discover-lake/hero-phone", "hub-headers/study-avenue-open/hero-phone",
-    "admission-header/letters-tower-sand/hero-phone",
-    "lines/wave", "lines/orbit", "lines/weave", "lines/loop",
-    "lines/sweep-business", "lines/sweep-chemicals-materials", "lines/sweep-computing-mathematics",
-    "lines/sweep-design-built-environment", "lines/sweep-engineering-physics", "lines/sweep-petroleum-geosciences",
-    "lines/strata-interdisciplinary", "lines/strata-applied", "lines/strata-joint", "lines/strata-consortia"];
+    "admission-header/letters-tower-sand/hero-phone"];
   var MIXED_UTOPIA = ["hub-headers/research-window/hero", "hub-headers/create-dtv/hero", "hub-headers/disrupt-hill/hero",
     "hub-headers/live-pitch/hero", "hub-headers/discover-lake/hero", "hub-headers/study-avenue-open/hero",
     "admission-header/letters-tower-sand/hero", "hub-headers/research-window/hero-phone", "hub-headers/create-dtv/hero-phone",

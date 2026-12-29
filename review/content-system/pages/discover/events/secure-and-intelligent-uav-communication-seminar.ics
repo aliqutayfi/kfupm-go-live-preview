@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-secure-and-intelligent-uav-communication-seminar@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20250626T143000
+DTEND;TZID=Asia/Riyadh:20250626T153000
+SUMMARY:Secure and Intelligent UAV Communication
+DESCRIPTION:Dr. Sana Hafeez speaks about secure and intelligent communicati
+ on for unmanned aircraft\, and about research at two UK universities.\n\nh
+ ttps://www.kfupm.edu.sa/discover/events/secure-and-intelligent-uav-communi
+ cation-seminar
+LOCATION:Building 4\, Room 125
+URL:https://www.kfupm.edu.sa/discover/events/secure-and-intelligent-uav-com
+ munication-seminar
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

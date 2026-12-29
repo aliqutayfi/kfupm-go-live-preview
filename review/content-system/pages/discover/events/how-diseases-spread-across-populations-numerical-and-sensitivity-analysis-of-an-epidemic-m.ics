@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-how-diseases-spread-across-populations-numerical-and-sensitivity-
+ analysis-of-an-epidemic-m@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20261207T130000
+SUMMARY:How Diseases Spread Across Populations: Numerical and Sensitivity A
+ nalysis of an Epidemic Model
+DESCRIPTION:Dr. Shahzad Sarwar of the Department of Mathematics speaks abou
+ t a mathematical model of an epidemic.\n\nhttps://www.kfupm.edu.sa/discove
+ r/events/how-diseases-spread-across-populations-numerical-and-sensitivity-
+ analysis-of-an-epidemic-m
+LOCATION:Building 5\, Room 103
+URL:https://www.kfupm.edu.sa/discover/events/how-diseases-spread-across-pop
+ ulations-numerical-and-sensitivity-analysis-of-an-epidemic-m
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

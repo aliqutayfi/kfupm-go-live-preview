@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-engineering-superconductivity-and-quantum-magnetism@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20260928T110000
+DTEND;TZID=Asia/Riyadh:20260928T120000
+SUMMARY:Engineering Superconductivity and Quantum Magnetism
+DESCRIPTION:Dr. Even Thingstad of the Department of Physics speaks about en
+ gineering superconductivity and magnetism through interactions and interfa
+ ces.\n\nhttps://www.kfupm.edu.sa/discover/events/engineering-superconducti
+ vity-and-quantum-magnetism
+LOCATION:Building 6\, Room 125
+URL:https://www.kfupm.edu.sa/discover/events/engineering-superconductivity-
+ and-quantum-magnetism
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

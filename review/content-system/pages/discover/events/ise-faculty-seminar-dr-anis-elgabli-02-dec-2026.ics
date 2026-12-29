@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-ise-faculty-seminar-dr-anis-elgabli-02-dec-2026@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20261202T140000
+DTEND;TZID=Asia/Riyadh:20261202T150000
+SUMMARY:Towards Distributed Intelligence: Learning\, Optimization\, and Com
+ puting at the Edge
+DESCRIPTION:Dr. Anis Elgabli speaks about machines that learn together with
+ out sharing their raw data\, from wireless networks to healthcare.\n\nhttp
+ s://www.kfupm.edu.sa/discover/events/ise-faculty-seminar-dr-anis-elgabli-0
+ 2-dec-2026
+LOCATION:Building 22\, Room 134
+URL:https://www.kfupm.edu.sa/discover/events/ise-faculty-seminar-dr-anis-el
+ gabli-02-dec-2026
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

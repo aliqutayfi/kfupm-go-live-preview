@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-a-seminar-about-research-impact-in-the-age-of-ai-establishing-rig
+ our-and-relevance@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20261103T130000
+DTEND;TZID=Asia/Riyadh:20261103T140000
+SUMMARY:Research Impact in the Age of AI: Establishing Rigor and Relevance
+DESCRIPTION:Prof. Shahriar Akter of the University of Wollongong\, Australi
+ a\, speaks about keeping research rigorous and relevant in the age of AI.\
+ n\nhttps://www.kfupm.edu.sa/discover/events/a-seminar-about-research-impac
+ t-in-the-age-of-ai-establishing-rigour-and-relevance
+LOCATION:Building 24\, Room 115
+URL:https://www.kfupm.edu.sa/discover/events/a-seminar-about-research-impac
+ t-in-the-age-of-ai-establishing-rigour-and-relevance
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

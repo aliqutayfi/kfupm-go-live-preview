@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-women-in-data-science-wids-conference-2027@kfupm.edu.sa
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Asia/Riyadh:20270422T090000
+DTEND;TZID=Asia/Riyadh:20270422T160000
+SUMMARY:Women in Data Science (WiDS) Conference 2027
+DESCRIPTION:A day of talks and workshops on data science and artificial int
+ elligence\, organized by KFUPM’s students.\n\nhttps://www.kfupm.edu.sa/d
+ iscover/events/women-in-data-science-wids-conference-2027
+LOCATION:King Fahd Conference Center\, Building 60
+URL:https://www.kfupm.edu.sa/discover/events/women-in-data-science-wids-con
+ ference-2027
+CATEGORIES:Conference
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-ai-co-innovation-program-turning-challenges-into-opportunities-in
+ -energy-industry-and-logi@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20250810
+DTEND;VALUE=DATE:20250815
+SUMMARY:AI Co-Innovation Program: Turning Challenges into Opportunities in 
+ Energy\, Industry\, and Logistics
+DESCRIPTION:AI experts\, startups and professionals spend five days turning
+  challenges in energy\, industry and logistics into AI solutions.\n\nhttps
+ ://www.kfupm.edu.sa/discover/events/ai-co-innovation-program-turning-chall
+ enges-into-opportunities-in-energy-industry-and-logi
+URL:https://www.kfupm.edu.sa/discover/events/ai-co-innovation-program-turni
+ ng-challenges-into-opportunities-in-energy-industry-and-logi
+CATEGORIES:Workshop
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

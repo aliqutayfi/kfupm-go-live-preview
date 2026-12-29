@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-appc-iv@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20270201T080000
+DTEND;TZID=Asia/Riyadh:20270201T160000
+SUMMARY:Annual Physics Poster Competition IV (APPC-IV)
+DESCRIPTION:Undergraduate and graduate students present their own physics r
+ esearch on posters\, for prizes in two categories.\n\nhttps://www.kfupm.ed
+ u.sa/discover/events/appc-iv
+LOCATION:Department of Physics
+URL:https://www.kfupm.edu.sa/discover/events/appc-iv
+CATEGORIES:Competition
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-32nd-annual-saudi-japan-symposium-2023@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20231205T080000
+SUMMARY:32nd Annual Saudi-Japan Symposium
+DESCRIPTION:The yearly symposium of researchers from Saudi Arabia and Japan
+ \, organized by KFUPM’s center for refining and advanced chemicals.\n\nh
+ ttps://www.kfupm.edu.sa/discover/events/32nd-annual-saudi-japan-symposium-
+ 2023
+LOCATION:Innovation Cluster Building\, Dhahran Techno Valley
+URL:https://www.kfupm.edu.sa/discover/events/32nd-annual-saudi-japan-sympos
+ ium-2023
+CATEGORIES:Conference
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

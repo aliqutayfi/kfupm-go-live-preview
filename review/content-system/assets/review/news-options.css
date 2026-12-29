@@ -1,0 +1,46 @@
+
+.nd-bar { border-block-end: 1px solid var(--rule); background: var(--surface-2); color: var(--heading); font-size: var(--size-small); }
+.nd-bar__in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem var(--space-5); max-inline-size: 90rem; margin-inline: auto; padding: .25rem var(--tile-padding); }
+.nd-bar__title { margin: 0; font-weight: 700; }
+.nd-bar__list { display: flex; flex-wrap: wrap; gap: .25rem; margin: 0; padding: 0; list-style: none; }
+.nd-bar__list a { display: inline-flex; align-items: center; justify-content: center; min-inline-size: 2.75rem; min-block-size: 2.5rem; padding: 0 .75rem; border-radius: var(--radius); color: var(--link); font-weight: 600; text-decoration: none; }
+.nd-bar__list a:hover { background: var(--surface); text-decoration: underline; text-underline-offset: .2em; }
+.nd-bar__list a[aria-current="page"], .nd-bar__list a[aria-current="page"]:hover { background: var(--link); color: var(--white); text-decoration: none; }
+.nd-bar__list a:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+@media (min-width: 64rem) { .nd-bar { font-size: 1.125rem; } }
+@media (max-width: 47.99rem) { .nd-bar__more { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+.nd { --nd-c: var(--card-3); --nd-t: var(--card-3); }
+.nd :is([data-cat="research"], [data-category="research"]) { --nd-c: var(--card-2); --nd-t: var(--card-2); }
+.nd :is([data-cat="academics"], [data-category="academics"]) { --nd-c: var(--card-1); --nd-t: var(--card-1); }
+.nd :is([data-cat="campus-life"], [data-category="campus-life"]) { --nd-c: var(--admission); --nd-t: var(--admission-hover); }
+body.nd .news-feature a, body.nd .news-feature a:hover { border-color: transparent; background: var(--card-2); color: var(--block-text); }
+body.nd .news-feature__title { color: var(--block-text); }
+body.nd .news-feature .card__meta { color: var(--block-text); }
+body.nd .news-feature .card__meta time { color: color-mix(in srgb, var(--block-text) calc(var(--card-dim) * 100%), transparent); }
+body.nd .news-feature .tag { padding-inline: 0; background: transparent; color: var(--card-2-tag); }
+body.nd .news-feature a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+body.nd .news-item .tag { background: color-mix(in srgb, var(--nd-t) 10%, var(--surface)); color: var(--nd-t); }
+body.nd .news-item .card__meta time { color: var(--figure); font-weight: 600; }
+body.nd .cs-entry__media > .cs-pill { background: var(--nd-c); color: var(--white); }
+body.nd .cs-entry__meta time { color: var(--figure); font-weight: 600; }
+body.nd .cs-entry--release { outline: 0; background: var(--card-2); color: var(--block-text); }
+body.nd .cs-grid > .cs-entry--release:is(:nth-child(4n + 2), :nth-child(4n + 3)) { background: var(--card-1); }
+body.nd .cs-entry--release .cs-entry__title { color: var(--block-text); }
+body.nd .cs-entry--release .cs-entry__text { color: var(--block-text); }      
+body.nd .cs-entry--release .cs-entry__meta time { color: var(--card-2-tag); }
+body.nd .cs-grid > .cs-entry--release:is(:nth-child(4n + 2), :nth-child(4n + 3)) .cs-entry__meta time { color: var(--gold-words); }
+body.nd .cs-entry--release .cs-entry__cue { color: var(--block-text); }
+body.nd .cs-entry--release .cs-entry__title a:focus-visible::after { outline-color: var(--white); }
+body.nd main > section.cs-subscribe { position: relative; isolation: isolate; overflow: hidden; background: var(--surface); }
+.nd-lines { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.nd-lines :is(picture, img) { display: block; inline-size: 100%; block-size: 100%; }
+.nd-lines img { object-fit: cover; object-position: 100% 0; filter: invert(1) hue-rotate(180deg) saturate(1.15); }
+.nd-lines::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--surface) 0%, color-mix(in srgb, var(--surface) 90%, transparent) 46%, color-mix(in srgb, var(--surface) 38%, transparent) 80%, color-mix(in srgb, var(--surface) 12%, transparent) 100%); }
+@media (max-width: 63.99rem) { .nd-lines::after { background: color-mix(in srgb, var(--surface) 82%, transparent); } }
+body.nd .cs-meta { padding: var(--space-3) var(--space-5); border: 0; border-radius: var(--radius); background: var(--surface-2); }
+body.nd .cs-meta .cs-pill { background: var(--nd-c); color: var(--white); }
+body.nd .cs-meta__facts time { color: var(--figure); }
+body.nd .cs-article__flow .cs-standfirst { color: var(--figure); }
+body.nd .cs-tags a { border-color: transparent; background: var(--surface-2); color: var(--link); }
+body.nd .cs-tags a:hover { border-color: var(--link); background: var(--surface); color: var(--link-hover); }
+@media print { .nd-bar, .nd-lines { display: none; } }

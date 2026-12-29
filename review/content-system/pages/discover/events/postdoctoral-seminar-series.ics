@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-postdoctoral-seminar-series@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20261118
+SUMMARY:Postdoctoral Seminar Series 2026
+DESCRIPTION:Postdoctoral researchers of KFUPM’s center for manufacturing 
+ and robotics present their latest research in 19 seminars.\n\nhttps://www.
+ kfupm.edu.sa/discover/events/postdoctoral-seminar-series
+URL:https://www.kfupm.edu.sa/discover/events/postdoctoral-seminar-series
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

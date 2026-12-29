@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-geospatial-intelligence-for-smarter-more-resilient-cities@kfupm.e
+ du.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20261012T173000
+DTEND;TZID=Asia/Riyadh:20261012T190000
+SUMMARY:Geospatial Intelligence for Smarter\, More Resilient Cities
+DESCRIPTION:An evening at the College of Design and Built Environment on wh
+ at geospatial intelligence can do for cities.\n\nhttps://www.kfupm.edu.sa/
+ discover/events/geospatial-intelligence-for-smarter-more-resilient-cities
+LOCATION:Building 28\, Room 250
+URL:https://www.kfupm.edu.sa/discover/events/geospatial-intelligence-for-sm
+ arter-more-resilient-cities
+CATEGORIES:Community Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

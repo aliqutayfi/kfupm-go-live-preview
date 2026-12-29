@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-ics-seminar-dr-jeffrey-bradshaw@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20260927T150000
+DTEND;TZID=Asia/Riyadh:20260927T160000
+SUMMARY:Trust\, Policy\, and Teamwork: Missing Layers in Standards for Mult
+ i-Agent System Interoperability
+DESCRIPTION:Prof. Jeffrey M. Bradshaw speaks about what AI agents need to w
+ ork together across people\, tools and devices.\n\nhttps://www.kfupm.edu.s
+ a/discover/events/ics-seminar-dr-jeffrey-bradshaw
+LOCATION:Building 24\, Room 121
+URL:https://www.kfupm.edu.sa/discover/events/ics-seminar-dr-jeffrey-bradsha
+ w
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

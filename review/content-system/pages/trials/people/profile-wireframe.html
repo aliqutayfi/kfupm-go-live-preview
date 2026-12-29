@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>The Profile Page: Wireframe | Review Copy | KFUPM</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/tokens.css">
+  <style>
+.wf { box-sizing: border-box; inline-size: min(100%, 92rem); margin: 0 auto; padding: 3.5rem 2.5rem 5rem; color: #20292E; font: 400 1.125rem/1.5 var(--font); }
+.wf *, .wf *::before { box-sizing: border-box; }
+.wf :is(p, ul, ol, dl, dd, h1, h2, h3) { margin: 0; padding: 0; }
+.wf ul, .wf ol { list-style: none; }
+.wf h1, .wf h2 { color: #0B3F44; font-family: var(--font-display); font-weight: 700; line-height: 1.15; }
+.wf h1 { font-size: 3rem; }
+.wf h2 { margin-block: 5rem 1rem; font-size: 2.25rem; }
+.wf .lead { margin-block-start: 1rem; font-size: 1.25rem; }
+.wf a { color: #0B5F66; font-weight: 600; text-underline-offset: .2em; }
+.wf a:focus-visible { outline: 3px solid #062022; outline-offset: 3px; }
+.n { display: inline-grid; place-items: center; flex: none; min-inline-size: 1.75rem; block-size: 1.75rem; border-radius: .875rem; background: #115F66; color: #FFF; font: 700 .9375rem/1 var(--font); }
+.n--w { padding-inline: .625rem; }
+/* a row: the drawing, and its notes beside it */
+.sheet { margin-block-start: 2.5rem; }
+.line { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); column-gap: 3rem; }
+.draw { padding: 0 .875rem; border-inline: 2px solid #B4BDC2; background: #FFF; }
+.draw--first { padding-block-start: .875rem; border-block-start: 2px solid #B4BDC2; border-start-start-radius: 8px; border-start-end-radius: 8px; }
+.draw--last { padding-block: .75rem .875rem; border-block-end: 2px solid #B4BDC2; border-end-start-radius: 8px; border-end-end-radius: 8px; }
+.notes { display: grid; align-content: start; gap: .875rem; padding-block: .25rem 1.25rem !important; }
+.notes li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 .75rem; font-size: 1rem; line-height: 1.45; }
+.notes .n { margin-block-start: .0625rem; }
+.name { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.name strong { font-size: 1.125rem; }
+.share { display: flex; align-items: center; gap: .625rem; flex: none; }
+.share b { min-inline-size: 3rem; text-align: end; font-size: 1rem; }
+.share__bar { display: block; inline-size: 5rem; block-size: .5rem; background: #DFE4E7; }
+.share__bar i { display: block; block-size: 100%; background: #115F66; }
+/* the marks */
+.bar { display: block; block-size: .625rem; border-radius: 2px; background: #CFD6DA; }
+.bar--b { block-size: .875rem; background: #A9B3B9; }
+.bar--l { background: #FFF; }
+.text { display: grid; gap: .625rem; }
+.rows { display: grid; gap: .75rem; }
+.row { display: grid; grid-template-columns: 1.25rem minmax(0, 1fr); align-items: center; gap: .375rem; }
+.row b { color: #66737A; font-size: .9375rem; line-height: 1; }
+.rows:not(.rows--n) .row b { inline-size: .4375rem; block-size: .4375rem; margin-inline-start: .25rem; border-radius: 50%; background: #66737A; }
+.cross { position: relative; display: block; inline-size: 100%; aspect-ratio: 1; border: 1.5px solid #8D989F; background: #F0F2F4; }
+.cross svg { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; }
+.cross path { fill: none; stroke: #B4BDC2; stroke-width: 1.5; }
+.cross--s { inline-size: 4rem; }
+.cross--m { inline-size: 7rem; }
+.cross--w { inline-size: 11rem; aspect-ratio: 3 / 2; }
+.cross--p { inline-size: 7rem; }
+.cross--t { inline-size: 1.75rem; }
+.more { justify-self: start; inline-size: fit-content; border-block-end: 1.5px solid #8D989F; color: #44525A; font-size: .9375rem; font-weight: 600; line-height: 1.4; }
+.sub { display: block; color: #44525A; font-size: 1rem; font-weight: 700; line-height: 1.3; }
+.title { display: block; color: #20292E; font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
+.btn { display: inline-block; padding: .4375rem .875rem; border: 1.5px solid currentColor; border-radius: 3px; font-size: .9375rem; font-weight: 600; line-height: 1.3; }
+.btn--s { justify-self: start; }
+.sq { display: inline-block; inline-size: 2.125rem; block-size: 2.125rem; border: 1.5px solid currentColor; border-radius: 3px; }
+.tabs { display: flex; gap: .25rem; }
+.tab { padding: .5rem .75rem; border: 1.5px solid #B4BDC2; border-block-end: 0; border-radius: 8px 8px 0 0; background: #E6EAED; color: #44525A; font-size: 1rem; font-weight: 600; line-height: 1.3; text-align: center; }
+.tab--on { position: relative; margin-block-end: -1.5px; padding-block-end: calc(.5rem + 1.5px); background: #FFF; color: #20292E; }
+.tiles { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); background: #EEF1F3; }
+.tile { display: grid; justify-items: center; padding: .875rem .5rem; color: #44525A; font-size: .9375rem; line-height: 1.35; text-align: center; }
+.tile + .tile { border-inline-start: 1.5px solid #CFD6DA; }
+.tile b { font-size: 1.625rem; line-height: 1.2; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip { display: grid; align-items: center; padding: .75rem .875rem; border: 1.5px solid #B4BDC2; }
+.fact { display: grid; gap: .375rem; color: #44525A; font-size: .9375rem; }
+/* the page */
+.site { display: flex; align-items: center; gap: .875rem; padding: .25rem .5rem .875rem; color: #44525A; font-size: .9375rem; }
+.site b { font-size: 1.25rem; }
+.site__end { flex: 1; }
+.site .field { inline-size: 9rem; block-size: 2rem; background: #EEF1F3; }
+.site .fill { inline-size: 6rem; block-size: 2rem; background: #8D989F; }
+.site + div { margin: 0; }
+.band, .p-band { position: relative; overflow: hidden; background: #5E6C74; color: #FFF; }
+.band { margin-block-end: .75rem; }
+.lines { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; }
+.lines path { fill: none; stroke: #8592999C; stroke-width: 3; }
+.band__in { position: relative; padding: 1.125rem 1.5rem 1.5rem; }
+.band .n, .p-band .n { background: #FFF; color: #115F66; }
+.crumb { display: flex; align-items: center; gap: .625rem; }
+.crumb .bar { background: #DCE2E5; }
+.id { display: grid; grid-template-columns: 12rem minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto auto minmax(0, 1fr); column-gap: 2rem; margin-block-start: 1.125rem; }
+.id__photo { position: relative; grid-row: 1 / -1; }
+.id__photo .n { position: absolute; z-index: 1; inset-block-start: .5rem; inset-inline-start: .5rem; background: #115F66; color: #FFF; }
+.id__words { grid-row: 2; display: grid; align-content: start; justify-items: start; gap: .25rem; padding-inline-start: 2.375rem; position: relative; font-size: 1rem; }
+.id__words > .n { position: absolute; inset-block-start: .3125rem; inset-inline-start: 0; }
+.big { font-size: 1.75rem; font-weight: 700; line-height: 1.3; }
+.id__acts { grid-row: 3; margin-block-start: 1.25rem; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .625rem; font-size: .9375rem; }
+/* two columns: the tabs over their card, the boxes beside it */
+.two { display: grid; grid-template-columns: minmax(0, 1fr) 16rem; column-gap: .875rem; }
+.two > div { min-inline-size: 0; }
+.two > div:first-child { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; margin-inline-start: .875rem; }
+.two > div:last-child { margin-inline-end: .875rem; padding-block-end: .875rem; }
+.two--first > div { margin-block-start: .5rem; }
+.row-tabs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .625rem; }
+.row-tabs > .when { flex: 1 1 100%; }
+.two .tab { padding-inline: .5rem; font-size: .9375rem; }
+.row-tabs + .part { border-block-start: 1.5px solid #B4BDC2; }
+.two .part { grid-row: 2; padding-inline-end: 1.5rem; border-inline: 1.5px solid #B4BDC2; }
+.two--end .part { border-block-end: 1.5px solid #B4BDC2; }
+.two:has(.when) > div { margin-block-start: 1.75rem; }
+.two:has(.when) > div:last-child { padding-block-start: 2.25rem; }
+.two--last > .part { grid-row: 1; border: 0; }
+.stay { display: grid; place-items: center; min-block-size: 6rem; border: 1.5px dashed #B4BDC2; color: #44525A; font-size: .9375rem; }
+.box { position: relative; display: grid; align-content: start; gap: .625rem; padding: 1rem; border: 1.5px solid #B4BDC2; }
+.box strong, .p-box strong { padding-inline-start: 2.25rem; font-size: 1.0625rem; line-height: 1.65; }
+.box > .n, .p-box > .n { position: absolute; inset-block-start: 1rem; inset-inline-start: 1rem; }
+.part { position: relative; display: grid; gap: .75rem; padding-block: .5rem 1.375rem; padding-inline-start: 3.875rem !important; block-size: 100%; align-content: start; }
+.part > .n { position: absolute; inset-block-start: .5rem; inset-inline-start: 1.5rem; }
+.part > .title { padding-block-start: .125rem; }
+.row-tabs + .part { padding-block-start: 1rem; }
+.row-tabs + .part > .n { inset-block-start: 1rem; }
+.when { display: block; margin-block-end: .625rem; color: #115F66; font-size: 1rem; font-weight: 700; }
+.part--last { padding-block-end: 1.25rem; }
+.small { color: #44525A; font-size: 1rem; line-height: 1.75rem; }
+.draw--block { padding-block-start: .75rem; }
+.block { position: relative; display: grid; gap: 1rem; padding: 1.25rem 1.5rem 1.5rem 3.875rem; border: 1.5px solid #CFD6DA; }
+.block > .n { position: absolute; inset-block-start: 1.375rem; inset-inline-start: 1.5rem; }
+.head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; font-size: 1.5rem; font-weight: 700; line-height: 1.35; }
+.all { flex: none; color: #44525A; font-size: 1rem; font-weight: 600; }
+.entry { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1.25rem; }
+.entry--fill { padding: 1rem; background: #EEF1F3; }
+.date { display: grid; justify-items: center; padding: .5rem .875rem; background: #EEF1F3; color: #44525A; font-size: .9375rem; line-height: 1.3; }
+.date b { font-size: 1.375rem; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.person { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .75rem; padding: .75rem; border: 1.5px solid #B4BDC2; }
+.person b { line-height: 1.2; }
+.foot { display: grid; place-items: center; block-size: 6rem; background: #5E6C74; color: #FFF; font-weight: 600; }
+.sheet .notes:empty { display: none; }
+/* the lengths, the phone, the questions */
+.minis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; margin-block-start: 2rem !important; }
+.mini { margin-block-start: 1rem; display: grid; gap: .875rem; padding: .875rem; border: 2px solid #B4BDC2; background: #FFF; }
+.m-band { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .625rem; padding: .625rem; background: #5E6C74; }
+.m-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: .375rem; }
+.m-cards i { block-size: 2rem; border: 1.5px solid #B4BDC2; }
+.m-cards--p i { block-size: 1.5rem; background: #E6EAED; border-color: #CFD6DA; }
+.m-two { display: grid; grid-template-columns: minmax(0, 1fr) 30%; gap: .375rem; }
+.m-tabs { display: grid; grid-template-columns: repeat(5, 1fr); gap: .125rem; }
+.m-tabs i { block-size: .75rem; background: #DFE4E7; }
+.m-tabs .on { background: #4A5860; }
+.m-card { display: grid; gap: .75rem; padding: .5rem; border: 1.5px solid #B4BDC2; }
+.m-side { display: grid; align-content: start; gap: .375rem; }
+.m-side i { block-size: 2.25rem; border: 1.5px solid #B4BDC2; }
+.mini .text { gap: .4375rem; }
+.mini .bar { block-size: .375rem; }
+.mini__n { color: #0B3F44; font-size: 2.25rem; font-weight: 700; line-height: 1.1; }
+.mini__k { font-weight: 600; }
+.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 24.375rem)); justify-content: space-between; align-items: start; gap: 2.5rem; margin-block-start: 2rem; }
+.phone__k { margin-block-end: .75rem !important; font-weight: 700; }
+.phone { display: grid; gap: .75rem; padding: .75rem; border: 2px solid #B4BDC2; border-radius: 14px; background: #FFF; }
+.p-band { display: grid; gap: .875rem; padding: 1rem; }
+.p-item { position: relative; display: grid; gap: .625rem; padding: .375rem .5rem .75rem 2.625rem; }
+.p-item > .n { position: absolute; inset-block-start: .25rem; inset-inline-start: .375rem; }
+.p-item > .n--w { position: static; justify-self: start; }
+.p-item:has(> .n--w) { padding-inline-start: .5rem; }
+.p-band > .p-item { min-block-size: 1.75rem; align-content: center; padding: 0 0 0 2.375rem; }
+.p-band > .p-item > .n { inset-block-start: 0; inset-inline-start: 0; }
+.p-item .big { font-size: 1.5rem; }
+.p-item .btn { text-align: center; }
+.sqs { display: flex; gap: .5rem; }
+.p-box { position: relative; display: grid; gap: .625rem; padding: 1rem; border: 1.5px solid #B4BDC2; }
+.phone .tabs { flex-wrap: wrap; gap: .5rem; }
+.phone .tab { flex: 1 1 40%; margin: 0; padding: .5rem; border: 1.5px solid #CFD6DA; border-radius: 6px; }
+.phone .tab--on { border: 2px solid #4A5860; }
+.phone .tiles { grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
+.phone .tile:nth-child(3) { border-inline-start: 0; }
+.phone .entry { gap: .875rem; }
+.phone .cross--w { inline-size: 7rem; }
+.phone .cross--m { inline-size: 5.5rem; }
+.asks { display: grid; gap: 0; margin-block-start: 1.5rem !important; border-block-start: 2px solid #B4BDC2; }
+.asks li { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr); padding-block: 1.5rem; border-block-end: 2px solid #DFE4E7; }
+.asks .n { justify-self: start; margin-block-start: .0625rem; background: #0B3F44; }
+.asks h3 { font-size: 1.375rem; font-weight: 700; line-height: 1.3; }
+.asks p { margin-block-start: .5rem; }
+.asks p b { color: #0B3F44; }
+@media (min-width: 64rem) and (max-width: 79.99rem) { .line { grid-template-columns: minmax(0, 1fr); } .notes { margin-block: 1rem 1.5rem; } .people { gap: .5rem; } .people .person { gap: .5rem; padding: .5rem; } .people .cross--s { inline-size: 2.5rem; block-size: 2.5rem; } }
+@media (max-width: 63.99rem) {
+  .wf { padding: 2rem 1rem 3rem; }
+  .wf h1 { font-size: 2.25rem; }
+  .line, .minis, .phones { grid-template-columns: minmax(0, 1fr); }
+  .notes { padding: .75rem .25rem 1.5rem !important; }
+  .notes:not(:empty) { border-block-end: 1px solid #DFE4E7; }
+  .two, .people, .id { grid-template-columns: minmax(0, 1fr); }
+  .two > div { margin-inline: .5rem !important; }
+  .two > div:last-child:empty, .two .stay { display: none; }
+  .id { grid-template-rows: auto; row-gap: .75rem; }
+  .id > * { grid-row: auto; margin-block-start: 0; }
+  .id__photo { inline-size: 9rem; }
+  .site .bar, .site .field { display: none; }
+  .tabs { flex-wrap: wrap; }
+  .tiles { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media print { .wf { inline-size: 100%; padding: 0; } .line, .phone, .asks li, .minis li { break-inside: avoid; } }
+</style>
+</head>
+<body style="margin:0;background:#FFF">
+<main class="wf">
+<h1>The Profile Page: Wireframe</h1>
+<p class="lead">This is the page of a person as it is built today, with every part a profile can have. A part shows only when the person has content for it. Use the numbers to say what to move, add or remove, for example “13 above 11” or “no 19”.</p>
+<p class="lead">The bar beside a part shows how many of the 1,803 people have it. <a href="../../discover/people/qasem-ahmed-drmosh.html">The example profile</a> shows the parts with real content, all but 14, 19 and 26.</p>
+
+<div class="sheet" role="group" aria-label="The wireframe on a desktop, with a note for each part">
+<div class="line"><div class="draw draw--first"><div class="site"><b>KFUPM</b><i class="bar" style="inline-size:6%"></i><i class="bar" style="inline-size:8%"></i><i class="bar" style="inline-size:6%"></i><i class="bar" style="inline-size:7%"></i><i class="bar" style="inline-size:5%"></i><i class="bar" style="inline-size:8%"></i><span class="site__end"></span><span class="field"></span><span class="fill"></span><span>Menu</span></div></div><div></div></div>
+<div class="line"><div class="draw"><div class="band"><svg class="lines" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMid meet" aria-hidden="true"><path d="M70 -10C84 44 120 10 210 24"/><path d="M81 -10C95 48 127 21 210 37"/><path d="M92 -10C106 52 134 32 210 50"/><path d="M103 -10C117 56 141 43 210 63"/><path d="M114 -10C128 60 148 54 210 76"/><path d="M125 -10C139 64 155 65 210 89"/><path d="M136 -10C150 68 162 76 210 102"/><path d="M147 -10C161 72 169 87 210 115"/><path d="M158 -10C172 76 176 98 210 128"/></svg><div class="band__in">
+<div class="crumb"><span class="n">1</span><i class="bar" style="inline-size:7%"></i><i class="bar" style="inline-size:9%"></i><i class="bar" style="inline-size:8%"></i><i class="bar" style="inline-size:16%"></i></div>
+<div class="id"><div class="id__photo"><span class="n">2</span><span class="cross"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span></div>
+<div class="id__words"><span class="n">3</span><span class="big">Name of the Person</span><b>Rank</b><span>Other Positions</span><u>Department</u></div>
+<div class="id__acts"><span class="n">4</span><span class="btn">Print Profile</span><span>Share Profile</span><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="sq"></span></div></div>
+</div></div></div><ul class="notes"><li><span class="n">1</span><div><p class="name"><strong>Breadcrumb</strong></p><p>Home, Discover, People, then the person’s name.</p></div></li><li><span class="n">2</span><div><p class="name"><strong>Photo</strong><span class="share"><span class="share__bar"><i style="inline-size:70.5%"></i></span><b>1,272</b></span></p><p>Square. A person without a photo has initials in its place.</p></div></li><li><span class="n">3</span><div><p class="name"><strong>Name and Position</strong></p><p>Rank, other positions, then the department as a link to its page.</p></div></li><li><span class="n">4</span><div><p class="name"><strong>Print and Share</strong></p><p>Print gives the whole profile, with every tab open.</p></div></li></ul></div>
+<div class="line"><div class="draw two two--first"><div><div class="row-tabs"><span class="tabs"><span class="tab tab--on">Bio</span><span class="tab">Research</span><span class="tab">Publications</span><span class="tab">Teaching</span><span class="tab">Supervision</span></span><span class="n">8</span></div><div class="part"><span class="n">9</span><span class="title">About Dr. Name</span><span class="text"><i class="bar" style="inline-size:100%"></i><i class="bar" style="inline-size:97%"></i><i class="bar" style="inline-size:99%"></i><i class="bar" style="inline-size:94%"></i><i class="bar" style="inline-size:58%"></i></span></div></div><div><div class="box"><span class="n">5</span><strong>Contact and Office</strong><span class="fact"><b>Email</b><i class="bar" style="inline-size:72%"></i></span><span class="fact"><b>Phone</b><i class="bar" style="inline-size:64%"></i></span><span class="fact"><b>Office</b><i class="bar" style="inline-size:70%"></i></span></div></div></div><ul class="notes"><li><span class="n">8</span><div><p class="name"><strong>Tabs</strong><span class="share"><span class="share__bar"><i style="inline-size:34.8%"></i></span><b>628</b></span></p><p>On every profile with content for two tabs or more. With content for one, its card has no row of tabs.</p></div></li><li><span class="n">9</span><div><p class="name"><strong>About</strong><span class="share"><span class="share__bar"><i style="inline-size:11.0%"></i></span><b>199</b></span></p><p>The biography.</p></div></li><li><span class="n">5</span><div><p class="name"><strong>Contact and Office</strong><span class="share"><span class="share__bar"><i style="inline-size:69.7%"></i></span><b>1,257</b></span></p><p>Email, the person’s own website, phone and office. The email and the phone have a Copy button.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="part"><span class="n">10</span><span class="title">Research Highlights</span><span class="tiles"><span class="tile"><b>00</b>Articles</span><span class="tile"><b>00</b>Citations</span><span class="tile"><b>00</b>H-Index</span><span class="tile"><b>00</b>Patents</span></span></div></div><div><div class="box"><span class="n">6</span><strong>Research Profiles</strong><span class="text"><i class="bar" style="inline-size:44%"></i><i class="bar" style="inline-size:56%"></i><i class="bar" style="inline-size:68%"></i><i class="bar" style="inline-size:40%"></i></span></div></div></div><ul class="notes"><li><span class="n">10</span><div><p class="name"><strong>Research Highlights</strong><span class="share"><span class="share__bar"><i style="inline-size:0.8%"></i></span><b>14</b></span></p><p>Up to four figures, with their source.</p></div></li><li><span class="n">6</span><div><p class="name"><strong>Research Profiles</strong><span class="share"><span class="share__bar"><i style="inline-size:41.5%"></i></span><b>748</b></span></p><p>Google Scholar, ORCID, Scopus, LinkedIn and Research Finder.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="part"><span class="n">11</span><span class="title">Education</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:66%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:60%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:44%"></i></span></span></div></div><div><div class="box"><span class="n">7</span><strong>Affiliations</strong><span class="text"><i class="bar" style="inline-size:92%"></i><i class="bar" style="inline-size:84%"></i><i class="bar" style="inline-size:60%"></i></span></div></div></div><ul class="notes"><li><span class="n">11</span><div><p class="name"><strong>Education</strong><span class="share"><span class="share__bar"><i style="inline-size:31.4%"></i></span><b>567</b></span></p><p>Degrees, with the university and the year.</p></div></li><li><span class="n">7</span><div><p class="name"><strong>Affiliations</strong><span class="share"><span class="share__bar"><i style="inline-size:53.1%"></i></span><b>957</b></span></p><p>The college, and the research centers the person works with.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="part"><span class="n">12</span><span class="title">Appointments</span><span class="sub">Academic</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:82%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:70%"></i></span></span><span class="sub">Administrative</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:56%"></i></span></span></div></div><div></div></div><ul class="notes"><li><span class="n">12</span><div><p class="name"><strong>Appointments</strong><span class="share"><span class="share__bar"><i style="inline-size:2.2%"></i></span><b>39</b></span></p><p>Academic and administrative posts, with their years.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="part"><span class="n">13</span><span class="title">Awards and Honors</span><span class="rows rows--n"><span class="row"><b>1</b><i class="bar" style="inline-size:74%"></i></span><span class="row"><b>2</b><i class="bar" style="inline-size:62%"></i></span><span class="row"><b>3</b><i class="bar" style="inline-size:68%"></i></span></span><span class="more">View All Awards and Honors</span></div></div><div></div></div><ul class="notes"><li><span class="n">13</span><div><p class="name"><strong>Awards and Honors</strong><span class="share"><span class="share__bar"><i style="inline-size:8.9%"></i></span><b>160</b></span></p><p>The first six show, and View All opens the rest.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="part"><span class="n">14</span><span class="title">Professional Memberships</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:52%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:46%"></i></span></span></div></div><div></div></div><ul class="notes"><li><span class="n">14</span><div><p class="name"><strong>Professional Memberships</strong><span class="share"><span class="share__bar"><i style="inline-size:4.2%"></i></span><b>76</b></span></p><p>Societies and committees.</p></div></li></ul></div>
+<div class="line"><div class="draw two two--end"><div><div class="part"><span class="n">15</span><span class="title">Editorial and Professional Service</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:78%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:64%"></i></span></span></div></div><div></div></div><ul class="notes"><li><span class="n">15</span><div><p class="name"><strong>Editorial and Professional Service</strong><span class="share"><span class="share__bar"><i style="inline-size:1.2%"></i></span><b>22</b></span></p><p>Journals edited or reviewed, and collaborations.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="row-tabs"><span class="when">When Research is chosen</span><span class="tabs"><span class="tab">Bio</span><span class="tab tab--on">Research</span><span class="tab">Publications</span><span class="tab">Teaching</span><span class="tab">Supervision</span></span></div><div class="part"><span class="n">16</span><span class="title">Research Areas</span><span class="chips"><span class="chip" style="inline-size:9rem"><i class="bar" style="inline-size:100%"></i></span><span class="chip" style="inline-size:12rem"><i class="bar" style="inline-size:100%"></i></span><span class="chip" style="inline-size:8rem"><i class="bar" style="inline-size:100%"></i></span><span class="chip" style="inline-size:10rem"><i class="bar" style="inline-size:100%"></i></span><span class="chip" style="inline-size:7rem"><i class="bar" style="inline-size:100%"></i></span></span></div></div><div><div class="stay">5, 6 and 7 stay</div></div></div><ul class="notes"><li><span class="n">16</span><div><p class="name"><strong>Research Areas</strong><span class="share"><span class="share__bar"><i style="inline-size:19.2%"></i></span><b>346</b></span></p><p>Each one opens the People page with that area chosen.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="part"><span class="n">17</span><span class="title">Research Interests</span><span class="text"><i class="bar" style="inline-size:98%"></i><i class="bar" style="inline-size:92%"></i><i class="bar" style="inline-size:48%"></i></span></div></div><div></div></div><ul class="notes"><li><span class="n">17</span><div><p class="name"><strong>Research Interests</strong><span class="share"><span class="share__bar"><i style="inline-size:25.9%"></i></span><b>467</b></span></p><p>In the person’s own words.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="part"><span class="n">18</span><span class="title">Projects</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:80%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:72%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:76%"></i></span></span><span class="more">View All Projects</span></div></div><div></div></div><ul class="notes"><li><span class="n">18</span><div><p class="name"><strong>Projects</strong><span class="share"><span class="share__bar"><i style="inline-size:10.1%"></i></span><b>182</b></span></p><p>Title, sponsor, years and the person’s role.</p></div></li></ul></div>
+<div class="line"><div class="draw two two--end"><div><div class="part"><span class="n">19</span><span class="title">Laboratories</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:42%"></i></span></span></div></div><div></div></div><ul class="notes"><li><span class="n">19</span><div><p class="name"><strong>Laboratories</strong><span class="share"><span class="share__bar"><i style="inline-size:3.0%"></i></span><b>54</b></span></p><p>The laboratories the person runs or works in.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="row-tabs"><span class="when">When Publications is chosen</span><span class="tabs"><span class="tab">Bio</span><span class="tab">Research</span><span class="tab tab--on">Publications</span><span class="tab">Teaching</span><span class="tab">Supervision</span></span></div><div class="part"><span class="n">20</span><span class="title">Selected Publications</span><span class="rows rows--n"><span class="row"><b>1</b><i class="bar" style="inline-size:96%"></i></span><span class="row"><b>2</b><i class="bar" style="inline-size:90%"></i></span><span class="row"><b>3</b><i class="bar" style="inline-size:94%"></i></span></span><span class="more">View All Publications</span></div></div><div><div class="stay">5, 6 and 7 stay</div></div></div><ul class="notes"><li><span class="n">20</span><div><p class="name"><strong>Selected Publications</strong><span class="share"><span class="share__bar"><i style="inline-size:21.5%"></i></span><b>388</b></span></p><p>Six show, and View All opens the rest.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="part"><span class="n">21</span><span class="title">Publications by Year</span><span class="sub">2026</span><span class="rows rows--n"><span class="row"><b>1</b><i class="bar" style="inline-size:93%"></i></span><span class="row"><b>2</b><i class="bar" style="inline-size:88%"></i></span></span><span class="sub">2025</span><span class="rows rows--n"><span class="row"><b>1</b><i class="bar" style="inline-size:95%"></i></span></span><span class="more">View All Publications by Year</span></div></div><div></div></div><ul class="notes"><li><span class="n">21</span><div><p class="name"><strong>Publications by Year</strong><span class="share"><span class="share__bar"><i style="inline-size:0.6%"></i></span><b>1</b></span></p><p>Every journal article, linked. Only the example profile has it so far.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="part"><span class="n">22</span><span class="title">Patents</span><span class="rows rows--n"><span class="row"><b>1</b><i class="bar" style="inline-size:84%"></i></span><span class="row"><b>2</b><i class="bar" style="inline-size:78%"></i></span></span></div></div><div></div></div><ul class="notes"><li><span class="n">22</span><div><p class="name"><strong>Patents</strong><span class="share"><span class="share__bar"><i style="inline-size:2.2%"></i></span><b>39</b></span></p><p>Inventors, title, number and year.</p></div></li></ul></div>
+<div class="line"><div class="draw two two--end"><div><div class="part"><span class="n">23</span><span class="title">Books</span><span class="rows rows--n"><span class="row"><b>1</b><i class="bar" style="inline-size:70%"></i></span></span></div></div><div></div></div><ul class="notes"><li><span class="n">23</span><div><p class="name"><strong>Books</strong><span class="share"><span class="share__bar"><i style="inline-size:1.1%"></i></span><b>19</b></span></p><p>Books and chapters, written, edited or translated.</p></div></li></ul></div>
+<div class="line"><div class="draw two two--end"><div><div class="row-tabs"><span class="when">When Teaching is chosen</span><span class="tabs"><span class="tab">Bio</span><span class="tab">Research</span><span class="tab">Publications</span><span class="tab tab--on">Teaching</span><span class="tab">Supervision</span></span></div><div class="part"><span class="n">24</span><span class="title">Courses Taught</span><span class="sub">Undergraduate</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:48%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:54%"></i></span></span><span class="sub">Graduate</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:50%"></i></span></span></div></div><div><div class="stay">5, 6 and 7 stay</div></div></div><ul class="notes"><li><span class="n">24</span><div><p class="name"><strong>Courses Taught</strong><span class="share"><span class="share__bar"><i style="inline-size:9.9%"></i></span><b>179</b></span></p><p>By level, when the department’s website says it.</p></div></li></ul></div>
+<div class="line"><div class="draw two"><div><div class="row-tabs"><span class="when">When Supervision is chosen</span><span class="tabs"><span class="tab">Bio</span><span class="tab">Research</span><span class="tab">Publications</span><span class="tab">Teaching</span><span class="tab tab--on">Supervision</span></span></div><div class="part"><span class="n">25</span><span class="title">Supervision</span><span class="tiles"><span class="tile"><b>00</b>Ph.D. Students</span><span class="tile"><b>00</b>Master’s Students</span></span></div></div><div><div class="stay">5, 6 and 7 stay</div></div></div><ul class="notes"><li><span class="n">25</span><div><p class="name"><strong>Supervision</strong><span class="share"><span class="share__bar"><i style="inline-size:0.9%"></i></span><b>17</b></span></p><p>How many students, by degree.</p></div></li></ul></div>
+<div class="line"><div class="draw two two--end"><div><div class="part"><span class="n">26</span><span class="title">Theses</span><span class="sub">Supervised</span><span class="rows rows--n"><span class="row"><b>1</b><i class="bar" style="inline-size:86%"></i></span><span class="row"><b>2</b><i class="bar" style="inline-size:74%"></i></span></span><span class="sub">In Progress</span><span class="rows rows--n"><span class="row"><b>1</b><i class="bar" style="inline-size:68%"></i></span></span></div></div><div></div></div><ul class="notes"><li><span class="n">26</span><div><p class="name"><strong>Theses</strong><span class="share"><span class="share__bar"><i style="inline-size:0.6%"></i></span><b>11</b></span></p><p>Titles and years only. No student is named.</p></div></li></ul></div>
+<div class="line"><div class="draw two two--last"><div class="part part--last"><span class="n">27</span><span class="small">Last updated</span></div></div><ul class="notes"><li><span class="n">27</span><div><p class="name"><strong>Last Updated</strong><span class="share"><span class="share__bar"><i style="inline-size:82.0%"></i></span><b>1,478</b></span></p><p>The date the profile was last read or changed.</p></div></li></ul></div>
+<div class="line"><div class="draw draw--block"><div class="block"><span class="n">28</span><span class="head">More People<span class="all">All People</span></span><span class="people"><span class="person"><span class="cross cross--s"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><b>Name</b><i class="bar" style="inline-size:70%"></i><i class="bar" style="inline-size:88%"></i><span class="more">View Profile</span></span></span><span class="person"><span class="cross cross--s"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><b>Name</b><i class="bar" style="inline-size:70%"></i><i class="bar" style="inline-size:88%"></i><span class="more">View Profile</span></span></span><span class="person"><span class="cross cross--s"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><b>Name</b><i class="bar" style="inline-size:70%"></i><i class="bar" style="inline-size:88%"></i><span class="more">View Profile</span></span></span></span></div></div><ul class="notes"><li><span class="n">28</span><div><p class="name"><strong>More People</strong><span class="share"><span class="share__bar"><i style="inline-size:99.9%"></i></span><b>1,802</b></span></p><p>Three colleagues of the same department, and All People opens the list. Nothing else stands under the profile.</p></div></li></ul></div>
+<div class="line"><div class="draw draw--last"><div class="foot">The Website’s Footer</div></div><div></div></div>
+</div>
+
+<h2>How Full the 1,803 Profiles Are Today</h2>
+<p class="lead">It is one page for everyone, and it is as long as the person’s content. More than half of the profiles have nothing yet for the tabs.</p>
+<ul class="minis"><li><p class="mini__n">628</p><p class="mini__k">With Tabs</p><span class="mini" aria-hidden="true"><span class="m-band"><span class="cross cross--t"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><i class="bar bar--l" style="inline-size:60%"></i><i class="bar bar--l" style="inline-size:40%"></i></span></span><span class="m-two"><span><span class="m-tabs"><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="m-card"><span class="text"><i class="bar bar--b" style="inline-size:34%"></i><i class="bar" style="inline-size:96%"></i><i class="bar" style="inline-size:90%"></i><i class="bar" style="inline-size:70%"></i></span><span class="text"><i class="bar bar--b" style="inline-size:34%"></i><i class="bar" style="inline-size:96%"></i><i class="bar" style="inline-size:90%"></i><i class="bar" style="inline-size:70%"></i></span><span class="text"><i class="bar bar--b" style="inline-size:34%"></i><i class="bar" style="inline-size:96%"></i><i class="bar" style="inline-size:90%"></i><i class="bar" style="inline-size:70%"></i></span></span></span><span class="m-side"><i></i><i></i><i></i></span></span><span class="m-cards m-cards--p"><i></i><i></i><i></i></span></span></li><li><p class="mini__n">212</p><p class="mini__k">One Card, No Tabs</p><span class="mini" aria-hidden="true"><span class="m-band"><span class="cross cross--t"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><i class="bar bar--l" style="inline-size:60%"></i><i class="bar bar--l" style="inline-size:40%"></i></span></span><span class="m-two"><span><span class="m-card"><span class="text"><i class="bar bar--b" style="inline-size:34%"></i><i class="bar" style="inline-size:96%"></i><i class="bar" style="inline-size:90%"></i><i class="bar" style="inline-size:70%"></i></span></span></span><span class="m-side"><i></i><i></i><i></i></span></span><span class="m-cards m-cards--p"><i></i><i></i><i></i></span></span></li><li><p class="mini__n">638</p><p class="mini__k">Boxes Only</p><span class="mini" aria-hidden="true"><span class="m-band"><span class="cross cross--t"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><i class="bar bar--l" style="inline-size:60%"></i><i class="bar bar--l" style="inline-size:40%"></i></span></span><span class="m-cards"><i></i><i></i><i></i></span><span class="m-cards m-cards--p"><i></i><i></i><i></i></span></span></li><li><p class="mini__n">325</p><p class="mini__k">Name and Department Only</p><span class="mini" aria-hidden="true"><span class="m-band"><span class="cross cross--t"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><i class="bar bar--l" style="inline-size:60%"></i><i class="bar bar--l" style="inline-size:40%"></i></span></span><span class="m-cards m-cards--p"><i></i><i></i><i></i></span></span></li></ul>
+
+<h2>On a Phone</h2>
+<p class="lead">Everything stands one under another: the contact first, then the tabs with their parts, then the other two boxes. The tabs are two in a row, and nothing scrolls sideways.</p>
+<div class="phones"><div><p class="phone__k">The Top</p><div class="phone" aria-hidden="true"><div class="p-band"><svg class="lines" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMid meet" aria-hidden="true"><path d="M70 -10C84 44 120 10 210 24"/><path d="M81 -10C95 48 127 21 210 37"/><path d="M92 -10C106 52 134 32 210 50"/><path d="M103 -10C117 56 141 43 210 63"/><path d="M114 -10C128 60 148 54 210 76"/><path d="M125 -10C139 64 155 65 210 89"/><path d="M136 -10C150 68 162 76 210 102"/><path d="M147 -10C161 72 169 87 210 115"/><path d="M158 -10C172 76 176 98 210 128"/></svg><div class="p-item"><span class="n">1</span><span class="crumb"><i class="bar" style="inline-size:20%"></i><i class="bar" style="inline-size:26%"></i><i class="bar" style="inline-size:22%"></i></span></div><div class="p-item"><span class="n">2</span><span class="cross cross--p"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span></div><div class="p-item"><span class="n">3</span><span class="big">Name of the Person</span><b>Rank</b><u>Department</u></div><div class="p-item"><span class="n">4</span><span class="btn">Print Profile</span><span class="sqs"><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="sq"></span></span></div></div><div class="p-box"><span class="n">5</span><strong>Contact and Office</strong><span class="text"><i class="bar" style="inline-size:70%"></i><i class="bar" style="inline-size:60%"></i><i class="bar" style="inline-size:64%"></i></span></div><div class="p-item"><span class="n">8</span><span class="tabs"><span class="tab tab--on">Bio</span><span class="tab">Research</span><span class="tab">Publications</span><span class="tab">Teaching</span><span class="tab">Supervision</span></span></div><div class="p-item"><span class="n">9</span><span class="title">About Dr. Name</span><span class="text"><i class="bar" style="inline-size:98%"></i><i class="bar" style="inline-size:94%"></i><i class="bar" style="inline-size:97%"></i><i class="bar" style="inline-size:60%"></i></span></div></div></div><div><p class="phone__k">The Rest of a Tab</p><div class="phone" aria-hidden="true"><div class="p-item"><span class="n">10</span><span class="title">Research Highlights</span><span class="tiles"><span class="tile"><b>00</b>Articles</span><span class="tile"><b>00</b>Citations</span><span class="tile"><b>00</b>H-Index</span><span class="tile"><b>00</b>Patents</span></span></div><div class="p-item"><span class="n">11</span><span class="title">Education</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:88%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:76%"></i></span></span></div><div class="p-item"><span class="n">12</span><span class="title">Appointments</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:84%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:70%"></i></span></span></div><div class="p-item"><span class="n">13</span><span class="title">Awards and Honors</span><span class="rows rows--n"><span class="row"><b>1</b><i class="bar" style="inline-size:86%"></i></span><span class="row"><b>2</b><i class="bar" style="inline-size:78%"></i></span></span><span class="more">View All Awards and Honors</span></div><div class="p-item"><span class="n">14</span><span class="title">Professional Memberships</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:74%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:66%"></i></span></span></div><div class="p-item"><span class="n">15</span><span class="title">Editorial and Professional Service</span><span class="rows"><span class="row"><b></b><i class="bar" style="inline-size:90%"></i></span><span class="row"><b></b><i class="bar" style="inline-size:78%"></i></span></span></div></div></div><div><p class="phone__k">After the Tabs</p><div class="phone" aria-hidden="true"><div class="p-box"><span class="n">6</span><strong>Research Profiles</strong><span class="text"><i class="bar" style="inline-size:40%"></i><i class="bar" style="inline-size:50%"></i><i class="bar" style="inline-size:62%"></i></span></div><div class="p-box"><span class="n">7</span><strong>Affiliations</strong><span class="text"><i class="bar" style="inline-size:84%"></i><i class="bar" style="inline-size:72%"></i></span></div><div class="p-item"><span class="n">27</span><span class="small">Last updated</span></div><div class="p-item"><span class="n">28</span><span class="head">More People</span><span class="person"><span class="cross cross--s"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><b>Name</b><i class="bar" style="inline-size:70%"></i><i class="bar" style="inline-size:88%"></i><span class="more">View Profile</span></span></span><span class="person"><span class="cross cross--s"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><b>Name</b><i class="bar" style="inline-size:70%"></i><i class="bar" style="inline-size:88%"></i><span class="more">View Profile</span></span></span><span class="person"><span class="cross cross--s"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" vector-effect="non-scaling-stroke"/></svg></span><span class="text"><b>Name</b><i class="bar" style="inline-size:70%"></i><i class="bar" style="inline-size:88%"></i><span class="more">View Profile</span></span></span><span class="more">All People</span></div></div></div></div>
+
+<h2>To Agree</h2>
+<ol class="asks">
+<li><span class="n">A</span><div><h3>How many publications show on the profile?</h3><p><b>Today:</b> 388 profiles have a list, as their old websites gave it: up to 122 titles, of which six show at first. The example also has all 178 of its journal articles, by year.</p><p><b>Suggested:</b> up to ten that the person selects. Show More then opens the university’s research directory with the person already chosen, as on the research centers’ pages. The directory has to hold everyone’s work first.</p></div></li>
+<li><span class="n">B</span><div><h3>Do we add what other universities show?</h3><p><b>Not on our page yet:</b> whether the person takes new graduate students, whether the media can call them, and a CV to download. The University of Queensland’s people search finds both supervisors and experts for the media.</p><p><b>Suggested:</b> add the first one under the name and the CV beside Print Profile, once people can fill them in.</p></div></li>
+<li><span class="n">C</span><div><h3>What do we do with the 325 people who have only a name and a department?</h3><p><b>Today:</b> each has a page that is almost empty.</p><p><b>Suggested:</b> keep them in the People list, without a page of their own, until their department or Pure gives us more.</p></div></li>
+</ol>
+</main>
+</body>
+</html>

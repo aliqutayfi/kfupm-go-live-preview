@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-cipr-colloquium-2022-10-12@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20221012T120000
+DTEND;TZID=Asia/Riyadh:20221012T130000
+SUMMARY:Alternatives to HCl in Acidizing Treatments
+DESCRIPTION:Dr. Luai Alhamad speaks about what can take the place of hydroc
+ hloric acid in acidizing treatments.\n\nhttps://www.kfupm.edu.sa/discover/
+ events/cipr-colloquium-2022-10-12
+URL:https://www.kfupm.edu.sa/discover/events/cipr-colloquium-2022-10-12
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

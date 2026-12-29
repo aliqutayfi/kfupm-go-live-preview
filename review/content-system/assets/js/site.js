@@ -65,6 +65,10 @@ document.addEventListener("click", (event) => {
   if (menu?.dataset.open === "true" && !event.target.closest("[data-header]")) setMenu(false);
 });
 
+header?.addEventListener("focusout", (event) => {
+  if (menu?.dataset.open === "true" && event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
+});
+
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
   const open = disclosures.find((button) => button.getAttribute("aria-expanded") === "true");

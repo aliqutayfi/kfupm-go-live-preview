@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-barriers-opportunities-for-graphene-and-graphene-like-materials-i
+ n-smart-and-innovative-in@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20251214T103000
+DTEND;TZID=Asia/Riyadh:20251214T113000
+SUMMARY:Barriers & Opportunities for Graphene and Graphene-Like Materials i
+ n Smart and Innovative Infrastructure
+DESCRIPTION:Prof. Ahmed Al-Ostaz of The University of Mississippi speaks ab
+ out what graphene offers asphalt\, concrete and water treatment\, and what
+  still stands in its way.\n\nhttps://www.kfupm.edu.sa/discover/events/barr
+ iers-opportunities-for-graphene-and-graphene-like-materials-in-smart-and-i
+ nnovative-in
+LOCATION:Building 15\, Room 4001
+URL:https://www.kfupm.edu.sa/discover/events/barriers-opportunities-for-gra
+ phene-and-graphene-like-materials-in-smart-and-innovative-in
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

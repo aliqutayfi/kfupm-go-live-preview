@@ -13,7 +13,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/first-postdoc-rally-connects-a-growing-research-community</id>
     <published>2026-12-17T00:00:00+03:00</published>
     <updated>2026-12-17T00:00:00+03:00</updated>
-    <category term="events" label="Events"/>
+    <category term="research" label="Research"/>
     <summary type="text">KFUPM held its first Postdoc Rally, celebrating its growth to over 600 postdocs. Fellows and faculty pitched practical initiatives to boost interdisciplinary collaboration, career development, and research visibility—aiming to drive new patents, publications, and partnerships.</summary>
   </entry>
   <entry>
@@ -22,7 +22,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/when-engineering-comes-to-life-at-the-cie-expo</id>
     <published>2026-12-13T00:00:00+03:00</published>
     <updated>2026-12-13T00:00:00+03:00</updated>
-    <category term="events" label="Events"/>
+    <category term="academics" label="Academics"/>
     <summary type="text">32 students competed across six robotics and control challenges at the fourth CIE Expo, highlighting innovations in autonomous racing, touchless robotics, AI battery forecasting, and smart water management.</summary>
   </entry>
   <entry>
@@ -31,7 +31,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/karate-and-taekwondo-a-showcase-of-skill-and-discipline</id>
     <published>2026-12-10T00:00:00+03:00</published>
     <updated>2026-12-10T00:00:00+03:00</updated>
-    <category term="events" label="Events"/>
+    <category term="campus-life" label="Campus Life"/>
     <summary type="text">760 preparatory-year students demonstrated their karate and taekwondo skills at a KFUPM showcase, highlighting the university&#x27;s expanded physical education curriculum and focus on building student discipline and healthy habits.</summary>
   </entry>
   <entry>
@@ -40,7 +40,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/chemathon-2026-showcases-emerging-research-talent</id>
     <published>2026-12-08T00:00:00+03:00</published>
     <updated>2026-12-08T00:00:00+03:00</updated>
-    <category term="events" label="Events"/>
+    <category term="academics" label="Academics"/>
     <summary type="text">Bringing together young researchers from Saudi Arabia and beyond, KFUPM concluded the fourth edition of CHEMATHON, an international undergraduate research competition held on November 29–30, 2026.</summary>
   </entry>
   <entry>
@@ -49,7 +49,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/50-innovative-projects-on-display-at-the-design-expo</id>
     <published>2026-12-07T00:00:00+03:00</published>
     <updated>2026-12-07T00:00:00+03:00</updated>
-    <category term="events" label="Events"/>
+    <category term="academics" label="Academics"/>
     <summary type="text">On December 5, 2026, KFUPM held the 15th edition of its annual student graduation projects exhibition, “KFUPM Expo,” bringing together 183 male students and 17 female students from different academic disciplines to present 50 innovative projects.</summary>
   </entry>
   <entry>
@@ -67,7 +67,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/researcher-earns-ieee-fellow-recognition</id>
     <published>2026-12-03T00:00:00+03:00</published>
     <updated>2026-12-03T00:00:00+03:00</updated>
-    <category term="academics" label="Academics"/>
+    <category term="research" label="Research"/>
     <summary type="text">Prof. Daniel Benevides da Costa of KFUPM has been named to the IEEE Fellow Class of 2027—the only recipient from a Saudi institution—for his pioneering research in next-generation wireless systems and his leadership as Editor-in-Chief of IEEE Communications Letters.</summary>
   </entry>
   <entry>
@@ -94,7 +94,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/revx-driving-the-future-of-motorsport</id>
     <published>2026-11-30T00:00:00+03:00</published>
     <updated>2026-11-30T00:00:00+03:00</updated>
-    <category term="events" label="Events"/>
+    <category term="campus-life" label="Campus Life"/>
     <summary type="text">From November 26–28, 2026, KFUPM hosted RevX, a three-day event dedicated to motorsport, automotive technologies, and the growing opportunities within the industry.</summary>
   </entry>
   <entry>
@@ -121,7 +121,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/annual-tradition-brings-walkers-together-for-health</id>
     <published>2026-11-17T00:00:00+03:00</published>
     <updated>2026-11-17T00:00:00+03:00</updated>
-    <category term="campus-community" label="Campus and Community"/>
+    <category term="campus-life" label="Campus Life"/>
     <summary type="text">1,222 participants completed the women’s edition of KFUPM’s annual 5K Walk for Health. Drawing a record 1,568 registrations (up 16.1%), the event united the campus community to promote fitness and wellness.</summary>
   </entry>
   <entry>
@@ -148,7 +148,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/tech-oasis-students-building-the-future-of-technology</id>
     <published>2026-11-09T00:00:00+03:00</published>
     <updated>2026-11-09T00:00:00+03:00</updated>
-    <category term="events" label="Events"/>
+    <category term="campus-life" label="Campus Life"/>
     <summary type="text">Organized by the Electrical Engineering Club alongside five partner student clubs and labs, Tech Oasis took place on November 4–5 at KFUPM, attracting over 2,500 attendees to celebrate technology, innovation, and entrepreneurship.</summary>
   </entry>
   <entry>
@@ -157,7 +157,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/student-represents-kfupm-at-global-youth-festival-in-paris</id>
     <published>2026-11-03T00:00:00+03:00</published>
     <updated>2026-11-03T00:00:00+03:00</updated>
-    <category term="academics" label="Academics"/>
+    <category term="campus-life" label="Campus Life"/>
     <summary type="text">Electrical Engineering student Hadi Fathi Algheryafi represented KFUPM at the Global Youth Festival 2026, held in Paris, France, from October 15 to 18, 2026, after being selected from thousands of applicants through a competitive process.</summary>
   </entry>
   <entry>
@@ -175,7 +175,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/campus-tradition-brings-5km-walkers-to-the-finish-line-again</id>
     <published>2026-11-01T00:00:00+03:00</published>
     <updated>2026-11-01T00:00:00+03:00</updated>
-    <category term="campus-community" label="Campus and Community"/>
+    <category term="campus-life" label="Campus Life"/>
     <summary type="text">On Saturday, October 31st, 2026, students walked side by side with faculty and university leaders on the same 5Km path inside the KFUPM campus.</summary>
   </entry>
   <entry>
@@ -193,7 +193,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/kfupm-leads-the-arab-region-for-a-fourth-consecutive-year</id>
     <published>2026-10-28T00:00:00+03:00</published>
     <updated>2026-10-28T00:00:00+03:00</updated>
-    <category term="campus-community" label="Campus and Community"/>
+    <category term="academics" label="Academics"/>
     <summary type="text">Each new edition of QS’s university rankings offers a look at how institutions around the world are progressing, both in their overall performance and within specific academic fields.</summary>
   </entry>
   <entry>
@@ -202,79 +202,7 @@
     <id>https://www.kfupm.edu.sa/discover/news/professor-elected-to-optica-s-2027-fellow-class</id>
     <published>2026-10-27T00:00:00+03:00</published>
     <updated>2026-10-27T00:00:00+03:00</updated>
-    <category term="campus-community" label="Campus and Community"/>
-    <summary type="text">Professor Ibraheem Al-Naib, a faculty member in the Bioengineering Department at KFUPM’s College of Chemicals and Materials, has been elected a Fellow of Optica, the global society for optics and photonics, as part of its 2027 Fellow Class.</summary>
-  </entry>
-  <entry>
-    <title>AJSE Keeps Gaining Momentum After 50 Years</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/ajse-keeps-gaining-momentum-after-50-years"/>
-    <id>https://www.kfupm.edu.sa/discover/news/ajse-keeps-gaining-momentum-after-50-years</id>
-    <published>2026-10-22T00:00:00+03:00</published>
-    <updated>2026-10-22T00:00:00+03:00</updated>
-    <category term="campus-community" label="Campus and Community"/>
-    <summary type="text">In 1975, a homegrown Saudi journal began publishing research in science and engineering.</summary>
-  </entry>
-  <entry>
-    <title>Edges of Attention Captures Everyday Beauty on Campus</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/edges-of-attention-captures-everyday-beauty-on-campus"/>
-    <id>https://www.kfupm.edu.sa/discover/news/edges-of-attention-captures-everyday-beauty-on-campus</id>
-    <published>2026-10-19T00:00:00+03:00</published>
-    <updated>2026-10-19T00:00:00+03:00</updated>
-    <category term="events" label="Events"/>
-    <summary type="text">KFUPM President Dr. Muhammad Al-Saggaf inaugurated &quot;Edges of Attention,&quot; a photography exhibition by Dr. Afaque Shams featuring campus architecture and wildlife captured during his morning walks to encourage appreciating everyday beauty.</summary>
-  </entry>
-  <entry>
-    <title>KFUPM Students Win First Place in Energy Hackathon</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/kfupm-students-win-first-place-in-energy-hackathon"/>
-    <id>https://www.kfupm.edu.sa/discover/news/kfupm-students-win-first-place-in-energy-hackathon</id>
-    <published>2026-10-15T00:00:00+03:00</published>
-    <updated>2026-10-15T00:00:00+03:00</updated>
-    <category term="academics" label="Academics"/>
-    <summary type="text">KFUPM students Alwaleed Alharthi and Akram Mebarkia took first place at the Energy Hackathon in Riyadh for their lightweight AI grid-fault prediction system. They now enter a Ministry of Energy program to commercialize their solution.</summary>
-  </entry>
-  <entry>
-    <title>Students Shine at International Case Competition in Norway</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/students-shine-at-international-case-competition-in-norway"/>
-    <id>https://www.kfupm.edu.sa/discover/news/students-shine-at-international-case-competition-in-norway</id>
-    <published>2026-10-14T00:00:00+03:00</published>
-    <updated>2026-10-14T00:00:00+03:00</updated>
-    <category term="academics" label="Academics"/>
-    <summary type="text">A team of KFUPM students secured third place in its group at the NHH International Case Competition, held in Bergen, Norway.</summary>
-  </entry>
-  <entry>
-    <title>KFUPM EMBA Makes Its First Financial Times Top100 Appearance</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/kfupm-emba-makes-its-first-financial-times-top100-appearance"/>
-    <id>https://www.kfupm.edu.sa/discover/news/kfupm-emba-makes-its-first-financial-times-top100-appearance</id>
-    <published>2026-10-12T00:00:00+03:00</published>
-    <updated>2026-10-12T00:00:00+03:00</updated>
-    <category term="academics" label="Academics"/>
-    <summary type="text">KFUPM Business School’s Executive MBA has entered the Financial Times Global Top 100 in this category for the first time, placing 79th worldwide in the 2026 ranking.</summary>
-  </entry>
-  <entry>
-    <title>GSR 2026 Connects Students Through Research and Innovation</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/gsr-2026-connects-students-through-research-and-innovation"/>
-    <id>https://www.kfupm.edu.sa/discover/news/gsr-2026-connects-students-through-research-and-innovation</id>
-    <published>2026-10-08T00:00:00+03:00</published>
-    <updated>2026-10-08T00:00:00+03:00</updated>
-    <category term="events" label="Events"/>
-    <summary type="text">The Global Students Research (GSR 2026) Conference brought together 2,500 students, researchers, industry professionals, and innovation leaders at KFUPM on October 3–5, 2026.</summary>
-  </entry>
-  <entry>
-    <title>KFUPM Research Aims to Store Renewable Power Longer for Less</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/kfupm-research-aims-to-store-renewable-power-longer-for-less"/>
-    <id>https://www.kfupm.edu.sa/discover/news/kfupm-research-aims-to-store-renewable-power-longer-for-less</id>
-    <published>2026-10-07T00:00:00+03:00</published>
-    <updated>2026-10-07T00:00:00+03:00</updated>
     <category term="research" label="Research"/>
-    <summary type="text">Making renewable electricity available whenever people need it requires affordable ways to store large quantities of it for a long time.</summary>
-  </entry>
-  <entry>
-    <title>Students’ AI Greenhouse Ranks 2nd Out of 250</title>
-    <link rel="alternate" type="text/html" href="https://www.kfupm.edu.sa/discover/news/students-ai-greenhouse-ranks-2nd-out-of-250"/>
-    <id>https://www.kfupm.edu.sa/discover/news/students-ai-greenhouse-ranks-2nd-out-of-250</id>
-    <published>2026-10-04T00:00:00+03:00</published>
-    <updated>2026-10-04T00:00:00+03:00</updated>
-    <category term="academics" label="Academics"/>
-    <summary type="text">A multidisciplinary team of four KFUPM students secured second place at the TCS Sustainathon KSA 2026 Grand Finale, held in Riyadh on September 30.</summary>
+    <summary type="text">Professor Ibraheem Al-Naib, a faculty member in the Bioengineering Department at KFUPM’s College of Chemicals and Materials, has been elected a Fellow of Optica, the global society for optics and photonics, as part of its 2027 Fellow Class.</summary>
   </entry>
 </feed>

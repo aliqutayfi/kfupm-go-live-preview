@@ -36,6 +36,24 @@
     });
   }
 
-  function start() { Array.prototype.forEach.call(document.querySelectorAll("[data-cs-copy]"), setup); }
+  function mail(button) {
+    var url = button.getAttribute("data-cs-mail") || window.location.href;
+    var subject = button.getAttribute("data-cs-subject") || document.title;
+    button.hidden = false;
+    button.addEventListener("click", function () {
+      window.location.href = "mail" + "to:?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(subject + "\n\n" + url);
+    });
+  }
+
+  function paper(button) {
+    button.hidden = false;
+    button.addEventListener("click", function () { window.print(); });
+  }
+
+  function start() {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-cs-print]"), paper);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-cs-copy]"), setup);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-cs-mail]"), mail);
+  }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();

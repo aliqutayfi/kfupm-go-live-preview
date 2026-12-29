@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-cpg-colloquium-2026-11-24@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20261124T140000
+DTEND;TZID=Asia/Riyadh:20261124T150000
+SUMMARY:Recent Advances and Emerging Challenges in Scale Management
+DESCRIPTION:Dr. Tao Chen speaks about what is new in scale management and w
+ hat is still hard.\n\nhttps://www.kfupm.edu.sa/discover/events/cpg-colloqu
+ ium-2026-11-24
+LOCATION:Building 78\, Auditorium
+URL:https://www.kfupm.edu.sa/discover/events/cpg-colloquium-2026-11-24
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-cpg-colloquium-2026-11-10@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20261110T140000
+DTEND;TZID=Asia/Riyadh:20261110T150000
+SUMMARY:Casing Design for a New Era: Historical Insights and Future Challen
+ ges
+DESCRIPTION:John A. Howard speaks about the history of casing design and th
+ e challenges ahead of it.\n\nhttps://www.kfupm.edu.sa/discover/events/cpg-
+ colloquium-2026-11-10
+LOCATION:Building 78\, Auditorium
+URL:https://www.kfupm.edu.sa/discover/events/cpg-colloquium-2026-11-10
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

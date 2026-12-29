@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-climate-resilient-infrastructure-are-the-water-treatment-processe
+ s-ready-for-changing-clim@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20260202T110000
+DTEND;TZID=Asia/Riyadh:20260202T120000
+SUMMARY:Climate-Resilient Infrastructure: Are the Water Treatment Processes
+  Ready for Changing Climate?
+DESCRIPTION:Prof. Shakhawat Chowdhury speaks about whether water treatment 
+ can keep drinking water safe as the climate changes.\n\nhttps://www.kfupm.
+ edu.sa/discover/events/climate-resilient-infrastructure-are-the-water-trea
+ tment-processes-ready-for-changing-clim
+URL:https://www.kfupm.edu.sa/discover/events/climate-resilient-infrastructu
+ re-are-the-water-treatment-processes-ready-for-changing-clim
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

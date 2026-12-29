@@ -621,11 +621,11 @@ main.adm-more.option-2.track-page--ds .step-tile:nth-child(4) :focus-visible { o
 .calc4-card__head { padding: var(--space-4) var(--space-5); background: var(--block); color: var(--block-text); }
 .calc4-card__head :focus-visible { outline: 3px solid var(--block-action); outline-offset: 2px; }
 .calc4-card__top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--space-2) var(--space-3); }
-.calc4-card__label { margin: 0; color: var(--block-text); font-family: var(--font); font-size: var(--size-small-title); font-weight: 700; line-height: 1.35; }
+:root main .calc4-card__label { margin: 0; color: var(--block-text); font-family: var(--font-card-title); font-size: var(--size-small-title); font-weight: 700; line-height: 1.35; }
 .calc4-card__label:focus { outline: none; }
 .calc4-card__label:focus-visible { outline: 3px solid var(--block-action); outline-offset: 2px; }
 .calc4-card__vat { margin: .125rem 0 0; font-size: var(--size-small); line-height: 1.4; }
-.calc4-card__title { margin: var(--space-2) 0 0; color: var(--block-text); font-family: var(--font-display); font-size: var(--size-tile-title); font-weight: 700; line-height: 1.2; }
+.calc4-card__title { margin: var(--space-2) 0 0; color: var(--block-text); font-family: var(--font-card-title); font-size: var(--size-tile-title); font-weight: 700; line-height: 1.2; }
 .calc4-currency { display: inline-flex; gap: .375rem; }
 .calc4-currency__btn { min-inline-size: 3.25rem; min-block-size: 2.5rem; margin: 0; padding: 0 var(--space-3); border: 1px solid var(--block-text); border-radius: var(--radius);
   background: transparent; color: var(--block-text); font: inherit; font-size: var(--size-small); font-weight: 700; cursor: pointer;

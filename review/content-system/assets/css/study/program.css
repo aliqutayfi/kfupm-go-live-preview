@@ -239,6 +239,11 @@ main.p6[data-v-titles$="-line"] .p6-part__title::before { content: ""; flex: non
   gap: var(--space-6) var(--ov-gap); }
 .p6-overview__text { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-4); }
 .p6-overview__text p { margin: 0; color: var(--text); font-size: var(--p6-text); line-height: 1.6; }
+.p6-overview__text blockquote { margin: 0; }
+.p6-overview__text blockquote p { color: var(--heading); font-size: var(--size-card-title); font-weight: 600; line-height: 1.4; }
+.p6-overview__text blockquote p::before { content: open-quote; }
+.p6-overview__text blockquote p::after { content: close-quote; }
+.p6-overview__text blockquote footer { margin-block-start: var(--space-2); color: var(--text-muted); font-size: var(--p6-text); line-height: 1.5; }
 .p6-video { position: relative; overflow: hidden; min-block-size: calc((100cqi - var(--ov-gap)) * 5 / 12 * 9 / 16); border-radius: var(--radius); background: var(--navy); color: #FFFFFF; box-shadow: var(--shadow); }
 .p6-video__poster, .p6-video__poster :is(picture, img) { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; }
 .p6-video__poster img { object-fit: cover; transition: transform var(--duration-slow) var(--ease); }
@@ -339,7 +344,7 @@ main.p6[data-v-titles$="-line"] .p6-part__title::before { content: ""; flex: non
 .p6-cx { display: flex; flex-direction: column; gap: var(--space-1); block-size: 100%; padding: var(--space-4) var(--space-5);
   border: 1px solid var(--rule); border-radius: var(--radius); background: #FFFFFF; color: var(--text); text-decoration: none; transition: box-shadow var(--duration-fast), border-color var(--duration-fast); }
 .p6-cx:hover { border-color: transparent; color: var(--text); box-shadow: var(--shadow-hover); }
-.p6-cx__name { display: flex; justify-content: space-between; gap: var(--space-3); color: var(--heading); font-family: var(--font-display); font-size: var(--p6-text); font-weight: 700; line-height: 1.3; }
+.p6-cx__name { display: flex; justify-content: space-between; gap: var(--space-3); color: var(--heading); font-family: var(--font-card-title); font-size: var(--p6-text); font-weight: 700; line-height: 1.3; }
 a.p6-cx .p6-cx__name::after { content: ""; flex: none; align-self: center; inline-size: .5rem; block-size: .5rem; border-block-start: 2px solid var(--link); border-inline-end: 2px solid var(--link); transform: rotate(45deg); transition: translate var(--duration-fast); }
 a.p6-cx:hover .p6-cx__name::after { translate: 3px 0; }
 .p6-cx__host { color: var(--text-muted); font-size: var(--p6-small); }
@@ -445,7 +450,7 @@ a.p6-cx:hover .p6-cx__name::after { translate: 3px 0; }
 .p6-related__card:hover { border-color: transparent; color: var(--text); box-shadow: var(--shadow-hover); }
 .p6-related__card:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .p6-related__degree { align-self: flex-start; padding: .125rem .5rem; border-radius: 2px; background: var(--card-1); color: #FFFFFF; font-size: var(--p6-small); font-weight: 700; }
-.p6-related__name { color: var(--heading); font-family: var(--font-display); font-size: var(--p6-text); font-weight: 700; line-height: 1.3; text-wrap: balance; }
+.p6-related__name { color: var(--heading); font-family: var(--font-card-title); font-size: var(--p6-text); font-weight: 700; line-height: 1.3; text-wrap: balance; }
 .p6-related__length { color: var(--text-muted); font-size: var(--p6-small); }
 .p6-related__card .card-cue { margin-block-start: auto; color: var(--link); }
 .p6-related__list > li { --rel: var(--kfupm-turquoise); }
@@ -578,3 +583,11 @@ a.p6-cx:hover .p6-cx__name::after { translate: 3px 0; }
 .p6-options__swatch { flex: none; inline-size: .875rem; block-size: .875rem; margin-block-start: .22em; border: 1px solid rgba(0, 0, 0, .25); border-radius: 3px; }
 .p6-options__hint { margin: var(--space-1) var(--space-3) var(--space-1); color: var(--text-muted); font-size: .875rem; line-height: 1.35; }
 [data-options].is-choosing { outline: 3px dashed var(--focus); outline-offset: 4px; }
+.soon { flex: none; display: inline-block; max-inline-size: 100%; }
+.soon > summary { list-style: none; cursor: pointer; }
+.soon > summary::-webkit-details-marker { display: none; }
+.soon > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.soon__note { box-sizing: border-box; inline-size: 0; min-inline-size: 100%; margin: var(--space-2) 0 0; padding: var(--space-2) var(--space-3); border-radius: var(--radius);
+  background: #FFFFFF; color: var(--text); font-family: var(--font); font-size: var(--size-small); font-weight: 600; line-height: 1.4; text-align: start; box-shadow: 0 1px 4px rgba(0, 0, 0, .2); }
+.soon[open] > summary.p6-hero__apply { margin-block-end: 0; }
+.p6-hero__end .soon[open] .soon__note { margin-block-end: var(--p6-pad-end, 0); }

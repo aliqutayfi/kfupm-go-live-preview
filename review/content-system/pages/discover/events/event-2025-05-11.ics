@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-event-2025-05-11@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20250511
+DTEND;VALUE=DATE:20250514
+SUMMARY:Drones in Industry: Navigating Drone Technology Across Diverse Sect
+ ors of Saudi Arabia
+DESCRIPTION:Dr. Ayman Abdallah and Dr. Ghulam E Mustafa Abro teach a three-
+ day\, hands-on course on drones\, their design\, their missions and their 
+ rules.\n\nhttps://www.kfupm.edu.sa/discover/events/event-2025-05-11
+LOCATION:Building 4\, Room 125
+URL:https://www.kfupm.edu.sa/discover/events/event-2025-05-11
+CATEGORIES:Workshop
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

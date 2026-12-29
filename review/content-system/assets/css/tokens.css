@@ -105,6 +105,7 @@
   --card-1: var(--kfupm-turquoise);                
   --card-2: var(--utopia-indigo);
   --card-3: var(--kfupm-turquoise-dark-1);
+  --card-4: var(--kfupm-green-deep);               
   --card-2-tag: var(--gold-words);                
   --card-dim: .85;                                 
   --ribbon-1: var(--utopia-ribbon-1); --ribbon-2: var(--utopia-ribbon-2); --ribbon-3: var(--utopia-ribbon-3);
@@ -113,12 +114,14 @@
   --font: "Open Sans", "Segoe UI", system-ui, -apple-system, "IBM Plex Sans Arabic", sans-serif;
   --font-display: "KFUPM Display", "KFUPM Display Fallback", "Open Sans", "Segoe UI", system-ui, -apple-system, "IBM Plex Sans Arabic", sans-serif;
   --font-figure: var(--font);
+  --font-card-title: var(--font);
   --size-display: clamp(2.5rem, .2rem + 5.05vw, 4.75rem);         
   --size-page-title: clamp(2rem, 1.25rem + 2.5vw, 3.5rem);        
   --size-section-title: clamp(1.75rem, 1.4rem + 1.5vw, 2.75rem);  
   --size-tile-title: clamp(1.5rem, 1.3rem + .7vw, 1.875rem);      
   --size-card-title: clamp(1.25rem, 1.19rem + .25vw, 1.375rem);   
   --size-small-title: 1.125rem;                                   
+  --size-item-title: clamp(1.125rem, 1.05rem + .22vw, 1.25rem);   
   --size-figure: clamp(2.75rem, 2rem + 1.9vw, 4rem);              
   --size-lead: clamp(1.125rem, 1.07rem + .22vw, 1.25rem);         
   --size-body: 1rem;                                              
@@ -167,6 +170,7 @@
   --utopia-indigo: var(--kfupm-turquoise);             
   --utopia-indigo-dark: var(--kfupm-turquoise-dark-1); 
   --card-2: var(--kfupm-green-deep);                   
+  --card-4: var(--kfupm-blue-dark-2);                  
   --card-dim: 1;                                       
   --utopia-gold: var(--kfupm-yellow);                  
   --gold-words: var(--kfupm-yellow-light-1);           
@@ -193,6 +197,7 @@
   --neutral-text: var(--utopia-ink);                   
   --card-2: var(--stair-violet);                       
   --card-3: var(--utopia-indigo-dark);
+  --card-4: var(--kfupm-blue-dark-2);                  
   --corner-b: var(--utopia-sky);
   --card-2-tag: var(--white);                          
   --card-dim: 1;                                       

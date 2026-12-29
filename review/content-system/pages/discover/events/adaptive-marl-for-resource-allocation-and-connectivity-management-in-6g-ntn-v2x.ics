@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-adaptive-marl-for-resource-allocation-and-connectivity-management
+ -in-6g-ntn-v2x@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20260128T130000
+SUMMARY:Adaptive MARL for Resource Allocation and Connectivity Management i
+ n 6G NTN-V2X
+DESCRIPTION:Dr. Ibrahim Al-Thamary speaks about multi-agent reinforcement l
+ earning for vehicles that connect through 6G networks and satellites.\n\nh
+ ttps://www.kfupm.edu.sa/discover/events/adaptive-marl-for-resource-allocat
+ ion-and-connectivity-management-in-6g-ntn-v2x
+LOCATION:Building 24\, Room 120
+URL:https://www.kfupm.edu.sa/discover/events/adaptive-marl-for-resource-all
+ ocation-and-connectivity-management-in-6g-ntn-v2x
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

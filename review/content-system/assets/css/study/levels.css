@@ -301,7 +301,7 @@ th[aria-sort="descending"] .o5-sort__icon { background-image: url("data:image/sv
 .o5-ways__cards > li:nth-child(2) { --card-bg: var(--card-2); }
 .o5-ways__cards > li:nth-child(2) .o5-way__tag { color: var(--card-2-tag); }
 .o5-ways__cards > li:nth-child(3) { --card-bg: var(--card-3); }
-.o5-way h3 { order: 1; margin: 0; color: #FFFFFF; font-size: var(--size-card-title); line-height: 1.25; }
+.o5-way h3 { order: 1; margin: 0; color: #FFFFFF; font-size: var(--size-item-title); line-height: 1.3; }
 .o5-way__tag { order: 0; color: var(--gold-words); font-size: var(--size-small); font-weight: 700; }
 .o5-way__text { order: 2; font-size: var(--size-card-text); line-height: 1.55; }
 .o5-way .card-cue { order: 3; color: #FFFFFF; }
@@ -411,7 +411,7 @@ th[aria-sort="descending"] .o5-sort__icon { background-image: url("data:image/sv
 .o5-compare--3 .o5-compare__card { grid-row: span 5; }
 .o5-compare__head { padding: var(--space-5) var(--space-6) var(--space-6); background: var(--card-1); color: #FFFFFF; }
 .o5-compare__card:nth-child(2) .o5-compare__head { background: var(--card-2); }
-:root .o5-compare__title { margin: 0; color: #FFFFFF; font-size: var(--size-card-title); line-height: 1.25; }
+:root .o5-compare__title { margin: 0; color: #FFFFFF; font-size: var(--size-item-title); line-height: 1.3; }
 .o5-compare__lead { margin: var(--space-2) 0 0; color: #FFFFFF; font-size: 1.0625rem; line-height: 1.55; }
 .o5-compare__rows { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; margin: 0; padding: 0 var(--space-6); }
 .o5-compare--3 .o5-compare__rows { grid-row: span 3; }

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-cipr-colloquium-2022-09-21@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20220921T120000
+DTEND;TZID=Asia/Riyadh:20220921T130000
+SUMMARY:Obtaining Interfacial Structure for Crudes with Mass Spectrometry
+DESCRIPTION:Dr. Theis I. Solling speaks about using mass spectrometry to fi
+ nd the structure of crude oils at their interfaces.\n\nhttps://www.kfupm.e
+ du.sa/discover/events/cipr-colloquium-2022-09-21
+LOCATION:Building 76\, Room 1226
+URL:https://www.kfupm.edu.sa/discover/events/cipr-colloquium-2022-09-21
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

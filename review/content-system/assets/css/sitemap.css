@@ -19,3 +19,5 @@
 .sitemap-part__title + .sitemap-part__group { margin-block-start: var(--space-4); }
 .sitemap-part__count { color: var(--text-muted); font-family: var(--font); font-size: var(--size-small); font-weight: 400; letter-spacing: 0; }
 .sitemap-part .sitemap-list { margin-block-start: var(--space-3); }
+.sitemap-list__soon { color: var(--text-muted); }
+.sitemap-list__mark { display: inline-block; margin-inline-start: var(--space-2); padding: 0 var(--space-2); border: 1px solid var(--block-line); border-radius: var(--radius); background: var(--surface-2); color: var(--text); font-size: var(--size-small); font-weight: 600; line-height: 1.5; white-space: nowrap; }

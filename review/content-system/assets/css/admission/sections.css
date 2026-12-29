@@ -92,7 +92,7 @@ main.main-page--admission .main-hero .skyline .m-arch-inner .k-teal { transition
 .timetable__status[data-status="year"] { min-inline-size: 4.25rem; justify-content: center; background: var(--path-1); color: #FFFFFF; font-family: var(--font-display); font-size: var(--size-card-text); font-weight: 700; }
 .timetable__status[data-status="count"] { background: var(--surface-2); color: var(--heading); }
 .timetable__name-cell { min-inline-size: 0; }
-.timetable__name { color: var(--heading); font-family: var(--font-display); font-size: var(--size-small-title); font-weight: 700; line-height: 1.3; }
+.timetable__name { color: var(--heading); font-family: var(--font-card-title); font-size: var(--size-small-title); font-weight: 700; line-height: 1.3; }
 a.timetable__name { padding-block: .25rem; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: .25em; }
 a.timetable__name:hover { color: var(--link); text-decoration-color: currentColor; }
 .timetable__group { margin-inline-start: .375rem; color: var(--text-muted); font-size: var(--size-small); white-space: nowrap; }
@@ -148,7 +148,7 @@ a.timetable__name:hover { color: var(--link); text-decoration-color: currentColo
 .icon-fact:first-child { padding-inline-start: 0; border-inline-start: 0; }
 .icon-fact__icon { grid-row: 1 / span 2; display: inline-flex; color: var(--link); }
 .icon-fact__icon svg { inline-size: 2.5rem; block-size: 2.5rem; }
-:root main .icon-fact h3 { color: var(--heading); font-size: var(--size-card-title); line-height: 1.25; text-wrap: balance; }
+:root main .icon-fact h3 { color: var(--heading); font-size: var(--size-item-title); line-height: 1.3; text-wrap: balance; }
 .icon-fact p { color: var(--text); font-size: var(--size-card-text); }
 .icon-fact p a { color: var(--link); font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: .25em; }
 :root main.main-page > section.photo-tile { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); padding: 0; background: var(--surface-2); }
@@ -171,7 +171,7 @@ a.timetable__name:hover { color: var(--link); text-decoration-color: currentColo
 .photo-tile__list li:nth-child(2) { border-inline-start-color: var(--path-2); }
 .photo-tile__list li:nth-child(3) { border-inline-start-color: var(--path-3); }
 .photo-tile__list li:nth-child(4) { border-inline-start-color: var(--path-4); }
-.photo-tile__list strong { color: var(--heading); font-family: var(--font-display); font-size: var(--size-small-title); line-height: 1.3; }
+.photo-tile__list strong { color: var(--heading); font-family: var(--font-card-title); font-size: var(--size-small-title); line-height: 1.3; }
 .photo-tile__list span { color: var(--text); font-size: var(--size-card-text); line-height: 1.5; }
 .photo-tile__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 :root .photo-tile .button--outline { background: var(--surface); }
@@ -336,7 +336,7 @@ a.timetable__name:hover { color: var(--link); text-decoration-color: currentColo
 .intl-band__photo :is(picture, img) { display: block; inline-size: 100%; block-size: 100%; }
 .intl-band__photo img { object-fit: cover; object-position: 50% 55%; }
 .intl-band__words { display: grid; gap: var(--space-2); padding-inline-start: var(--space-6); border-inline-start: 1px solid var(--intl-rule); }
-:root main .intl-band h3 { color: var(--intl-ink); font-size: var(--size-card-title); line-height: 1.25; }
+:root main .intl-band h3 { color: var(--intl-ink); font-family: var(--font-card-title); font-size: var(--size-item-title); line-height: 1.3; }   
 .intl-band p { max-inline-size: 62ch; color: var(--intl-text); }
 .intl-band--abroad .intl-band__photo img { object-position: 50% 42%; }
 @media (max-width: 63.99rem) {

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-coe-450-unleashed-intelligence-in-motion-10-dec-2026@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261210T150000
+SUMMARY:COE 450 Unleashed: Intelligence in Motion
+DESCRIPTION:Students of the Computer Engineering course COE 450 hold a race
+  of autonomous cars.\n\nhttps://www.kfupm.edu.sa/discover/events/coe-450-u
+ nleashed-intelligence-in-motion-10-dec-2026
+URL:https://www.kfupm.edu.sa/discover/events/coe-450-unleashed-intelligence
+ -in-motion-10-dec-2026
+CATEGORIES:Community Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

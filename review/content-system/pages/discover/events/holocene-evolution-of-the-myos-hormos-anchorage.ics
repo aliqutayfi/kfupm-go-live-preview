@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-holocene-evolution-of-the-myos-hormos-anchorage@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20220519T100000
+DTEND;TZID=Asia/Riyadh:20220519T110000
+SUMMARY:Holocene Evolution of the Myos Hormos Anchorage
+DESCRIPTION:Dr. Amr Saleem of Ain Shams University reads the history of an 
+ ancient harbor on the Red Sea\, and of its sea level\, from its sediments.
+ \n\nhttps://www.kfupm.edu.sa/discover/events/holocene-evolution-of-the-myo
+ s-hormos-anchorage
+URL:https://www.kfupm.edu.sa/discover/events/holocene-evolution-of-the-myos
+ -hormos-anchorage
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

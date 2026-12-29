@@ -83,7 +83,7 @@ main.sub-page :is(.reach__main p, .faq__answer, .sub-note, .facts-list) { overfl
 .route-cards > li:nth-child(4n + 3) .route-card { --route-colour: var(--path-3); }
 .route-cards > li:nth-child(4n + 4) .route-card { --route-colour: var(--path-4); }
 .route-card .timetable__status { align-self: flex-start; }
-:root main .route-card h3 { color: var(--heading); font-size: var(--size-card-title); line-height: 1.25; }
+:root main .route-card h3 { color: var(--heading); font-family: var(--font-card-title); font-size: var(--size-item-title); line-height: 1.3; }
 .route-card p { color: var(--text); font-size: var(--size-card-text); line-height: 1.5; }
 .route-card__key { display: grid; gap: .125rem; padding-block-start: var(--space-3); border-block-start: 1px solid var(--rule); font-size: var(--size-card-text); }
 .route-card__key dt { color: var(--text-muted); font-size: var(--size-small); font-weight: 600; }
@@ -114,7 +114,7 @@ main.option-2 .route-card::before { content: ""; position: absolute; inset: 0 0 
 :root main .program-card .list-card__media { aspect-ratio: auto; block-size: 100%; min-block-size: 9.5rem; border-radius: 0; }
 .program-card .list-card__media img { object-position: var(--photo-at, 50% 35%); }   
 .program-card .list-card__body { display: flex; flex-direction: column; gap: var(--space-2); padding-block: var(--space-4); }
-:root main .program-card .list-card__body strong { color: var(--heading); font-size: var(--size-card-title); line-height: 1.25; }
+:root main .program-card .list-card__body strong { color: var(--heading); font-size: var(--size-item-title); line-height: 1.3; }
 :root main .program-card .list-card__body .program-card__text { margin: 0; color: var(--text-muted); font-size: var(--size-card-text); line-height: 1.5; }
 :root main .program-card .list-card__body .program-for { margin-block-start: auto; padding-block-start: var(--space-1); color: var(--text-muted);
   font-size: var(--size-small); line-height: 1.4; }
@@ -319,7 +319,7 @@ main.option-1 .sub-first .mosaic__figure:nth-child(3) { background: var(--card-1
 .program-card:hover { box-shadow: var(--shadow-hover); }
 .program-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .program-card__college { display: block; padding: var(--space-3) var(--space-4); background: var(--college); color: var(--college-ink); font-size: var(--size-small); font-weight: 600; line-height: 1.4; }
-:root main .program-card__title { padding: var(--space-5) var(--space-5) var(--space-1); color: var(--heading); font-size: var(--size-card-title); line-height: 1.25; }
+:root main .program-card__title { padding: var(--space-5) var(--space-5) var(--space-1); color: var(--heading); font-family: var(--font-card-title); font-size: var(--size-item-title); line-height: 1.3; }
 .program-card__meta { padding: 0 var(--space-5) var(--space-4); color: var(--text-muted); font-size: var(--size-card-text); }
 .program-card .card-cue { margin: auto var(--space-5) var(--space-5); color: var(--link); }
 .program-card--computing { --college: var(--college-computing-mathematics); --college-ink: var(--utopia-navy); }
@@ -509,7 +509,7 @@ main.track-page--ds .track-dates .sub-note { margin-block-start: var(--space-4);
 .step-tile::before { content: counter(step) "\2009\2192" / counter(step); margin-block-end: var(--space-3); color: var(--gold); font-family: var(--font-figure); font-size: var(--size-figure); font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
 [dir="rtl"] .step-tile::before { content: counter(step) "\2009\2190" / counter(step); }
 .step-tile:last-child::before { content: counter(step); }
-:root main .step-tile h3 { color: #FFFFFF; font-size: var(--size-card-title); line-height: 1.25; }
+:root main .step-tile h3 { color: #FFFFFF; font-size: var(--size-item-title); line-height: 1.3; }
 .step-tile p { color: #FFFFFF; font-size: var(--size-card-text); line-height: 1.5; }
 .step-tile a { color: #FFFFFF; font-weight: 600; text-decoration: underline; text-decoration-color: currentColor; text-decoration-thickness: 1px; text-underline-offset: .25em; }
 .step-tile :focus-visible { outline-color: #FFFFFF; }
@@ -539,7 +539,7 @@ main.track-page--ds .track-dates .sub-note { margin-block-start: var(--space-3);
 .comp-group:nth-child(3n + 2) { --cg: var(--card-2); }
 .comp-group:nth-child(3n + 3) { --cg: var(--card-3); }
 .comp-group__head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); padding: var(--space-4) var(--space-5); background: var(--cg); color: #FFFFFF; }
-:root main .comp-group__head h3 { color: #FFFFFF; font-size: var(--size-card-title); line-height: 1.25; }
+:root main .comp-group__head h3 { color: #FFFFFF; font-size: var(--size-item-title); line-height: 1.3; }
 .comp-group__head p { color: #FFFFFF; font-size: var(--size-small); font-weight: 600; white-space: nowrap; }
 .comp-group__list { display: grid; margin: 0; padding: var(--space-2) var(--space-5) var(--space-4); list-style: none; }
 .comp-group__list > li { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); gap: var(--space-3); align-items: baseline; padding-block: var(--space-3); font-size: var(--size-card-text); line-height: 1.4; }
@@ -634,7 +634,7 @@ main.track-page--ds .track-dates .sub-note { margin-block-start: var(--space-5);
 .req-panel__head { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-4) var(--space-5); background: var(--rp); color: #FFFFFF; }
 .req-panel__icon { display: inline-grid; flex: none; color: #FFFFFF; }
 .req-panel__icon svg { inline-size: 2rem; block-size: 2rem; }
-:root main .req-panel__head h3 { color: #FFFFFF; font-size: var(--size-card-title); line-height: 1.25; }
+:root main .req-panel__head h3 { color: #FFFFFF; font-family: var(--font-card-title); font-size: var(--size-item-title); line-height: 1.3; }
 .req-panel__list { display: grid; align-content: start; margin: 0; padding: var(--space-2) var(--space-5) var(--space-4); list-style: none; counter-reset: req; }
 .req-panel__list > li { counter-increment: req; position: relative; padding-block: var(--space-4); padding-inline-start: 2.75rem; color: var(--text); font-size: var(--size-card-text); line-height: 1.5; }
 .req-panel__list > li + li { border-block-start: 1px solid var(--rule); }
@@ -664,7 +664,7 @@ main.track-page--ds .step-tile::before { color: #FFFFFF; }
 .when-card { --dc: var(--d1); display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius); background: color-mix(in srgb, var(--dc) 8%, #FFFFFF); box-shadow: var(--shadow); text-align: center; }
 .when-card:nth-child(2) { --dc: var(--d2); }
 .when-card:nth-child(3) { --dc: var(--d3); }
-:root main .when-card__head { display: flex; align-items: center; justify-content: center; gap: var(--space-2); margin: 0; padding: var(--space-3) var(--space-4); background: var(--dc); color: var(--dt, #FFFFFF); font-family: var(--font-display); font-size: var(--size-card-title); font-weight: 700; line-height: 1.25; }
+:root main .when-card__head { display: flex; align-items: center; justify-content: center; gap: var(--space-2); margin: 0; padding: var(--space-3) var(--space-4); background: var(--dc); color: var(--dt, #FFFFFF); font-family: var(--font-card-title); font-size: var(--size-item-title); font-weight: 700; line-height: 1.3; }
 .when-card__icon { display: inline-grid; flex: none; }
 .when-card__icon svg { inline-size: 2rem; block-size: 2rem; }
 .when-card__body { display: grid; flex: 1; align-content: center; gap: var(--space-1); padding: var(--space-5) var(--space-4); }

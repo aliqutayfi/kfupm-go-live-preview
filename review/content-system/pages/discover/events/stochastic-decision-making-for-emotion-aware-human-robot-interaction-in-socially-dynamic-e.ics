@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-stochastic-decision-making-for-emotion-aware-human-robot-interact
+ ion-in-socially-dynamic-e@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20260304T133000
+DTEND;TZID=Asia/Riyadh:20260304T150000
+SUMMARY:Stochastic Decision-Making for Emotion-Aware Human–Robot Interact
+ ion in Socially Dynamic Environments
+DESCRIPTION:Dr. Ali Nasir speaks about robots that read human emotions and 
+ attention\, and adapt their behavior to them.\n\nhttps://www.kfupm.edu.sa/
+ discover/events/stochastic-decision-making-for-emotion-aware-human-robot-i
+ nteraction-in-socially-dynamic-e
+LOCATION:Building 63\, Room 331
+URL:https://www.kfupm.edu.sa/discover/events/stochastic-decision-making-for
+ -emotion-aware-human-robot-interaction-in-socially-dynamic-e
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

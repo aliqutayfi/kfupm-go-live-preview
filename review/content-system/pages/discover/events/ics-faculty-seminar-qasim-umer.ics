@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-ics-faculty-seminar-qasim-umer@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20261026T143000
+SUMMARY:Detecting Artificial Intelligence-Generated Text Through Multiple S
+ ignals
+DESCRIPTION:Dr. Qasim Umer presents a deep-learning framework that detects 
+ AI-generated text by combining four signals.\n\nhttps://www.kfupm.edu.sa/d
+ iscover/events/ics-faculty-seminar-qasim-umer
+LOCATION:Building 24\, Room 120
+URL:https://www.kfupm.edu.sa/discover/events/ics-faculty-seminar-qasim-umer
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

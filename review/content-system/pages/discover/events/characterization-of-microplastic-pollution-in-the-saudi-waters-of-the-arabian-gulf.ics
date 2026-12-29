@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-characterization-of-microplastic-pollution-in-the-saudi-waters-of
+ -the-arabian-gulf@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20220420T100000
+DTEND;TZID=Asia/Riyadh:20220420T110000
+SUMMARY:Characterization of Microplastic Pollution in the Saudi Waters of t
+ he Arabian Gulf
+DESCRIPTION:Dr. Rajaneesh Kolchar presents a plan to measure microplastics 
+ in the water\, the sediments and the sea life of the Saudi waters of the A
+ rabian Gulf.\n\nhttps://www.kfupm.edu.sa/discover/events/characterization-
+ of-microplastic-pollution-in-the-saudi-waters-of-the-arabian-gulf
+URL:https://www.kfupm.edu.sa/discover/events/characterization-of-microplast
+ ic-pollution-in-the-saudi-waters-of-the-arabian-gulf
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

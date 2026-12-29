@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-chaotic-dynamics-for-cybersecurity-a-novel-s-box-design-and-its-a
+ pplications@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20251217T130000
+SUMMARY:Chaotic Dynamics for Cybersecurity: A Novel S-Box Design and Its Ap
+ plications
+DESCRIPTION:Dr. Naveed Hussain of the Department of Mathematics presents a 
+ new S-box\, a building block of encryption\, designed from chaotic dynamic
+ s.\n\nhttps://www.kfupm.edu.sa/discover/events/chaotic-dynamics-for-cybers
+ ecurity-a-novel-s-box-design-and-its-applications
+LOCATION:Building 24\, Room 121
+URL:https://www.kfupm.edu.sa/discover/events/chaotic-dynamics-for-cybersecu
+ rity-a-novel-s-box-design-and-its-applications
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

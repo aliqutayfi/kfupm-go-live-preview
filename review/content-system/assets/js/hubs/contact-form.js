@@ -24,7 +24,11 @@
     office.textContent = option ? "Your message goes to " + option.getAttribute("data-office") + "." : officeFirst;
   }
 
-  var asked = new URLSearchParams(window.location.search).get("topic");
+  var params = new URLSearchParams(window.location.search);
+  var asked = params.get("topic");
+  var about = (params.get("for") || "").replace(/\s+/g, " ").trim().slice(0, 160);
+  var opening = about ? "About: " + about + "\n\n" : "";
+  if (opening && !message.value) message.value = opening;
   if (asked) {
     for (var i = 0; i < topic.options.length; i++) {
       if (topic.options[i].value === asked) { topic.selectedIndex = i; break; }
@@ -57,7 +61,7 @@
       return EMAIL.test(v) ? "" : "Enter an email address in the correct format, like name@example.com";
     }],
     ["message", function (v) {
-      if (!v.trim()) return "Enter your message";
+      if (!v.trim() || v.trim() === opening.trim()) return "Enter your message";
       return v.length > limit ? "Your message must be " + limit.toLocaleString("en-US") + " characters or fewer" : "";
     }]
   ];
@@ -150,6 +154,7 @@
 
   done.querySelector(".cf-again").addEventListener("click", function () {
     form.reset();
+    message.value = opening;
     showOffice();
     count.textContent = left();
     countLive.textContent = "";

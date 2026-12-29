@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-world-defense-show@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260213
+SUMMARY:World Defense Show
+DESCRIPTION:Starts Feb 8\, 09:00 AST\n\nKFUPM’s center for smart mobility
+  takes part in the 2026 World Defense Show\, which gathers more than 770 e
+ xhibitors from over 75 countries.\n\nhttps://www.kfupm.edu.sa/discover/eve
+ nts/world-defense-show
+LOCATION:Riyadh
+URL:https://www.kfupm.edu.sa/discover/events/world-defense-show
+CATEGORIES:Exhibition
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

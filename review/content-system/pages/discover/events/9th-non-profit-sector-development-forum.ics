@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-9th-non-profit-sector-development-forum@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20191206
+DTEND;VALUE=DATE:20191209
+SUMMARY:9th Non-Profit Sector Development Forum
+DESCRIPTION:KFUPM’s center for the nonprofit sector holds the ninth editi
+ on of its forum over three days.\n\nhttps://www.kfupm.edu.sa/discover/even
+ ts/9th-non-profit-sector-development-forum
+URL:https://www.kfupm.edu.sa/discover/events/9th-non-profit-sector-developm
+ ent-forum
+CATEGORIES:Forum
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

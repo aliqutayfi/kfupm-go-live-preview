@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KFUPM//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:event-ics-faculty-seminar-dr-amal-alghamdi-16-nov-2026@kfupm.edu.sa
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Asia/Riyadh:20261116T143000
+DTEND;TZID=Asia/Riyadh:20261116T154500
+SUMMARY:CUQIpy: From Vision to a Software\, Research\, and Educational Ecos
+ ystem
+DESCRIPTION:Dr. Amal Alghamdi presents CUQIpy\, an open-source Python platf
+ orm for inverse problems and the uncertainty in their solutions.\n\nhttps:
+ //www.kfupm.edu.sa/discover/events/ics-faculty-seminar-dr-amal-alghamdi-16
+ -nov-2026
+LOCATION:Building 24\, Room 120
+URL:https://www.kfupm.edu.sa/discover/events/ics-faculty-seminar-dr-amal-al
+ ghamdi-16-nov-2026
+CATEGORIES:Seminar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

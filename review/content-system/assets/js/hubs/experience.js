@@ -167,3 +167,44 @@
     box.hidden = false;
   }
 }
+
+for (const box of document.querySelectorAll('[data-rc-finder]')) {
+  const fold = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  const split = (text) => ' ' + fold(text).replace(/[^\p{L}\p{N}-]+/gu, ' ').trim();
+  const both = (text) => split(text) + split(text.replace(/-/g, ' '));
+  const section = box.closest('section');
+  const input = box.querySelector('[data-rc-input]');
+  const chips = [...box.querySelectorAll('[data-rc-chip]')];
+  const status = box.querySelector('[data-rc-status]');
+  const empty = section.querySelector('[data-rc-empty]');
+  const rows = [...section.querySelectorAll('[data-rc-kind]')].map((item) => ({
+    item, kind: item.dataset.rcKind, text: both(item.querySelector('.rc-row__text').textContent + ' ' + item.dataset.rcAlso) }));
+  let chosen = '';
+  let timer = 0;
+  const apply = () => {
+    clearTimeout(timer);
+    const asked = split(input.value).split(' ').filter(Boolean);
+    let shown = 0;
+    for (const row of rows) {
+      const keep = (!chosen || row.kind === chosen) && asked.every((word) => row.text.includes(' ' + word));
+      row.item.hidden = !keep;
+      if (keep) shown += 1;
+    }
+    section.querySelector('.rc-list').hidden = shown === 0;
+    empty.hidden = shown > 0;
+    status.textContent = `${shown} ${shown === 1 ? box.dataset.one : box.dataset.many}`;
+  };
+  const choose = (value) => {
+    chosen = value;
+    for (const chip of chips) chip.setAttribute('aria-pressed', String(chip.dataset.rcChip === value));
+    apply();
+  };
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 120); });
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && input.value) { input.value = ''; apply(); event.preventDefault(); }
+  });
+  for (const chip of chips) chip.addEventListener('click', () => choose(chip.dataset.rcChip));
+  section.querySelector('[data-rc-clear]').addEventListener('click', () => { input.value = ''; choose(''); input.focus(); });
+  box.hidden = false;
+  if (input.value) apply();
+}
