@@ -120,7 +120,8 @@
   var state = null, panels = {}, items = [], U = {}, R = [], T = [], A = [], AREA = {}, IMG = "", findText = "", lastCounts = {};
   var untouched = true;           // the page still shows its own first page of cards
   var ASKS = ["q", "unit", "type"].concat(FACETS);
-  var everyone = (function () {   // the address asks for everyone of a unit, an area or a name
+  var ALL = box.hasAttribute("data-pp-all");   // the page lists everyone, not only the people chosen for it
+  var everyone = ALL || (function () {   // the address asks for everyone of a unit, an area or a name
     var p = new URLSearchParams(window.location.search);
     return p.get("show") === "all" && ASKS.some(function (k) { return (p.get(k) || "").trim(); });
   })();
@@ -158,7 +159,7 @@
     toResults();
   });
   field.addEventListener("input", function () {
-    if (state && !(everyone && !field.value.trim() && nothing(true))) search("replace");
+    if (state && !(everyone && !ALL && !field.value.trim() && nothing(true))) search("replace");
   });
 
   function own() { everyone = false; start(JSON.parse(one("[data-pp-listed]").textContent)); }
@@ -185,7 +186,7 @@
       });
       var rank = row[4] >= 0 ? R[row[4]] : null, type = T[row[5]], name = norm(row[1]);
       return {
-        n: n, row: row, college: by.college, department: by.department, center: by.center, unit: unit,
+        n: n, row: row, off: row[14] === 1, college: by.college, department: by.department, center: by.center, unit: unit,
         rank: rank ? [rank[0]] : [], category: [type[0]], area: row[7].map(function (i) { return A[i][0]; }), ar: row[12],
         name: " " + name, joined: name.replace(/ /g, ""),
         words: " " + norm([row[1], row[3], row[11], rank ? rank[1] : "", type[1]].concat(names, row[7].map(function (i) { return A[i][1]; })).join(" "))
@@ -232,7 +233,7 @@
     return q ? "?" + q : "";
   }
   function writeAddress(push) {
-    var url = window.location.pathname + query(everyone) + window.location.hash;
+    var url = window.location.pathname + query(everyone && !ALL) + window.location.hash;
     if (url !== window.location.pathname + window.location.search + window.location.hash) {
       history[push ? "pushState" : "replaceState"](null, "", url);
     }
@@ -468,15 +469,15 @@
 
   function render(how) {
     tokens = norm(state.q).split(" ").filter(Boolean);
-    if (everyone && nothing()) {                  // nothing is chosen any more: back to the page's own people
+    if (everyone && !ALL && nothing()) {          // nothing is chosen any more: back to the page's own people
       window.location.assign(window.location.pathname);
       return;
     }
-    var found = [], counts = {};
+    var found = [], counts = {}, plain = nothing();
     FACETS.forEach(function (f) { counts[f] = {}; });
     items.forEach(function (it) {
       var miss = fails(it);
-      if (miss === null) found.push(it);
+      if (miss === null && !(plain && it.off)) found.push(it);
       FACETS.forEach(function (f) {
         if (miss === null || miss === f) it[f].forEach(function (v) { counts[f][v] = (counts[f][v] || 0) + 1; });
       });
