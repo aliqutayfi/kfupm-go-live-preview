@@ -104,3 +104,4 @@
 .rs-wait { margin: 0 0 var(--space-5); color: var(--text); }
 .rs-results .center-entries[aria-busy="true"] { opacity: .55; }
 :where([data-ro-clear], [data-ro-empty], [data-ro-wait], [data-ro])[hidden] { display: none !important; }
+.rs-results .center-entry [lang="ar"], .center-entry [lang="ar"], [data-ro-title][lang="ar"], .pp-lines__title[lang="ar"] { text-align: left; font-style: normal; }

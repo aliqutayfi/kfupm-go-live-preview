@@ -14,8 +14,12 @@
   function esc(text) {
     return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
-  function fold(text) {                                   // as filter.js folds: no accents, no case, no punctuation
-    return String(text || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  var NOT_WORD;
+  try { NOT_WORD = new RegExp("[^\\p{L}\\p{N}]+", "gu"); } catch (e) { NOT_WORD = /[^a-z0-9]+/g; }
+  var RTL = /[\u0590-\u08ff\ufb1d-\ufefc]/;               // Arabic or Hebrew letters: the text runs from the right
+  function rtl(text) { return RTL.test(text || "") ? ' dir="auto" lang="ar"' : ""; }
+  function fold(text) {
+    return String(text || "").normalize("NFKD").replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, "").toLowerCase().replace(NOT_WORD, " ").trim();
   }
   function num(n) { return String(n).replace(/\B(?=(\d{3})+$)/g, ","); }
   function load(name) {
@@ -191,9 +195,9 @@
       var href = row[7] || (head.record + "?id=" + row[0]);
       var view = row[7] ? (OWN_VIEW[kind[0]] || "View Publication") : (kind[0] === "patent" ? "View Patent" : "View Publication");
       return '<li class="center-entry" data-ro-item="' + esc(row[0]) + '"><p class="cs-facts">' + facts + "</p>" +
-        '<h3 class="center-entry__title">' + esc(row[3]) + "</h3>" +
+        '<h3 class="center-entry__title"' + rtl(row[3]) + ">" + esc(row[3]) + "</h3>" +
         (row[4] ? '<p class="center-entry__meta">' + esc(row[4]) + "</p>" : "") +
-        (row[6] ? '<p class="center-entry__meta center-entry__in">' + esc(row[6]) + "</p>" : "") +
+        (row[6] ? '<p class="center-entry__meta center-entry__in"' + rtl(row[6]) + ">" + esc(row[6]) + "</p>" : "") +
         '<p class="center-entry__link"><a href="' + esc(href) + '">' + view + '<span class="visually-hidden">: ' + esc(row[3]) + "</span></a></p></li>";
     }
 
@@ -446,6 +450,7 @@
           '<span class="visually-hidden">' + esc(head.out) + "</span></a></p>";
       }
       title.textContent = x.n;
+      if (RTL.test(x.n)) { title.setAttribute("dir", "auto"); title.setAttribute("lang", "ar"); }
       if (x.n.length > 140) title.className += " rs-title--long";
       body.innerHTML = html;
       var crumb = one.querySelector('.cs-crumbs [aria-current="page"]');
