@@ -50,3 +50,24 @@ for (const list of document.querySelectorAll("[data-cxs]")) {
   toggle.hidden = false;
   button.addEventListener("click", () => show(button.getAttribute("aria-expanded") !== "true"));
 }
+
+const soons = [...document.querySelectorAll("details.soon")];
+for (const soon of soons) {
+  const button = soon.querySelector("summary");
+  const inHero = Boolean(soon.closest(".p6-hero"));
+  let kept = false;
+  const show = (open, keep = false) => {
+    if (open && !inHero) soon.dataset.at = button.getBoundingClientRect().top < 250 ? "below" : "above";
+    soon.open = open;
+    kept = open && keep;
+  };
+  soon.hide = () => show(false);
+  soon.addEventListener("pointerenter", (event) => { if (event.pointerType === "mouse" && !soon.open) show(true); });
+  soon.addEventListener("pointerleave", (event) => { if (event.pointerType === "mouse" && !kept) show(false); });
+  button.addEventListener("click", (event) => { event.preventDefault(); show(!(soon.open && kept), true); });
+  soon.addEventListener("focusout", (event) => { if (!soon.contains(event.relatedTarget)) show(false); });
+}
+if (soons.length) {
+  document.addEventListener("keydown", (event) => { if (event.key === "Escape") for (const soon of soons) if (soon.open) soon.hide(); });
+  document.addEventListener("click", (event) => { for (const soon of soons) if (soon.open && !soon.contains(event.target)) soon.hide(); });
+}

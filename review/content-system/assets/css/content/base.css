@@ -486,7 +486,7 @@
   .cs-feature--one .cs-feature__panel { flex-basis: 100%; }
   .cs-feature:not(.is-tabbed) .cs-feature__media { aspect-ratio: 16 / 9; }
   .cs-feature:not(.is-tabbed) .cs-feature__body { gap: var(--space-2); padding: var(--space-4) var(--space-4) var(--space-5); }
-  .cs-grid:not([data-across="1"]) > .cs-entry:not(.cs-entry--spot, .cs-entry--release) .cs-entry__text { display: none; }
+  .cs-grid:not([data-across="1"]) > .cs-entry .cs-entry__text { display: none; }
 }
 .cs-pager { margin-block-start: var(--space-7); }
 .cs-pager ul { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }

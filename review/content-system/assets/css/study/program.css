@@ -583,11 +583,20 @@ a.p6-cx:hover .p6-cx__name::after { translate: 3px 0; }
 .p6-options__swatch { flex: none; inline-size: .875rem; block-size: .875rem; margin-block-start: .22em; border: 1px solid rgba(0, 0, 0, .25); border-radius: 3px; }
 .p6-options__hint { margin: var(--space-1) var(--space-3) var(--space-1); color: var(--text-muted); font-size: .875rem; line-height: 1.35; }
 [data-options].is-choosing { outline: 3px dashed var(--focus); outline-offset: 4px; }
-.soon { flex: none; display: inline-block; max-inline-size: 100%; }
+.soon { position: relative; flex: none; display: inline-block; max-inline-size: 100%; }
+.soon[open] { z-index: 30; }
 .soon > summary { list-style: none; cursor: pointer; }
 .soon > summary::-webkit-details-marker { display: none; }
 .soon > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-.soon__note { box-sizing: border-box; inline-size: 0; min-inline-size: 100%; margin: var(--space-2) 0 0; padding: var(--space-2) var(--space-3); border-radius: var(--radius);
-  background: #FFFFFF; color: var(--text); font-family: var(--font); font-size: var(--size-small); font-weight: 600; line-height: 1.4; text-align: start; box-shadow: 0 1px 4px rgba(0, 0, 0, .2); }
-.soon[open] > summary.p6-hero__apply { margin-block-end: 0; }
-.p6-hero__end .soon[open] .soon__note { margin-block-end: var(--p6-pad-end, 0); }
+.soon__note { position: absolute; inset-inline: 0; inset-block-end: calc(100% + .625rem); box-sizing: border-box; margin: 0; padding: var(--space-2) var(--space-3); border-radius: var(--radius);
+  outline: 1px solid var(--block-line); outline-offset: -1px; background: #FFFFFF; color: var(--text); font-family: var(--font); font-size: var(--size-small); font-weight: 600; line-height: 1.4;
+  text-align: start; box-shadow: 0 .25rem .875rem rgba(0, 0, 0, .22); }
+.soon__note::before { content: ""; position: absolute; inset-inline: 0; inset-block-start: 100%; block-size: .625rem; }
+.soon__note::after { content: ""; position: absolute; inset-block-start: calc(100% - .34rem); inset-inline-start: 1.25rem; inline-size: .68rem; block-size: .68rem; background: #FFFFFF;
+  border-block-end: 1px solid var(--block-line); border-inline-end: 1px solid var(--block-line); transform: rotate(45deg); }
+[dir="rtl"] .soon__note::after { transform: rotate(-45deg); }
+.soon[data-at="below"] .soon__note { inset-block: calc(100% + .625rem) auto; }
+.soon[data-at="below"] .soon__note::before { inset-block: auto 100%; }
+.soon[data-at="below"] .soon__note::after { inset-block: -.34rem auto; transform: rotate(-135deg); }
+[dir="rtl"] .soon[data-at="below"] .soon__note::after { transform: rotate(135deg); }
+@media (forced-colors: active) { .soon__note { outline: 1px solid CanvasText; } }
